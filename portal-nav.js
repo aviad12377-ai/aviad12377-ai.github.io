@@ -70,7 +70,11 @@
   window.PORTAL_NAV_GROUPS = { wealth: { he: 'נכסים', en: 'Assets', es: 'Activos' }, debts: { he: 'חובות', en: 'Debts', es: 'Deudas' }, tools: { he: 'כלים', en: 'Tools', es: 'Herramientas' }, account: { he: 'חשבון', en: 'Account', es: 'Cuenta' } };
 
   /* ---------- bottom tab bar + "more" sheet, usable by any page (with or without portal.js) ---------- */
-  var UI = { he: { more: 'עוד', main: 'ניווט ראשי', lang: 'שפה', soon: 'בקרוב' }, en: { more: 'More', main: 'Main navigation', lang: 'Language', soon: 'Soon' }, es: { more: 'Más', main: 'Navegación principal', lang: 'Idioma', soon: 'Pronto' } };
+  var UI = {
+    he: { more: 'עוד', main: 'ניווט ראשי', lang: 'שפה', soon: 'בקרוב', back: 'חזרה', me: 'האזור האישי', brand: 'פורטל היתרות', cur: 'מטבע תצוגה' },
+    en: { more: 'More', main: 'Main navigation', lang: 'Language', soon: 'Soon', back: 'Back', me: 'My area', brand: 'Balances Portal', cur: 'Display currency' },
+    es: { more: 'Más', main: 'Navegación principal', lang: 'Idioma', soon: 'Pronto', back: 'Volver', me: 'Mi área', brand: 'Portal de saldos', cur: 'Moneda' }
+  };
   // the bottom bar is the same five sections as the new shell, so the whole site reads as one product
   var SHELL_TABS = [
     { id: 'home', href: 'next/#/', label: { he: 'בית', en: 'Home', es: 'Inicio' }, icon: 'home' },
@@ -87,6 +91,38 @@
     if (page === 'news' || page === 'briefs' || page === 'heatmap' || page === 'alerts') return 'news';
     var root = me ? (me.tab ? me.id : me.parent) : '';
     return root === 'wealth' ? 'savings' : '';
+  }
+  // where the back button leads when there is no page to go back to: the section of the shell this page belongs to
+  function backHref(page, me) {
+    if (page === 'home') return '';
+    var tab = shellTab(page, me), root = me ? (me.tab ? me.id : me.parent) : '';
+    if (tab && tab !== 'home') return SHELL_TABS.filter(function (e) { return e.id === tab; })[0].href;
+    if (root === 'loans' && page !== 'loans') return 'loans.html';
+    if (page === 'loans') return 'next/#/';
+    if (root === 'me' || (me && me.group === 'account')) return 'next/#/me';
+    return 'next/#/tools';
+  }
+  function goBack(e) {
+    try { if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) { e.preventDefault(); history.back(); } } catch (err) {}
+  }
+  /* The top bar of the new shell: back, page title, account, profile. opts.title is text; opts.h1 is an existing heading to move into the bar. */
+  function appbar(page, opts) {
+    opts = opts || {};
+    var l = lang(), me = window.PORTAL_NAV.filter(function (e) { return e.id === page; })[0], back = backHref(page, me), kids = [];
+    if (back) { var b = el('a', { class: 'iconbtn', href: back, 'aria-label': UI[l].back }, [icon(l === 'he' ? 'M9 6l6 6-6 6' : 'M15 6l-6 6 6 6')]); b.addEventListener('click', goBack); kids.push(b); }
+    kids.push(opts.h1 || el('h1', { text: opts.title || '' }));
+    if (!document.getElementById('account-slot')) kids.push(el('span', { id: 'account-slot' }));
+    if (!document.getElementById('avatar-slot')) { var ph = icon('user'); ph.setAttribute('class', 'ph'); kids.push(el('a', { class: 'iconbtn who', href: 'next/#/me', 'aria-label': UI[l].me }, [el('span', { class: 'avatar-btn', id: 'avatar-slot' }, [ph])])); }
+    var bar = el('header', { class: 'appbar' }, kids);
+    window.addEventListener('scroll', function () { bar.classList.toggle('scrolled', window.scrollY > 4); }, { passive: true });
+    return bar;
+  }
+  // pages that draw their own heading get the same bar: their <h1> moves into it
+  function autoBar(page) {
+    var h1 = document.querySelector('h1'), wrap = document.querySelector('.app-wrap');
+    if (!h1 || !wrap || !wrap.parentNode) return;
+    wrap.parentNode.insertBefore(appbar(page, { h1: h1 }), wrap);
+    setTimeout(function () { try { window.dispatchEvent(new CustomEvent('portal-chrome')); } catch (e) {} }, 0);
   }
   function fixParents() { window.PORTAL_NAV.forEach(function (e) { if (e && (e.parent === 'budget' || e.parent === 'subscriptions')) e.parent = 'home'; if (e && (e.id === 'budget' || e.id === 'subscriptions')) { e.soon = true; e.tab = false; e.group = 'tools'; } }); }
   function lang() { try { var l = JSON.parse(localStorage.getItem('portal-settings-v1') || '{}').lang; return UI[l] ? l : 'he'; } catch (e) { return 'he'; } }
@@ -116,7 +152,12 @@
     var sel = el('select', { id: 'more-lang' }, [['he', 'עברית'], ['en', 'English'], ['es', 'Español']].map(function (o) { return el('option', { value: o[0], text: o[1] }); }));
     sel.value = l;
     sel.addEventListener('change', function () { try { var s = JSON.parse(localStorage.getItem('portal-settings-v1') || '{}'); s.lang = sel.value; localStorage.setItem('portal-settings-v1', JSON.stringify(s)); } catch (e) {} location.reload(); });
-    sheet.appendChild(el('div', { class: 'field', style: 'grid-column:1/-1;margin-top:6px' }, [el('label', { for: 'more-lang', text: UI[l].lang }), sel]));
+    var cur = el('select', { id: 'more-cur' }, [['ILS', '₪ ILS'], ['USD', '$ USD'], ['EUR', '€ EUR'], ['GBP', '£ GBP']].map(function (o) { return el('option', { value: o[0], text: o[1] }); }));
+    try { cur.value = JSON.parse(localStorage.getItem('portal-settings-v1') || '{}').currency || 'ILS'; } catch (e) { cur.value = 'ILS'; }
+    cur.addEventListener('change', function () { try { var s = JSON.parse(localStorage.getItem('portal-settings-v1') || '{}'); s.currency = cur.value; localStorage.setItem('portal-settings-v1', JSON.stringify(s)); } catch (e) {} location.reload(); });
+    sheet.appendChild(el('div', { class: 'sheet-set' }, [
+      el('div', { class: 'field' }, [el('label', { for: 'more-lang', text: UI[l].lang }), sel]),
+      el('div', { class: 'field' }, [el('label', { for: 'more-cur', text: UI[l].cur }), cur])]));
     wrap.appendChild(sheet);
     function close() { wrap.remove(); btn.setAttribute('aria-expanded', 'false'); btn.focus(); }
     wrap.addEventListener('click', function (e) { if (e.target === wrap) close(); });
@@ -129,9 +170,10 @@
     page = page || (document.body && document.body.getAttribute('data-page')) || '';
     fixParents();
     var me = window.PORTAL_NAV.filter(function (e) { return e.id === page; })[0], lit = shellTab(page, me);
-    var bar = el('nav', { class: 'tabbar', 'aria-label': UI[lang()].main }, SHELL_TABS.map(function (e) {
-      return el('a', { href: e.href, class: e.id === lit ? 'on' : null }, [icon(e.icon), el('span', { text: label(e) })]);
-    }));
+    if (!document.querySelector('.appbar')) autoBar(page);
+    var bar = el('nav', { class: 'tabbar', 'aria-label': UI[lang()].main }, [el('a', { class: 'brand', href: 'next/#/' }, [el('i', { 'aria-hidden': 'true' }), el('span', { text: UI[lang()].brand })])].concat(SHELL_TABS.map(function (e) {
+      return el('a', { href: e.href, class: e.id === lit ? 'on' : null, 'aria-current': e.id === lit ? 'page' : null }, [icon(e.icon), el('span', { text: label(e) })]);
+    })));
     try { var tc = document.querySelector('meta[name="theme-color"]'), bg = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim(); if (tc && bg) tc.setAttribute('content', bg); } catch (e) {}
     var more = el('button', { type: 'button', id: 'tab-more', class: lit ? null : 'on', 'aria-haspopup': 'dialog', 'aria-expanded': 'false' }, [icon('more'), el('span', { text: UI[lang()].more })]);
     more.addEventListener('click', function () { more.setAttribute('aria-expanded', 'true'); moreSheet(page, more); });
@@ -152,5 +194,5 @@
     function pf(e) { var a = e.target && e.target.closest && e.target.closest('a[href$=".html"]'); if (!a || done[a.href] || a.origin !== location.origin) return; done[a.href] = 1; var l = document.createElement('link'); l.rel = 'prefetch'; l.href = a.href; document.head.appendChild(l); }
     document.addEventListener('pointerover', pf, { passive: true }); document.addEventListener('touchstart', pf, { passive: true });
   }
-  window.PortalNav = { mount: mount, icon: icon, label: label };
+  window.PortalNav = { mount: mount, icon: icon, label: label, appbar: appbar };
 })();
