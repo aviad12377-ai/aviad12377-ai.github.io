@@ -100,7 +100,7 @@
     { id: 'news', href: '#/news', label: 'חדשות', ic: 'news' }
   ];
   function drawTabs(active) {
-    $('#tabbar').innerHTML = '<div class="brand"><i></i>הכסף שלי</div>' + TABS.map(function (t) {
+    $('#tabbar').innerHTML = '<div class="brand"><i></i>פורטל היתרות</div>' + TABS.map(function (t) {
       return '<a class="tab" href="' + t.href + '"' + (t.id === active ? ' aria-current="page"' : '') + '>' + ic(t.ic) + '<span>' + t.label + '</span></a>';
     }).join('');
   }

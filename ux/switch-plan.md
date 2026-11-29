@@ -7,7 +7,7 @@
 | כתובת | תפקיד | מצב |
 |---|---|---|
 | `https://aviad12377-ai.github.io/` | האתר החי (עמודים ב־root, עיצוב ישן) | נשאר כמו שהוא עד החלטה |
-| `https://aviad12377-ai.github.io/v2/` | אב־טיפוס עיצובי, נתוני דוגמה בלבד | קנוני לעיצוב. פרמטר מטמון אחרי מיזוג v2b: `app.css?v=3` / `app.js?v=3` |
+| `https://aviad12377-ai.github.io/v2/` | אב־טיפוס עיצובי, נתוני דוגמה בלבד | קנוני לעיצוב. פרמטר מטמון אחרי מיזוג v2b: `app.css?v=3` / `app.js?v=4` |
 | `https://aviad12377-ai.github.io/next/` | פורט מלא בשלבים: עיצוב v2 + מודולי Portal הקיימים | השקה רכה. `/v2b/` הוסר (404) |
 
 נתונים אישיים **לא** עוברים ולא נשמרים ב־repo. אותם מפתחות `localStorage` (`portal-data-v1`, `portal-settings-v1`, `options-calc-v5-private`) ואותו סנכרון Supabase דרך `portal-cloud.js` (מפתח anon, RLS). אין `service_role`.

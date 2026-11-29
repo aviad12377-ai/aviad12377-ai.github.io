@@ -269,7 +269,7 @@
     { id: 'news', href: '#/news', label: 'חדשות', ic: 'news' }
   ];
   function drawTabs(active) {
-    $('#tabbar').innerHTML = '<div class="brand"><i></i>הכסף שלי</div>' + TABS.map(function (t) {
+    $('#tabbar').innerHTML = '<div class="brand"><i></i>פורטל היתרות</div>' + TABS.map(function (t) {
       return '<a class="tab" href="' + t.href + '"' + (t.id === active ? ' aria-current="page"' : '') + '>' + ic(t.ic) + '<span>' + t.label + '</span></a>';
     }).join('');
   }
@@ -283,7 +283,7 @@
       '<span id="account-slot"></span>' +
       '<a class="iconbtn" href="#/news/alerts" aria-label="התראות">' + ic('bell') + '</a>' +
       '<a class="iconbtn" href="#/me" aria-label="האזור האישי"><span class="avatar" aria-hidden="true">' + initial + '</span></a>';
-    document.title = (current() === '/' ? '' : title + ' · ') + 'הכסף שלי';
+    document.title = (current() === '/' ? '' : title + ' · ') + 'פורטל היתרות';
     try { window.dispatchEvent(new Event('portal-chrome')); } catch (e) {}
     requestAnimationFrame(paintAvatar);
   }
