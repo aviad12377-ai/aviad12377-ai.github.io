@@ -31,7 +31,6 @@
   var base = [
     { id: 'home', href: 'index.html', label: { he: 'בית', en: 'Home', es: 'Inicio' }, icon: 'home', tab: true },
     { id: 'wealth', href: 'wealth.html', label: { he: 'נכסים', en: 'Assets', es: 'Activos' }, icon: 'wallet', tab: true },
-    { id: 'loans', href: 'loans.html', label: { he: 'חובות', en: 'Debts', es: 'Deudas' }, icon: 'swap', tab: true },
     { id: 'me', href: 'me.html', label: { he: 'פרופיל', en: 'Profile', es: 'Perfil' }, icon: 'user', tab: true },
     { id: 'avatar', href: 'avatar.html', label: { he: 'אווטאר', en: 'Avatar', es: 'Avatar' }, icon: 'user', group: 'account', parent: 'me' },
     { id: 'pension', href: 'pension.html', label: { he: 'פנסיה וגמל', en: 'Pension', es: 'Pensión' }, icon: 'umbrella', group: 'wealth', parent: 'wealth' },
@@ -41,8 +40,8 @@
     // t463: household expense tracking is frozen; the pages stay reachable and show a coming-soon banner, data is kept
     { id: 'budget', href: 'budget.html', label: { he: 'תקציב והוצאות', en: 'Budget', es: 'Presupuesto' }, icon: 'pie', group: 'tools', parent: 'home', soon: true },
     { id: 'options', href: 'options.html', label: { he: 'אופציות', en: 'Options', es: 'Opciones' }, icon: 'key', group: 'wealth', parent: 'wealth' },
-    { id: 'mortgage', href: 'mortgage.html', label: { he: 'משכנתא', en: 'Mortgage', es: 'Hipoteca' }, icon: 'house', group: 'debts', parent: 'loans' },
-    { id: 'cards', href: 'cards.html', label: { he: 'כרטיסי אשראי', en: 'Credit cards', es: 'Tarjetas' }, icon: 'card', group: 'debts', parent: 'loans' },
+    { id: 'mortgage', href: 'mortgage.html', label: { he: 'משכנתא', en: 'Mortgage', es: 'Hipoteca' }, icon: 'house', group: 'debts', parent: 'home' },
+    { id: 'cards', href: 'cards.html', label: { he: 'כרטיסי אשראי', en: 'Credit cards', es: 'Tarjetas' }, icon: 'card', group: 'debts', parent: 'home' },
     { id: 'support', href: 'support.html', label: { he: 'בקשות ותמיכה', en: 'Support', es: 'Soporte' }, icon: 'chat', group: 'account', parent: 'me' },
     { id: 'privacy', href: 'privacy.html', label: { he: 'פרטיות', en: 'Privacy', es: 'Privacidad' }, icon: 'shield', group: 'account', parent: 'me' },
     { id: 'news', href: 'news.html', label: { he: 'חדשות', en: 'News', es: 'Noticias' }, icon: 'news', group: 'tools', parent: 'home' },
@@ -55,17 +54,16 @@
     { id: 'assets', href: 'assets.html', label: { he: 'נכסים: דירה, רכב, קרקע', en: 'Property & car', es: 'Bienes' }, icon: 'house', group: 'wealth', parent: 'wealth' },
     { id: 'goals', href: 'goals.html', label: { he: 'קרן חירום ויעדים', en: 'Goals', es: 'Metas' }, icon: 'piggy', group: 'tools', parent: 'home' },
     { id: 'subscriptions', href: 'subscriptions.html', label: { he: 'מנויים וחיובים', en: 'Subscriptions', es: 'Suscripciones' }, icon: 'card', group: 'tools', parent: 'home', soon: true },
-    { id: 'debts-planner', href: 'debts-planner.html', label: { he: 'תכנון החזר חובות', en: 'Debt payoff', es: 'Pago de deudas' }, icon: 'swap', group: 'debts', parent: 'loans' },
     { id: 'actions', href: 'actions.html', label: { he: 'צעדים לחיסכון בדמי ניהול', en: 'Fee actions', es: 'Comisiones' }, icon: 'bulb', group: 'tools', parent: 'wealth' },
     { id: 'cashflow', href: 'cashflow.html', label: { he: 'תחזית תזרים ל־12 חודשים', en: 'Cash-flow forecast', es: 'Flujo de caja' }, icon: 'pie', group: 'tools', parent: 'home' },
     { id: 'retirement', href: 'retirement.html', label: { he: 'תחזית פרישה', en: 'Retirement', es: 'Jubilación' }, icon: 'umbrella', group: 'wealth', parent: 'wealth' },
     { id: 'tax', href: 'tax.html', label: { he: 'מס הכנסה: נקודות זיכוי והחזר', en: 'Income tax helper', es: 'Impuestos' }, icon: 'shield', group: 'tools', parent: 'home' },
     { id: 'report', href: 'report.html', label: { he: 'דוח כספי להדפסה', en: 'Printable report', es: 'Informe' }, icon: 'chart', group: 'tools', parent: 'home' },
     { id: 'feedback', href: 'feedback.html', label: { he: 'משוב ודיווח על תקלה', en: 'Feedback', es: 'Comentarios' }, icon: 'chat', group: 'account', parent: 'me' },
-    { id: 'compare-cards', href: 'compare-cards.html', label: { he: 'השוואת כרטיסים', en: 'Compare cards', es: 'Comparar tarjetas' }, icon: 'card', group: 'debts', parent: 'loans' },
+    { id: 'compare-cards', href: 'compare-cards.html', label: { he: 'השוואת כרטיסים', en: 'Compare cards', es: 'Comparar tarjetas' }, icon: 'card', group: 'debts', parent: 'home' },
     { id: 'compare-savings', href: 'compare-savings.html', label: { he: 'השוואת פיקדונות', en: 'Compare deposits', es: 'Comparar depósitos' }, icon: 'piggy', group: 'wealth', parent: 'wealth' },
     { id: 'compare-funds', href: 'compare-funds.html', label: { he: 'השוואת קרנות', en: 'Compare funds', es: 'Comparar fondos' }, icon: 'umbrella', group: 'wealth', parent: 'wealth' },
-    { id: 'compare-mortgage', href: 'compare-mortgage.html', label: { he: 'בדיקת מחזור משכנתא', en: 'Refinance check', es: 'Revisión de refinanciación' }, icon: 'house', group: 'debts', parent: 'loans' }
+    { id: 'compare-mortgage', href: 'compare-mortgage.html', label: { he: 'בדיקת מחזור משכנתא', en: 'Refinance check', es: 'Revisión de refinanciación' }, icon: 'house', group: 'debts', parent: 'home' }
   ];
   var extra = window.PORTAL_NAV || [];
   var seen = {}; window.PORTAL_NAV = base.concat(extra).filter(function (e) { if (!e || !e.id || seen[e.id]) return false; seen[e.id] = 1; return true; });

@@ -137,7 +137,7 @@
     var totOpt = optTotal();
     return {
       demo: true, net: nw, hist: s.map(function (v, i) { var d = new Date(TODAY.getFullYear(), TODAY.getMonth() - (s.length - 1 - i), 1); return [ymd(d), v]; }),
-      accounts: D.accounts, holdings: D.holdings.map(function (h) { var q = PX && PX[h.sym], p = px(h.sym), ch = q && q.previousClose ? (p / q.previousClose - 1) * 100 : 0; return { sym: h.sym, name: h.name, qty: h.qty, price: p, cur: 'USD', valueILS: h.qty * p * usd(), ch: ch }; }),
+      accounts: D.accounts, holdings: D.holdings.map(function (h) { var q = PX && PX[h.sym], p = px(h.sym), ch = q && q.previousClose ? (p / q.previousClose - 1) * 100 : 0; var valueILS = h.qty * p * usd(), costILS = h.qty * h.cost * usd(); return { sym: h.sym, name: h.name, qty: h.qty, price: p, cur: 'USD', valueILS: valueILS, costILS: costILS, pl: valueILS - costILS, plPct: costILS ? (valueILS - costILS) / costILS * 100 : null, ch: ch }; }),
       portfolioVal: portfolioVal(), portfolioCost: portfolioCost(),
       options: { company: D.options.company, price: D.options.price, strike: D.options.strike, tax: 25, vested: optVested(), total: totOpt, valVested: optIntrinsic(false), valAll: optIntrinsic(true), tranches: D.options.tranches, editable: true },
       standing: (function () { var st = ST(); return [{ name: 'הוראת קבע לתיק', amt: st.amt, when: 'ב־' + st.day + ' לחודש', split: st.split.map(function (x) { return x[0] + ' ' + x[1] + '%'; }).join(' · '), projected: fv(st.amt, 0.06, 10) }]; })(),
@@ -176,17 +176,22 @@
       var v = P.toILS(r.balance, r.currency); if (v == null) v = Number(r.balance) || 0;
       accounts.push({ id: 'cash-' + accounts.length, group: 'deposits', name: r.name || 'פיקדון', sub: (r.kind === 'c_checking' ? 'עו״ש' : 'פיקדון') + (r.rate ? ' · ' + Number(r.rate).toFixed(2) + '%' : ''), bal: v, m: 0, fee: '—', color: C.deposits, ic: 'bank', flag: false });
     });
-    var holdings = [];
+    var holdings = [], seenSym = {};
     (d.savings.portfolios || []).forEach(function (pf) {
       (pf.rows || []).forEach(function (r) {
         var x = P.calc.portfolioRow(r), ch = 0, q = x.quote;
         if (q && q.previousClose && x.price) ch = (x.price / q.previousClose - 1) * 100;
-        holdings.push({ sym: r.ticker || '', name: (r.ticker || '') + (pf.name ? ' · ' + pf.name : ''), qty: Number(r.qty) || 0, price: x.price, cur: r.currency || 'ILS', valueILS: x.valueILS || 0, ch: ch });
+        var sym = (r.ticker || '').toUpperCase();
+        if (sym) seenSym[sym] = 1;
+        holdings.push({ sym: r.ticker || '', name: r.name || r.ticker || '', portfolio: pf.name || '', qty: Number(r.qty) || 0, price: x.price, cur: r.currency || 'ILS', valueILS: x.valueILS || 0, costILS: x.costILS, pl: x.pl, plPct: x.plPct, ch: ch });
       });
     });
     (P.calc.positions() || []).forEach(function (p) {
       if (!(p.qty > 0)) return;
-      holdings.push({ sym: p.symbol, name: p.symbol, qty: p.qty, price: p.price, cur: p.currency || 'ILS', valueILS: p.valueILS || 0, ch: 0 });
+      var key = (p.symbol || '').toUpperCase();
+      if (key && seenSym[key]) return;
+      if (key) seenSym[key] = 1;
+      holdings.push({ sym: p.symbol, name: p.symbol, portfolio: 'יומן מסחר', qty: p.qty, price: p.price, cur: p.currency || 'ILS', valueILS: p.valueILS || 0, costILS: p.costILS, pl: p.pl, plPct: (p.pl != null && p.costILS) ? p.pl / p.costILS * 100 : null, ch: 0 });
     });
     var pv = holdings.reduce(function (a, h) { return a + (h.valueILS || 0); }, 0);
     var pc = 0; (d.savings.portfolios || []).forEach(function (pf) { pc += P.calc.portfolio(pf).costILS || 0; });
@@ -251,7 +256,7 @@
   function welcome(S) {
     if (!S.demo) return '';
     return '<section class="welcome" aria-labelledby="wl-h"><h2 id="wl-h">כל הכסף שלך במקום אחד</h2>' +
-      '<p>פנסיה, חסכונות, השקעות, משכנתא והלוואות בתמונה אחת, עם השוואה לנתונים הרשמיים.</p>' +
+      '<p>פנסיה, חסכונות והשקעות בתמונה אחת, עם השוואה לנתונים הרשמיים.</p>' +
       '<ul class="wl-points"><li>' + ic('shield') + '<span>בלי סיסמאות לבנק. מזינים יתרה ביד או טוענים את קובץ המסלקה הפנסיונית.</span></li>' +
       '<li>' + ic('key') + '<span>הנתונים נשמרים במכשיר שלך. חשבון הוא רשות, לגיבוי ולמעבר בין מכשירים.</span></li>' +
       '<li>' + ic('bank') + '<span>מקורות רשמיים: בנק ישראל ורשות שוק ההון, עם תאריך העדכון ליד כל נתון.</span></li></ul>' +
@@ -627,10 +632,27 @@
     function draw() {
       var S = snap(), pv = S.portfolioVal, pc = S.portfolioCost, g = pv - pc;
       var opt = S.options, oi = opt ? opt.valVested : 0, oa = opt ? opt.valAll : 0;
-      var holdHtml = (S.holdings && S.holdings.length) ? S.holdings.map(function (h) {
+      function holdRow(h) {
         var pxv = h.price, cur = h.cur === 'USD' ? '$' : '₪';
-        return '<div class="row" style="cursor:default"><span class="ic">' + ic('chart') + '</span><span class="tx"><span class="t">' + esc(h.name) + '</span><span class="s">' + n(h.qty) + ' יח׳ · <span class="num">' + (pxv == null ? '—' : cur + NF2.format(pxv)) + '</span></span></span><span class="v"><b>' + ils(h.valueILS || 0) + '</b>' + (h.ch ? '<small class="' + cls(h.ch) + '">' + pct(h.ch, true) + ' היום</small>' : '') + '</span></div>';
-      }).join('') : '<p class="muted">עדיין אין אחזקות. אפשר להוסיף אותן ב<a href="../portfolio.html">עמוד התיק</a>.</p>';
+        var sub = n(h.qty) + ' יח׳ · ' + (pxv == null ? '—' : cur + NF2.format(pxv)) + (h.costILS ? ' · עלות ' + ils(h.costILS) : '');
+        var plHtml = (h.pl == null || !isFinite(h.pl)) ? (h.ch ? '<small class="' + cls(h.ch) + '">' + pct(h.ch, true) + ' היום</small>' : '') : '<small class="' + cls(h.pl) + '">' + arrow(h.pl) + ' ' + ils(h.pl) + (h.plPct != null && isFinite(h.plPct) ? ' (' + pct(h.plPct, true) + ')' : '') + '</small>';
+        return '<div class="row" style="cursor:default"><span class="tx"><span class="t">' + esc(h.name || h.sym || '') + '</span><span class="s">' + sub + '</span></span><span class="v"><b>' + ils(h.valueILS || 0) + '</b>' + plHtml + '</span></div>';
+      }
+      var holdHtml;
+      if (S.holdings && S.holdings.length) {
+        var groups = {}, order = [];
+        S.holdings.slice().sort(function (a, b) { return (b.valueILS || 0) - (a.valueILS || 0); }).forEach(function (h) {
+          var g = h.portfolio || '';
+          if (!groups[g]) { groups[g] = []; order.push(g); }
+          groups[g].push(h);
+        });
+        var multi = order.filter(Boolean).length > 1;
+        holdHtml = order.map(function (g) {
+          return (multi && g ? '<div class="hold-group">' + esc(g) + '</div>' : '') + groups[g].map(holdRow).join('');
+        }).join('');
+      } else {
+        holdHtml = '<p class="muted">עדיין אין אחזקות. אפשר להוסיף אותן ב<a href="../portfolio.html">יומן התיק</a>.</p>';
+      }
       var st = S.standing && S.standing[0];
       var stBlock = st ? ('<div class="card-h" style="margin-top:20px"><h2 class="sec" style="margin:0">הוראת קבע להשקעה</h2>' + (S.demo ? '<button class="more" id="so-edit" style="border:0;background:none;cursor:pointer">עריכה</button>' : '<a class="more" href="../portfolio.html">ניהול ‹</a>') + '</div><section class="card"><div style="display:flex;align-items:center;gap:12px"><span class="ic" style="width:40px;height:40px;border-radius:999px;display:grid;place-items:center;background:var(--primary-soft);color:var(--primary)">' + ic('repeat') + '</span><div style="flex:1"><b>' + ils(st.amt) + ' בחודש</b><div class="muted" style="font-size:15px">' + esc(st.when || '') + (st.split ? ' · ' + esc(st.split) : '') + '</div></div>' + demoBadge(S) + '</div>' +
         (st.projected ? '<p class="help">הערכה לעתיד לפי ההנחה שנשמרה: כ־' + ils(st.projected) + '</p>' : '') + '</section>') : ('<h2 class="sec">הוראת קבע להשקעה</h2><section class="card"><p class="muted">אין הוראת קבע עדיין. <a href="../portfolio.html">להוספה</a></p></section>');
@@ -640,10 +662,10 @@
           '<div class="kv"><div><span>שווי הבשילו</span><b>' + ils(oi) + '</b></div><div><span>שווי כל המנות</span><b>' + ils(oa) + '</b></div></div><div class="prog"><i style="width:' + (opt.total ? (opt.vested / opt.total * 100) : 0) + '%"></i></div><div class="muted" style="font-size:14px">' + n(opt.vested) + ' מתוך ' + n(opt.total) + ' ניתנות למימוש ' + demoBadge(S) + '</div></a>') : '<a class="card cardlink" href="#/invest/options" style="margin-top:12px;display:block"><div class="card-h"><h2>אופציות עובדים</h2>' + ic('chev').replace('<svg', '<svg class="chev" style="width:20px;height:20px;color:var(--muted)"') + '</div><p class="muted" style="margin:0">אין מענקים רשומים עדיין.</p></a>';
       $('#inv').innerHTML =
         '<section class="hero"><div class="lbl">תיק ההשקעות ' + demoBadge(S) + '</div><div class="big">' + ils(pv) + '</div><div class="chg">' + (pc ? '<span class="' + cls(g) + '">' + arrow(g) + ' ' + ils(g) + ' (' + pct(g / pc * 100, true) + ')</span> <span class="muted">מאז הקנייה</span>' : '<span class="muted">שערים מתעדכנים מהשוק</span>') + '</div>' + (S.demo ? '<p class="help">מחירים אמיתיים מהשוק · כמויות לדוגמה</p>' : '') + '</section>' +
-        '<section class="card" style="margin-top:12px"><div class="card-h"><h2>אחזקות</h2><a class="more" href="../portfolio.html">ניהול ‹</a></div><div class="list">' + holdHtml + '</div></section>' +
+        '<section class="card" style="margin-top:12px"><div class="card-h"><h2>רווח והפסד לפי נייר</h2><a class="more" href="../portfolio.html">ליומן ‹</a></div><div class="list">' + holdHtml + '</div></section>' +
         optCard + stBlock +
         '<h2 class="sec">נכסים נוספים</h2><section class="card"><div class="list">' + assetRows +
-        (S.debts ? '<div class="row" style="cursor:default"><span class="ic" style="background:var(--loss-soft);color:var(--loss)">' + ic('bank') + '</span><span class="tx"><span class="t">הלוואות וחובות</span><span class="s">יתרה לסילוק</span></span><span class="v"><b class="loss">' + ils(-S.debts) + '</b></span></div>' : '') + '</div></section>';
+        '</div></section>';
     }
     draw(); loadPrices().then(draw, function () {});
     $('#inv').addEventListener('click', function (e) { if (e.target.closest('#so-edit') && snap().demo) soSheet(draw); });
@@ -771,10 +793,9 @@
       ['#/compare/funds?type=gemel', 'piggy', 'קופות גמל להשקעה', 'כולל מסלולי S&P 500'],
       ['#/compare/savings', 'bank', 'פיקדונות וריביות', 'ריבית ממוצעת בכל בנק'],
       ['#/compare/mortgage', 'house', 'מחזור משכנתא', 'האם כדאי למחזר ובכמה תחסוך'],
-      ['#/compare/cards', 'card', 'כרטיסי אשראי', 'עמלות והטבות'],
-      ['#/compare/loans', 'percent', 'הלוואות', 'הריבית שלך מול הממוצע']
+      ['#/compare/cards', 'card', 'כרטיסי אשראי', 'עמלות והטבות']
     ];
-    var tints = ['var(--c1)', 'var(--c2)', 'var(--c3)', 'var(--c2)', 'var(--c4)', 'var(--c1)', 'var(--c5)'];
+    var tints = ['var(--c1)', 'var(--c2)', 'var(--c3)', 'var(--c2)', 'var(--c4)', 'var(--c1)'];
     main().innerHTML = '<p class="lead">משווים את התנאים שלך לנתונים הרשמיים של בנק ישראל ורשות שוק ההון. מידע בלבד, לא ייעוץ.</p><div class="hub">' + items.map(function (it, i) {
       return '<a href="' + it[0] + '"' + (i === 0 ? ' class="wide"' : '') + ' style="--tc:' + tints[i] + '"><span class="ic">' + ic(it[1]) + '</span><span class="tx"><span class="t">' + it[2] + '</span><span class="s">' + it[3] + '</span></span></a>';
     }).join('') + '</div><p class="help" style="text-align:center;margin-top:16px"><a href="#/about">מאיפה הנתונים ומתי עודכנו</a></p>';
@@ -813,8 +834,7 @@
     comparePlaceholder('מחזור משכנתא', '../compare-mortgage.html')();
   });
   route(/^\/compare\/loans$/, 'compare', function () {
-    if (window.NextCompare && NextCompare.loans) { drawBar('הלוואות', true); return NextCompare.loans(main(), window.NextApp); }
-    comparePlaceholder('הלוואות', '../loans.html')();
+    location.replace('#/compare');
   });
 
   route(/^\/compare\/funds$/, 'compare', function (m, q) {
