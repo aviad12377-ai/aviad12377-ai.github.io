@@ -131,6 +131,35 @@
     if (!last || last[0] !== day) { hist.push([day, Math.round(net)]); if (hist.length > 400) hist.splice(0, hist.length - 400); Portal.saveNow(); }
     else if (Math.abs(last[1] - net) > Math.max(1, Math.abs(net) * 0.001)) { last[1] = Math.round(net); Portal.saveNow(); }
   }
+  function loanBalance(d) {
+    var rows = d && d.home && d.home.loans;
+    if (!Array.isArray(rows)) return 0;
+    return rows.reduce(function (s, r) { return s + (Number(r.balance) || 0); }, 0);
+  }
+  /* Daily points used to be stored after subtracting consumer loans. Net worth no longer includes those loans, so lift old points onto the same basis once. */
+  function restateHistoryExLoans(d, net) {
+    if (!d || d.historyBasis === 'ex-loans') return;
+    var hist = d.history, loan = loanBalance(d);
+    if (!Array.isArray(hist)) d.history = hist = [];
+    if (loan > 0 && Number.isFinite(net)) {
+      hist.forEach(function (pt) {
+        if (!Array.isArray(pt) || !Number.isFinite(pt[1])) return;
+        if (Math.abs(pt[1] + loan - net) < Math.abs(pt[1] - net)) pt[1] = Math.round(pt[1] + loan);
+      });
+    }
+    d.historyBasis = 'ex-loans';
+    if (window.Portal && typeof Portal.saveNow === 'function') Portal.saveNow();
+  }
+  function fmtHeDate(s) {
+    var d = s ? parseIsoLocal(s) : null;
+    return d ? d.toLocaleDateString('he-IL', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+  }
+  function periodBalanceLabel(cur, firstDate) {
+    var wanted = new Date(TODAY.getFullYear(), TODAY.getMonth() - cur, TODAY.getDate());
+    var first = firstDate ? parseIsoLocal(firstDate) : null;
+    if (first && first > wanted) return 'מאז ' + fmtHeDate(firstDate);
+    return { 1: 'בחודש האחרון', 6: 'בחצי שנה', 12: 'בשנה האחרונה', 36: 'ב־3 שנים' }[cur] || '';
+  }
   function demoSnap() {
     var nw = netWorth(), s = series(nw), nextT = D.options.tranches.filter(function (t) { return new Date(t.vest) > TODAY; })[0];
     var days = nextT ? Math.ceil((new Date(nextT.vest) - TODAY) / 864e5) : 0;
@@ -234,6 +263,7 @@
         });
       } catch (e) {}
     }
+    restateHistoryExLoans(d, s.net);
     recordHistory(s.net, s.missing);
     var hist = (d.history || []).slice();
     return {
@@ -489,7 +519,7 @@
       localBanner() + welcome(S) +
       '<div class="grid2"><div class="stack">' +
       '<section class="hero' + (flat ? ' nochart' : '') + '" aria-labelledby="nw-l"><div class="lbl" id="nw-l">שווי נקי ' + demoBadge(S) + '</div>' +
-      '<div class="big" id="nw">' + ils(nw) + '</div><div class="chg" id="nwchg"></div>' +
+      '<div class="big" id="nw">' + ils(nw) + '</div><div class="chg" id="nwchg"></div><div class="chg chg-period" id="nwperiod"></div>' +
       (flat ? '<p class="hero-note">מעקב השווי לאורך זמן מתחיל מהיום. הגרף יתמלא בכל כניסה.</p>' : '') +
       '<div class="chart" id="nwc"></div>' +
       '<div class="periods" role="group" aria-label="תקופה">' + [['1', 'חודש'], ['6', '6 חודשים'], ['12', 'שנה'], ['36', '3 שנים']].map(function (pt, i) { return '<button class="chip" data-p="' + pt[0] + '" aria-pressed="' + (i === 2) + '">' + pt[1] + '</button>'; }).join('') + '</div>' + heroStats(S) + '</section>' +
@@ -501,21 +531,36 @@
       '<section aria-labelledby="mk-h"><h2 class="sec" id="mk-h">שווקים</h2><div class="mkts" id="mkts" tabindex="0" role="group" aria-label="מדדים ושערים">' + Array(4).join('<div class="mkt"><div class="skel l" style="width:60%"></div><div class="skel h"></div></div>') + '</div></section>' +
       '</div></div>';
     bindBanner();
-    var cur = Math.min(12, Math.max(1, vals.length - 1));
+    var cur = 12;
     function setP(pr) {
       cur = +pr; var npts = Math.min(vals.length, cur + 1); var data = vals.slice(-npts), d0 = data[0], d1 = data[data.length - 1], ch = d1 - d0;
       var base = d0 || 1;
-      var label = { 1: 'בחודש האחרון', 6: 'בחצי שנה', 12: 'בשנה האחרונה', 36: 'ב־3 שנים' }[cur] || '';
       var dataDates = dates.slice(-npts);
-      $('#nwchg').innerHTML = '<span class="' + cls(ch) + '">' + arrow(ch) + ' ' + ils(ch) + ' (' + pct(ch / base * 100, true) + ')</span> <span class="muted">' + label + '</span>';
+      var spanLabel = periodBalanceLabel(cur, dataDates[0]);
+      var pc = S.portfolioCost, pv = S.portfolioVal, pl = (pc && Number.isFinite(pv) && Number.isFinite(pc)) ? (pv - pc) : null;
+      var retHtml = (pl != null && pc > 0)
+        ? '<span class="' + cls(pl) + '">' + arrow(pl) + ' ' + ils(pl) + ' (' + pct(pl / pc * 100, true) + ')</span> <span class="muted">בניכוי הפקדות · תיק ההשקעות מאז הקנייה</span>'
+        : '';
+      var periodHtml = '<span class="' + cls(ch) + '">' + arrow(ch) + ' ' + ils(ch) + ' (' + pct(ch / base * 100, true) + ')</span> <span class="muted">שינוי ביתרה ' + spanLabel + '</span>';
+      if (retHtml) {
+        $('#nwchg').innerHTML = retHtml;
+        $('#nwperiod').innerHTML = periodHtml;
+        $('#nwperiod').hidden = false;
+      } else {
+        $('#nwchg').innerHTML = periodHtml;
+        $('#nwperiod').innerHTML = '';
+        $('#nwperiod').hidden = true;
+      }
+      $$('.periods .chip').forEach(function (x) { x.setAttribute('aria-pressed', String(+x.dataset.p === cur)); });
       chart($('#nwc'), data, { label: 'שווי נקי לאורך זמן', dates: dataDates, onScrub: function (i) {
         if (i < 0) { $('#nw').innerHTML = ils(nw); setP(cur); return; }
         var idx = vals.length - data.length + i;
         $('#nw').innerHTML = ils(data[i]);
         $('#nwchg').innerHTML = '<span class="muted">' + (dates[idx] ? parseIsoLocal(dates[idx]).toLocaleDateString('he-IL', { month: 'long', year: 'numeric' }) : '') + '</span>';
+        $('#nwperiod').hidden = true;
       } });
     }
-    setP(cur >= 12 ? 12 : cur);
+    setP(12);
     $$('.periods .chip').forEach(function (b) { b.addEventListener('click', function () { $$('.periods .chip').forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); setP(b.dataset.p); }); });
     var brief = $('#brief');
     if (window.NextNews && typeof NextNews.homeBrief === 'function') {
@@ -663,7 +708,7 @@
       var optCard = opt ? ('<a class="card cardlink" href="#/invest/options" style="margin-top:12px;display:block"><div class="card-h"><h2>אופציות עובדים</h2>' + ic('chev').replace('<svg', '<svg class="chev" style="width:20px;height:20px;color:var(--muted)"') + '</div>' +
           '<div class="kv"><div><span>שווי הבשילו</span><b>' + ils(oi) + '</b></div><div><span>שווי כל המנות</span><b>' + ils(oa) + '</b></div></div><div class="prog"><i style="width:' + (opt.total ? (opt.vested / opt.total * 100) : 0) + '%"></i></div><div class="muted" style="font-size:14px">' + n(opt.vested) + ' מתוך ' + n(opt.total) + ' ניתנות למימוש ' + demoBadge(S) + '</div></a>') : '<a class="card cardlink" href="#/invest/options" style="margin-top:12px;display:block"><div class="card-h"><h2>אופציות עובדים</h2>' + ic('chev').replace('<svg', '<svg class="chev" style="width:20px;height:20px;color:var(--muted)"') + '</div><p class="muted" style="margin:0">אין מענקים רשומים עדיין.</p></a>';
       $('#inv').innerHTML =
-        '<section class="hero"><div class="lbl">תיק ההשקעות ' + demoBadge(S) + '</div><div class="big">' + ils(pv) + '</div><div class="chg">' + (pc ? '<span class="' + cls(g) + '">' + arrow(g) + ' ' + ils(g) + ' (' + pct(g / pc * 100, true) + ')</span> <span class="muted">מאז הקנייה</span>' : '<span class="muted">שערים מתעדכנים מהשוק</span>') + '</div>' + (S.demo ? '<p class="help">מחירים אמיתיים מהשוק · כמויות לדוגמה</p>' : '') + '</section>' +
+        '<section class="hero"><div class="lbl">תיק ההשקעות ' + demoBadge(S) + '</div><div class="big">' + ils(pv) + '</div><div class="chg">' + (pc ? '<span class="' + cls(g) + '">' + arrow(g) + ' ' + ils(g) + ' (' + pct(g / pc * 100, true) + ')</span> <span class="muted">בניכוי הפקדות · מאז הקנייה</span>' : '<span class="muted">שערים מתעדכנים מהשוק</span>') + '</div>' + (S.demo ? '<p class="help">מחירים אמיתיים מהשוק · כמויות לדוגמה</p>' : '') + '</section>' +
         '<section class="card" style="margin-top:12px"><div class="card-h"><h2>רווח והפסד לפי נייר</h2><a class="more" href="../portfolio.html">ליומן ‹</a></div><div class="list">' + holdHtml + '</div></section>' +
         optCard + stBlock +
         '<h2 class="sec">נכסים נוספים</h2><section class="card"><div class="list">' + assetRows +
