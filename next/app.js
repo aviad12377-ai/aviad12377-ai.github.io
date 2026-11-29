@@ -61,7 +61,7 @@
     fallbackPx: { SPY: 716.7, QQQ: 633.93, MSFT: 480, 'ILS=X': 3.32 },
     options: { company: 'מניית המעסיק (דוגמה)', price: 65.0, strike: 50.0, tranches: [ { n: 1200, vest: '2026-06-01', exp: '2029-06-01' }, { n: 550, vest: '2027-06-01', exp: '2030-06-01' }, { n: 550, vest: '2028-06-01', exp: '2031-06-01' } ] },
     realEstate: { name: 'נדל״ן (דוגמה)', val: 650000 },
-    debts: 121000,
+    debts: 0,
     standing: { amt: 1000, day: 10, split: [ ['SPY', 70], ['QQQ', 30] ] },
     goals: [ { name: 'קרן חירום', cur: 60000, tgt: 75000 }, { name: 'דירה לילדים', cur: 46250, tgt: 250000 } ]
   };

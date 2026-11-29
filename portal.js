@@ -606,11 +606,11 @@
       var liab = {};
       liab.cat_mortgage = data.mortgage.tracks.reduce(function (s, r) { return s + n(r.balance); }, 0);
       liab.cat_cards = data.home.includeCards ? data.cards.cards.reduce(function (s, r) { return s + n(r.charge); }, 0) : 0;
-      liab.cat_loans = data.home.loans.reduce(function (s, r) { return s + n(r.balance); }, 0);
+      liab.cat_loans = 0; // kept in data.home.loans, excluded from portfolio and net worth
       var liabs = liab.cat_mortgage + liab.cat_cards + liab.cat_loans;
       var income = data.home.income.reduce(function (s, r) { return s + n(r.amount); }, 0);
       var mPmt = data.mortgage.tracks.reduce(function (s, r) { return s + calc.mortgage(r).pmt; }, 0);
-      var loanPmt = data.home.loans.reduce(function (s, r) { return s + (nn(r.payment) !== null ? n(r.payment) : calc.mortgage(r).pmt); }, 0);
+      var loanPmt = 0;
       var expenses = data.home.expenses.reduce(function (s, r) { return s + n(r.amount); }, 0) + (data.home.includeMortgagePmt ? mPmt : 0);
       var surplus = income - expenses;
       return { cats: c, liab: liab, assets: assets, liabs: liabs, net: assets - liabs, liquid: liquid, locked: locked, illiquid: illiquid,
@@ -1698,7 +1698,7 @@
         // insights digest: count per category with links
         insBox.innerHTML = '';
         var digest = [['pension.html', 'nav_pension', fundRecs('pension', fundRows('pension')).filter(function (x) { return x.level !== 'info'; }).length], ['hishtalmut.html', 'nav_hishtalmut', fundRecs('hishtalmut', fundRows('hishtalmut')).filter(function (x) { return x.level !== 'info'; }).length]];
-        insBox.appendChild(h('div', { class: 'hub' }, digest.concat([['mortgage.html', 'nav_mortgage', null], ['loans.html', 'nav_loans', null], ['cards.html', 'nav_cards', null], ['savings.html', 'nav_savings', null], ['portfolio.html', 'nav_portfolio', null]]).map(function (x) {
+        insBox.appendChild(h('div', { class: 'hub' }, digest.concat([['mortgage.html', 'nav_mortgage', null], ['cards.html', 'nav_cards', null], ['savings.html', 'nav_savings', null], ['portfolio.html', 'nav_portfolio', null]]).map(function (x) {
           return h('a', { class: 'hub-card', href: x[0] }, [h('span', { class: 'k', text: t(x[1]) }), h('span', { class: 'v', text: x[2] === null ? t('see_recs') : x[2] ? t('items_to_check').replace('{n}', x[2]) : t('looks_ok') })]);
         })));
       }
@@ -2058,7 +2058,7 @@
     function build() {
       var wasOpen = [].slice.call(body.querySelectorAll('details.fold[open]')).map(function (d) { return d.id; }); // keep what the user opened across re-renders
       body.innerHTML = '';
-      var idx = [['maslaka', 'maslaka_upload_title'], ['pension', 'nav_pension'], ['hishtalmut', 'nav_hishtalmut'], ['cash', 'cash_title'], ['standing', 'standing_title'], ['portfolios', 'portfolios_title'], ['j-trades', 'j_trades'], ['j-bank', 'j_bank'], ['mortgage', 'nav_mortgage'], ['loans', 'nav_loans'], ['cards', 'nav_cards'], ['j-cards', 'j_cards'], ['budget', 'nav_budget'], ['esop', 'esop_title'], ['land', 'land_title'], ['assets', 'other_assets'], ['goal', 'goal'], ['peer', 'peer_title'], ['guide', 'guide_title']];
+      var idx = [['maslaka', 'maslaka_upload_title'], ['pension', 'nav_pension'], ['hishtalmut', 'nav_hishtalmut'], ['cash', 'cash_title'], ['standing', 'standing_title'], ['portfolios', 'portfolios_title'], ['j-trades', 'j_trades'], ['j-bank', 'j_bank'], ['mortgage', 'nav_mortgage'], ['cards', 'nav_cards'], ['j-cards', 'j_cards'], ['budget', 'nav_budget'], ['esop', 'esop_title'], ['land', 'land_title'], ['assets', 'other_assets'], ['goal', 'goal'], ['peer', 'peer_title'], ['guide', 'guide_title']];
       body.appendChild(h('span', { id: 'top', class: 'sr-only', text: t('me_index') })); // the folded cards below are the index
       if (window.PortalEsop) { var es = window.PortalEsop.render({ h: h, money: money, fmtDate: fmtDate, toast: toast }); body.appendChild(anchor('esop', section(window.PortalEsop.title, [es.el]))); on('quotes', es.refresh); }
       body.appendChild(anchor('maslaka', maslakaUpload()));
@@ -2111,8 +2111,6 @@
       body.appendChild(anchor('j-bank', section(t('j_bank'), [h('p', { class: 'help', text: t('j_bank_help') }), journalEditor('bank', data.journals.bank), checkPref(data.journals, 'includeBank', 'include_nw')])));
       var mBox = h('div'); renderList(mBox, data.mortgage.tracks, { fields: [{ k: 'name', type: 'text', label: 'name' }, { k: 'type', type: 'select', label: 'track_type', options: opts(['t_prime', 't_fixed_unlinked', 't_fixed_linked', 't_var_linked', 't_var_unlinked', 't_other']) }, { k: 'balance', type: 'number', label: 'balance' }, { k: 'rate', type: 'number', label: 'rate' }, { k: 'months', type: 'number', label: 'months', step: '1' }, { k: 'payment', type: 'number', label: 'payment_actual' }], outputs: function (r) { return [[t('pmt'), disp(calc.mortgage(r).pmt), 'neg']]; } });
       body.appendChild(anchor('mortgage', section(t('nav_mortgage'), [mBox])));
-      var lBox = h('div'); renderList(lBox, data.home.loans, { fields: [{ k: 'lender', type: 'text', label: 'lender' }, { k: 'name', type: 'text', label: 'name' }, { k: 'balance', type: 'number', label: 'balance' }, { k: 'rate', type: 'number', label: 'rate' }, { k: 'months', type: 'number', label: 'months', step: '1' }, { k: 'payment', type: 'number', label: 'payment_actual' }, { k: 'endDate', type: 'date', label: 'end_date' }], outputs: function (r) { return [[t('pmt'), disp(calc.mortgage(r).pmt), 'neg']]; } });
-      body.appendChild(anchor('loans', section(t('nav_loans'), [lBox])));
       var cBox = h('div'); renderList(cBox, data.cards.cards, { fields: [{ k: 'name', type: 'text', label: 'card_name' }, { k: 'charge', type: 'number', label: 'charge' }, { k: 'limit', type: 'number', label: 'limit' }, { k: 'billingDay', type: 'number', label: 'billing_day', step: '1', min: '1' }, { k: 'annualFee', type: 'number', label: 'annual_fee' }, { k: 'fxFee', type: 'number', label: 'fx_fee_pct' }] });
       body.appendChild(anchor('cards', section(t('nav_cards'), [cBox, checkPref(data.home, 'includeCards', 'incl_cards')])));
       body.appendChild(anchor('j-cards', section(t('j_cards'), [h('p', { class: 'help', text: t('j_cards_help') }), journalEditor('cardTx', data.journals.cardTx)])));

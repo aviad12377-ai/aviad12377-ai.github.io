@@ -1,21 +1,58 @@
 {
   "name": "פורטל היתרות",
   "short_name": "יתרות",
-  "description": "כל היתרות, החסכונות וההתחייבויות במקום אחד. כלי מעקב ואומדן בלבד.",
+  "description": "פנסיה, חסכונות והשקעות במקום אחד. כלי מעקב ואומדן בלבד.",
   "lang": "he",
   "dir": "rtl",
-  "start_url": "./",
+  "start_url": "./next/",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f4f6fa",
-  "theme_color": "#1e3a8a",
+  "background_color": "#F4F2EE",
+  "theme_color": "#0D1B33",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ],
   "shortcuts": [
-    { "name": "מחשבון אופציות", "url": "./options.html", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
-    { "name": "האזור האישי", "url": "./me.html", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
-    { "name": "פנסיה וגמל", "url": "./pension.html", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+    {
+      "name": "השקעות",
+      "url": "./next/#/invest",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "האזור האישי",
+      "url": "./next/#/me",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "חסכונות",
+      "url": "./next/#/savings",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
   ]
 }

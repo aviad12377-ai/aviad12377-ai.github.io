@@ -97,8 +97,7 @@
     if (page === 'home') return '';
     var tab = shellTab(page, me), root = me ? (me.tab ? me.id : me.parent) : '';
     if (tab && tab !== 'home') return SHELL_TABS.filter(function (e) { return e.id === tab; })[0].href;
-    if (root === 'loans' && page !== 'loans') return 'loans.html';
-    if (page === 'loans') return 'next/#/';
+    if (root === 'loans' || page === 'loans') return 'next/#/';
     if (root === 'me' || (me && me.group === 'account')) return 'next/#/me';
     return 'next/#/tools';
   }

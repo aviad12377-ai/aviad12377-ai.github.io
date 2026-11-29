@@ -1,5 +1,5 @@
 /* Scope: /next/ only. Network-first so a stale cache cannot break the live root site. */
-var CACHE = 'next-v1';
+var CACHE = 'next-v2';
 self.addEventListener('install', function (e) { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (keys) {

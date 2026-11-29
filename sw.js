@@ -1,6 +1,6 @@
 // Service worker: offline shell. Network-first so updates show up.
 // Never caches prices.json / funds.json, cross-origin requests (Supabase, quotes) or anything but GET.
-const CACHE = 'options-calc-v8.9';
+const CACHE = 'options-calc-v9.0';
 const SHELL = ['./', './index.html', './options.html', './wealth.html', './savings.html', './pension.html', './hishtalmut.html', './portfolio.html',
   './mortgage.html', './loans.html', './cards.html', './budget.html', './me.html', './privacy.html', './support.html', './news.html', './scanner.html', './compare-cards.html', './compare-savings.html', './compare-funds.html', './compare-mortgage.html', './networth.html', './assets.html', './goals.html', './subscriptions.html', './debts-planner.html', './actions.html', './feedback.html',
   './cashflow.html', './retirement.html', './js/cashflow.js', './js/retirement.js', './portal-insights.js', './tax.html', './report.html', './js/tax.js', './js/report.js',
@@ -12,6 +12,11 @@ self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== self.location.origin) return;
   if (/^\/(next|v2)(\/|$)/.test(url.pathname)) return; // /next/ and /v2/ have their own service worker / no offline copy here
+  const nav = e.request.mode === 'navigate' || e.request.destination === 'document';
+  if (nav && (url.pathname === '/' || url.pathname === '/index.html') && !/[?&]classic=1/.test(url.search)) {
+    e.respondWith(Response.redirect(new URL('/next/' + url.search, url.origin), 302));
+    return;
+  }
   if (/\/(prices|funds)\.json$/.test(url.pathname)) return; // always live from network
   if (/\/data\/(news-hub|breaking|heatmap)\.json$|\/data\/briefs\//.test(url.pathname)) return; // news and briefs always live
   if (/\/admin\.html$/.test(url.pathname)) return;           // never keep the admin page offline

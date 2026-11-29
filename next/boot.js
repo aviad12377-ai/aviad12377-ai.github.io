@@ -50,8 +50,12 @@
     return ofetch(input, init);
   };
 
+  try { localStorage.removeItem('portal-classic'); } catch (e) {}
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
+      navigator.serviceWorker.getRegistrations().then(function (rs) {
+        rs.forEach(function (r) { try { r.update(); } catch (e) {} });
+      }).catch(function () {});
       navigator.serviceWorker.register('sw.js', { scope: './' }).catch(function () {});
     });
   }
