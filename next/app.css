@@ -95,6 +95,8 @@ main{padding:0 var(--pad);outline:none}
 .hero .chg{font-size:16px;font-weight:700;min-height:24px}
 .chart{position:relative;height:168px;margin:12px -4px 4px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .chart svg{width:100%;height:100%;display:block;overflow:visible}
+.chart-axis{position:absolute;inset-inline:0;bottom:0;direction:ltr;display:flex;justify-content:space-between;align-items:flex-end;height:22px;padding:0 2px 1px;font-size:11px;font-weight:600;line-height:1.2;color:var(--muted);pointer-events:none}
+.hero .chart-axis{color:rgba(238,242,247,.78)}
 .chart .line{fill:none;stroke:var(--chart);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;transition:d var(--t-std) var(--ease)}
 .chart .area{fill:url(#g);transition:d var(--t-std) var(--ease)}
 .chart .base{stroke:var(--muted);stroke-dasharray:3 4;stroke-width:1;opacity:.5}
@@ -425,3 +427,6 @@ main:focus-visible{outline:none}
 .tile{min-height:88px;border-radius:18px;gap:6px;justify-content:flex-start}
 .tile .k{font-size:16px;font-weight:700;color:var(--ink);line-height:1.25}
 .tile .d{font-size:14px}
+
+.hold-group{padding:10px 8px 2px;font-size:13px;font-weight:700;color:var(--muted)}
+.list .hold-group:first-child{padding-top:2px}
