@@ -127,7 +127,7 @@
     if (!window.Portal || missing || !Number.isFinite(net)) return;
     var hist = Portal.data.history;
     if (!Array.isArray(hist)) Portal.data.history = hist = [];
-    var day = new Date().toISOString().slice(0, 10), last = hist[hist.length - 1];
+    var day = ymd(), last = hist[hist.length - 1];
     if (!last || last[0] !== day) { hist.push([day, Math.round(net)]); if (hist.length > 400) hist.splice(0, hist.length - 400); Portal.saveNow(); }
     else if (Math.abs(last[1] - net) > Math.max(1, Math.abs(net) * 0.001)) { last[1] = Math.round(net); Portal.saveNow(); }
   }
@@ -136,7 +136,7 @@
     var days = nextT ? Math.ceil((new Date(nextT.vest) - TODAY) / 864e5) : 0;
     var totOpt = optTotal();
     return {
-      demo: true, net: nw, hist: s.map(function (v, i) { var d = new Date(TODAY.getFullYear(), TODAY.getMonth() - (s.length - 1 - i), 1); return [d.toISOString().slice(0, 10), v]; }),
+      demo: true, net: nw, hist: s.map(function (v, i) { var d = new Date(TODAY.getFullYear(), TODAY.getMonth() - (s.length - 1 - i), 1); return [ymd(d), v]; }),
       accounts: D.accounts, holdings: D.holdings.map(function (h) { var q = PX && PX[h.sym], p = px(h.sym), ch = q && q.previousClose ? (p / q.previousClose - 1) * 100 : 0; return { sym: h.sym, name: h.name, qty: h.qty, price: p, cur: 'USD', valueILS: h.qty * p * usd(), ch: ch }; }),
       portfolioVal: portfolioVal(), portfolioCost: portfolioCost(),
       options: { company: D.options.company, price: D.options.price, strike: D.options.strike, tax: 25, vested: optVested(), total: totOpt, valVested: optIntrinsic(false), valAll: optIntrinsic(true), tranches: D.options.tranches, editable: true },
@@ -200,7 +200,7 @@
           e.grants.forEach(function (g) {
             var vest = (g.g.vest || []).slice().sort(function (a, b) { return String(a.date).localeCompare(String(b.date)); });
             if (!vest.length) tranches.push({ n: g.qty, vest: g.g.date || '', exp: g.g.expire || g.g.expiry || '', done: g.vested >= g.qty, value: (g.intr || 0) * Math.max(0, g.exer) });
-            vest.forEach(function (v) { tranches.push({ n: Number(v.qty) || 0, vest: v.date || '', exp: g.g.expire || g.g.expiry || '', done: !!(v.date && v.date <= new Date().toISOString().slice(0, 10)), value: (g.intr || 0) * (Number(v.qty) || 0) }); });
+            vest.forEach(function (v) { tranches.push({ n: Number(v.qty) || 0, vest: v.date || '', exp: g.g.expire || g.g.expiry || '', done: !!(v.date && v.date <= ymd()), value: (g.intr || 0) * (Number(v.qty) || 0) }); });
           });
           var es = rawEs.esop || {};
           options = { company: es.symbol || (e.grants[0] && e.grants[0].g && e.grants[0].g.name) || 'אופציות עובדים', price: e.price && e.price.price, strike: e.grants[0] ? e.grants[0].adj : null, tax: es.tax != null ? es.tax : 25, vested: e.exercisable, total: e.left, valVested: e.valV, valAll: (e.valV || 0) + (e.valU || 0), tranches: tranches, editable: false, net: e.net };
@@ -345,13 +345,24 @@
   }
 
 
+  function ymd(d) {
+    d = d || new Date();
+    var m = d.getMonth() + 1, day = d.getDate();
+    return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (day < 10 ? '0' : '') + day;
+  }
+  function parseIsoLocal(s) {
+    if (!s) return new Date(NaN);
+    var p = String(s).slice(0, 10).split('-');
+    if (p.length < 3 || !/^\d{4}$/.test(p[0])) return new Date(s);
+    return new Date(+p[0], +p[1] - 1, +p[2]);
+  }
   function fmtAxisDate(iso, firstIso, lastIso) {
     if (!iso) return '';
     var s = String(iso);
     if (!/^\d{4}-\d{2}-\d{2}/.test(s)) return s;
-    var d = new Date(s);
+    var d = parseIsoLocal(s);
     if (isNaN(+d)) return s;
-    var a = new Date(firstIso), b = new Date(lastIso);
+    var a = parseIsoLocal(firstIso), b = parseIsoLocal(lastIso);
     var days = (isNaN(+a) || isNaN(+b)) ? 365 : Math.abs((b - a) / 864e5);
     if (days <= 50) return d.toLocaleDateString('he-IL', { day: 'numeric', month: 'short' });
     return d.toLocaleDateString('he-IL', { month: 'short', year: 'numeric' });
@@ -459,7 +470,7 @@
   route(/^\/$/, 'home', function () {
     drawBar(greetTitle());
     var S = snap(), nw = S.net;
-    var hist = (S.hist && S.hist.length) ? S.hist.slice() : [[new Date().toISOString().slice(0, 10), nw]];
+    var hist = (S.hist && S.hist.length) ? S.hist.slice() : [[ymd(), nw]];
     var flat = hist.length < 2;
     if (hist.length === 1) hist = [hist[0], hist[0]];
     var vals = hist.map(function (pt) { return Array.isArray(pt) ? pt[1] : pt; });
@@ -496,7 +507,7 @@
         if (i < 0) { $('#nw').innerHTML = ils(nw); setP(cur); return; }
         var idx = vals.length - data.length + i;
         $('#nw').innerHTML = ils(data[i]);
-        $('#nwchg').innerHTML = '<span class="muted">' + (dates[idx] ? new Date(dates[idx]).toLocaleDateString('he-IL', { month: 'long', year: 'numeric' }) : '') + '</span>';
+        $('#nwchg').innerHTML = '<span class="muted">' + (dates[idx] ? parseIsoLocal(dates[idx]).toLocaleDateString('he-IL', { month: 'long', year: 'numeric' }) : '') + '</span>';
       } });
     }
     setP(cur >= 12 ? 12 : cur);
