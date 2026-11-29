@@ -344,13 +344,53 @@
     routes.push({ re: re, tab: tab, fn: fn });
   }
 
+
+  function fmtAxisDate(iso, firstIso, lastIso) {
+    if (!iso) return '';
+    var s = String(iso);
+    if (!/^\d{4}-\d{2}-\d{2}/.test(s)) return s;
+    var d = new Date(s);
+    if (isNaN(+d)) return s;
+    var a = new Date(firstIso), b = new Date(lastIso);
+    var days = (isNaN(+a) || isNaN(+b)) ? 365 : Math.abs((b - a) / 864e5);
+    if (days <= 50) return d.toLocaleDateString('he-IL', { day: 'numeric', month: 'short' });
+    return d.toLocaleDateString('he-IL', { month: 'short', year: 'numeric' });
+  }
+  function axisTicks(dates) {
+    if (!dates || dates.length < 2) return [];
+    var last = dates.length - 1, n = last >= 4 ? 3 : 2, out = [], seen = {};
+    for (var t = 0; t < n; t++) {
+      var i = Math.round(t * last / (n - 1));
+      if (seen[i]) continue;
+      seen[i] = 1;
+      out.push(fmtAxisDate(dates[i], dates[0], dates[last]));
+    }
+    return out.filter(Boolean);
+  }
+  function drawAxis(el, dates) {
+    var ax = el.querySelector('.chart-axis');
+    if (!dates || dates.length < 2) {
+      if (ax) ax.remove();
+      el.classList.remove('has-axis');
+      return;
+    }
+    if (!ax) {
+      ax = document.createElement('div');
+      ax.className = 'chart-axis';
+      ax.setAttribute('aria-hidden', 'true');
+      el.appendChild(ax);
+    }
+    el.classList.add('has-axis');
+    ax.innerHTML = axisTicks(dates).map(function (t) { return '<span>' + t + '</span>'; }).join('');
+  }
+
   /* ---------- chart ---------- */
   function chart(el, data, opts) {
     opts = opts || {};
-    var W = 600, H = 168, pad = 8, min = Math.min.apply(null, data), max = Math.max.apply(null, data), r = (max - min) || 1;
-    var X = function (i) { return W - (i / (data.length - 1)) * W; }; // RTL: time flows right→left? keep LTR time for charts
-    X = function (i) { return (i / (data.length - 1)) * W; };
-    var Y = function (v) { return pad + (H - 2 * pad) * (1 - (v - min) / r); };
+    var W = 600, H = 168, pad = 8, hasDates = opts.dates && opts.dates.length > 1, padBot = hasDates ? 36 : pad;
+    var min = Math.min.apply(null, data), max = Math.max.apply(null, data), r = (max - min) || 1;
+    var X = function (i) { return (i / (Math.max(data.length - 1, 1))) * W; };
+    var Y = function (v) { return pad + (H - pad - padBot) * (1 - (v - min) / r); };
     var d = data.map(function (v, i) { return (i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v).toFixed(1); }).join(' ');
     var area = d + ' L' + W + ' ' + H + ' L0 ' + H + ' Z';
     var first = !el.querySelector('svg');
@@ -365,6 +405,7 @@
       setTimeout(function () { line.classList.remove('draw'); }, 800);
     }
     el._data = data; el._X = X; el._Y = Y; el._W = W; el._H = H;
+    drawAxis(el, opts.dates);
     if (!el._bound) {
       el._bound = true;
       var cur = el.querySelector('.cursor'), dot = el.querySelector('.dot');
@@ -449,8 +490,9 @@
       cur = +pr; var npts = Math.min(vals.length, cur + 1); var data = vals.slice(-npts), d0 = data[0], d1 = data[data.length - 1], ch = d1 - d0;
       var base = d0 || 1;
       var label = { 1: 'בחודש האחרון', 6: 'בחצי שנה', 12: 'בשנה האחרונה', 36: 'ב־3 שנים' }[cur] || '';
+      var dataDates = dates.slice(-npts);
       $('#nwchg').innerHTML = '<span class="' + cls(ch) + '">' + arrow(ch) + ' ' + ils(ch) + ' (' + pct(ch / base * 100, true) + ')</span> <span class="muted">' + label + '</span>';
-      chart($('#nwc'), data, { label: 'שווי נקי לאורך זמן', onScrub: function (i) {
+      chart($('#nwc'), data, { label: 'שווי נקי לאורך זמן', dates: dataDates, onScrub: function (i) {
         if (i < 0) { $('#nw').innerHTML = ils(nw); setP(cur); return; }
         var idx = vals.length - data.length + i;
         $('#nw').innerHTML = ils(data[i]);
@@ -695,7 +737,14 @@
         '<p class="help" style="text-align:center">מקור: רשות שוק ההון · נתוני ' + per(S.period) + ' · מידע בלבד, לא ייעוץ. תשואות עבר אינן מבטיחות תשואות בעתיד.</p>';
       var alts = peers.filter(function (x) { return x.id !== f.id && x.feeAcc < f.feeAcc && x.y5 != null; }).sort(function (a, b) { return b.y5 - a.y5; }).slice(0, 5);
       $('#alts').innerHTML = alts.length ? alts.map(function (x) { return '<a class="row" href="#/fund/' + set + '/' + x.id + '"><span class="tx"><span class="t wrap">' + esc(x.name) + '</span><span class="s">דמי ניהול ' + pct(x.feeAcc) + '</span></span><span class="v"><b class="' + cls(x.y5) + '">' + pct(x.y5, true) + '</b><small class="muted">לשנה, 5 שנים</small></span>' + ic('chev').replace('<svg', '<svg class="chev"') + '</a>'; }).join('') : '<div class="empty"><b>דמי הניהול כאן כבר מהנמוכים</b>אין במסלול הזה מסלול זול יותר עם נתוני 5 שנים.</div>';
-      if (ser.length > 2) chart($('#fc'), ser, { label: 'תשואה מצטברת', onScrub: function (i) {
+      var fdates = [];
+      if (keys.length) {
+        var p0 = String(keys[0]), y0 = +p0.slice(0, 4), m0 = +p0.slice(4, 6) - 1;
+        if (m0 < 1) { m0 = 12; y0--; }
+        var toIso = function (p) { var s = String(p); return s.slice(0, 4) + '-' + s.slice(4, 6) + '-01'; };
+        fdates = [toIso(String(y0) + (m0 < 10 ? '0' : '') + m0)].concat(keys.map(toIso));
+      }
+      if (ser.length > 2) chart($('#fc'), ser, { label: 'תשואה מצטברת', dates: fdates, onScrub: function (i) {
         if (i < 0) { $('#fv').innerHTML = pct(f.ytd, true); $('#fvl').innerHTML = '<span class="' + cls(dv) + '">' + arrow(dv) + ' ' + pct(dv, true) + '</span> <span class="muted">מול חציון המסלול · תשואה מתחילת השנה</span>'; return; }
         $('#fv').innerHTML = pct(ser[i] - 100, true); $('#fvl').innerHTML = '<span class="muted">' + (i ? 'מצטבר עד סוף ' + per(keys[i - 1]) : 'נקודת ההתחלה') + '</span>';
       } });
