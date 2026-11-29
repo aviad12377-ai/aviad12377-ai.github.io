@@ -532,7 +532,9 @@
   function heroStats(S) {
     var liabs = Number(S.debts) || 0, assets = S.summary && Number.isFinite(S.summary.assets) ? S.summary.assets : (Number(S.net) || 0) + liabs;
     if (!(assets > 0) && !(liabs > 0)) return '';
-    return '<div class="hero-stats"><div><span>נכסים</span><b>' + ils(assets) + '</b></div><div><span>התחייבויות</span><b>' + ils(liabs) + '</b></div></div>';
+    var html = '<div class="hero-stats"><div><span>נכסים</span><b>' + ils(assets) + '</b></div>';
+    if (liabs > 0) html += '<div><span>התחייבויות</span><b>' + ils(liabs) + '</b></div>';
+    return html + '</div>';
   }
   function quickActions() {
     return '<nav class="quick" aria-label="פעולות מהירות">' + [['../me.html#maslaka', 'plus', 'הוספת נתונים'], ['#/compare', 'swap', 'השוואות'], ['#/tools', 'grid', 'כל הכלים'], ['../report.html', 'doc', 'דוח אישי']].map(function (q) {
