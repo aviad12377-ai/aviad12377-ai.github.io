@@ -14,12 +14,7 @@
 </head>
 <body data-page="avatar">
 <div class="app-wrap av-page">
-  <header class="av-header">
-    <a class="av-back" href="me.html">חזרה לפרופיל</a>
-    <a class="avatar-btn" id="avatar-slot" href="avatar.html" aria-label="האווטאר שלי"></a>
-    <h1>האווטאר שלי</h1>
-    <span id="account-slot"></span>
-  </header>
+  <h1>האווטאר שלי</h1>
   <p class="av-trial" role="note">זיהוי אוטומטי ניסיוני — אפשר לתקן כל פרט ידנית</p>
   <div id="avatar-studio"></div>
 </div>
@@ -31,9 +26,9 @@
 <script src="js/avatar.js"></script>
 <script>
 (function () {
-  var slot = document.getElementById('avatar-slot');
   var studio = document.getElementById('avatar-studio');
   if (window.PortalNav) window.PortalNav.mount('avatar');
+  var slot = document.getElementById('avatar-slot');
   if (window.PortalAvatar) {
     window.PortalAvatar.render(slot);
     window.PortalAvatar.studio(studio);

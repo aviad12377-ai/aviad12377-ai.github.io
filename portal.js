@@ -849,38 +849,19 @@
   /* ---------- chrome: bar, nav, backup ---------- */
   function svgIcon(key) { return window.PortalNav ? window.PortalNav.icon(key) : document.createElement('span'); }
   function greeting() { var hr = new Date().getHours(); return t(hr < 5 ? 'greet_night' : hr < 12 ? 'greet_morning' : hr < 17 ? 'greet_noon' : hr < 21 ? 'greet_evening' : 'greet_night'); }
-  function coinFor(c, cls) { return h('span', { class: 'coin' + (cls ? ' ' + cls : ''), 'aria-hidden': 'true', text: CUR[c] || c }); }
-  function currencyPicker(btn) {
-    var pop = h('div', { class: 'coin-pop', role: 'dialog', 'aria-modal': 'true', 'aria-label': t('currency') });
-    function close() { pop.remove(); btn.focus(); }
-    var sheet = h('div', { class: 'sheet', role: 'radiogroup', 'aria-label': t('currency') }, ['ILS', 'USD', 'EUR', 'GBP'].map(function (c) {
-      return h('button', { type: 'button', class: 'opt', role: 'radio', 'aria-checked': settings.currency === c ? 'true' : 'false', 'aria-label': c, onclick: function () {
-        settings.currency = c; writeJSON(SETTINGS_KEY, settings); btn.textContent = CUR[c]; btn.setAttribute('aria-label', t('currency') + ': ' + c); close(); emit('change'); refreshQuotes(null, true);
-      } }, [coinFor(c, 'small'), h('span', { text: c })]);
-    }));
-    pop.appendChild(sheet);
-    pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
-    pop.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
-    document.body.appendChild(pop);
-    var cur = sheet.querySelector('[aria-checked=true]') || sheet.firstChild; cur.focus();
-  }
-  function chrome(page) {
+  function chrome(page, title) {
     var html = document.documentElement;
     html.lang = settings.lang; html.dir = settings.lang === 'he' ? 'rtl' : 'ltr';
-    var langSel = h('select', { 'aria-label': t('lang'), class: 'lang-sel' }, [['he', 'עב'], ['en', 'EN'], ['es', 'ES']].map(function (o) { return h('option', { value: o[0], text: o[1] }); }));
-    langSel.value = settings.lang;
-    langSel.addEventListener('change', function () { settings.lang = langSel.value; writeJSON(SETTINGS_KEY, settings); saveNow(); location.reload(); });
-    var coin = h('button', { type: 'button', class: 'coin', id: 'cur-coin', 'aria-haspopup': 'dialog', 'aria-label': t('currency') + ': ' + settings.currency, text: CUR[settings.currency] || '₪' });
-    coin.addEventListener('click', function () { currencyPicker(coin); });
-    var av = h('a', { class: 'who', href: 'me.html#avatar', 'aria-label': t('avatar_open') }, [h('span', { class: 'avatar-btn', id: 'avatar-slot' }), h('span', { class: 'greet', text: greeting() })]);
-    var bar = h('div', { class: 'portal-bar topbar' }, [av, h('div', { class: 'portal-settings tools' }, [h('span', { id: 'account-slot' }), langSel, coin])]);
-    var out = [bar];
+    var root = $('portal');
+    var nav = window.PortalNav; // absent inside the /next/ shell, which draws its own bar and navigation
+    if (nav) root.parentNode.insertBefore(nav.appbar(page, { title: title }), root);
+    var out = [];
     var inWealth = page === 'wealth' || WEALTH_SUB.some(function (x) { return x[0] === page; });
     if (inWealth) out.push(h('nav', { class: 'portal-subnav', 'aria-label': t('nav_wealth') }, WEALTH_SUB.map(function (p) {
       return h('a', { href: p[1], class: p[0] === page ? 'active' : null, 'aria-current': p[0] === page ? 'page' : null, text: t(p[2]) });
     })));
-    if (window.PortalNav) window.PortalNav.mount(page);
-    setTimeout(function () { try { window.dispatchEvent(new CustomEvent('portal-chrome')); } catch (e) {} }, 0); // lets portal-cloud.js put the sign-in button in the new header
+    if (nav) nav.mount(page);
+    setTimeout(function () { try { window.dispatchEvent(new CustomEvent('portal-chrome')); } catch (e) {} }, 0); // lets portal-cloud.js put the sign-in button in the bar
     var mountAv = function () { var av = window.PortalAvatar; if (!av) return; (av.render || av.mount)(document.getElementById('avatar-slot')); };
     setTimeout(mountAv, 0); on('change', mountAv); on('quotes', mountAv);
     return out;
@@ -1266,6 +1247,18 @@
     items.forEach(function (it) { box.appendChild(h('div', { class: 'rec ' + (it.level || 'info') }, [h('strong', { text: it.title }), it.text ? h('p', { text: it.text }) : null])); });
     return section(t('recs_title'), [box, h('p', { class: 'help', text: t('recs_disclaimer') })]);
   }
+  // rows in the look of the new shell: icon, name with a detail line, amount with a note. A row with href is a link.
+  function rowList(items, map, empty) {
+    if (!items.length) return h('div', { class: 'empty', text: empty || t('none') });
+    return h('ul', { class: 'rows' }, items.map(function (r) {
+      var m = map(r), kids = [
+        h('span', { class: 'rw-ic', 'aria-hidden': 'true' }, [svgIcon(m.icon)]),
+        h('span', { class: 'rw-tx' }, [h('strong', { text: m.name || '—' }), m.sub ? h('span', { text: m.sub }) : null]),
+        h('span', { class: 'rw-v' }, [h('b', { class: 'num', text: m.value }), m.note ? h('span', { class: m.tone || null, text: m.note }) : null])];
+      return h('li', { class: m.muted ? 'muted' : null }, [m.href ? h('a', { class: 'rw', href: m.href }, kids.concat([h('span', { class: 'rw-go', 'aria-hidden': 'true' })])) : h('div', { class: 'rw' }, kids)]);
+    }));
+  }
+  function fullTable(tbl) { return h('details', { class: 'more-table' }, [h('summary', { text: t('full_table') }), tbl]); }
   function editLink(anchor) { return h('div', { class: 'toolbar' }, [h('a', { class: 'edit-link', href: 'me.html#' + anchor, text: t('edit_in_me') })]); }
   function compareBox(cfg) {
     // cfg: { title, cols:[labels], mine:[[cells]], sameTrack:boolean, otherTracks:[names], source }
@@ -1328,6 +1321,7 @@
       h('p', { class: 'help' }, [t('maslaka_official') + ' ', h('a', { href: MASLAKA_INFO_URL, target: '_blank', rel: 'noopener', text: 'swiftness.co.il' }), ' · ', h('a', { href: MASLAKA_REG_URL, target: '_blank', rel: 'noopener', text: t('maslaka_register') })])
     ], !hasFunds);
   }
+  var FUND_ICON = { pension: 'umbrella', hishtalmut: 'grad', gemel: 'piggy', gemel_inv: 'piggy', insurance: 'shield', savings_policy: 'shield' };
   function fundPage(kind) {
     return function (main) {
       main.appendChild(maslakaLinkCard());
@@ -1358,16 +1352,18 @@
         var rows = fundRows(kind);
         box.innerHTML = '';
         if (data.maslaka.reportDate) box.appendChild(h('p', { class: 'help', text: t('maslaka_report_date') + ': ' + fmtYmd(data.maslaka.reportDate) + (data.maslaka.include === false ? ' · ' + t('maslaka_excluded') : '') }));
-        box.appendChild(table([
+        box.appendChild(rowList(rows, function (r) {
+          var fee = r.feeAcc === null || r.feeAcc === undefined || r.feeAcc === '' ? null : t('fee_short') + ' ' + feeCell(r.feeAcc, r.derived);
+          return { icon: FUND_ICON[r.type] || 'umbrella', name: r.provider || typeLabel(r.type), sub: [r.plan || typeLabel(r.type), r.track, r.active === false ? t('st_inactive') : null].filter(Boolean).join(' · '), value: r.balance === null ? '—' : disp(r.balance), note: fee, muted: r.active === false };
+        }, t('no_products')));
+        if (rows.length) box.appendChild(fullTable(table([
           [t('provider'), function (r) { return r.provider || '—'; }], [t('plan'), function (r) { return r.plan || typeLabel(r.type); }],
           [t('track'), function (r) { return r.track || '—'; }], [t('account'), function (r) { return r.account || '—'; }, 'num'],
           [t('status'), function (r) { return r.active === null || r.active === undefined ? '—' : r.active ? t('st_active') : t('st_inactive'); }],
           [t('balance'), function (r) { return r.balance === null ? '—' : disp(r.balance); }, 'num'],
           [t('fee_dep'), function (r) { return feeCell(r.feeDep); }, 'num'], [t('fee_bal'), function (r) { return feeCell(r.feeAcc, r.derived); }, 'num'],
           [t('source'), function (r) { return r.src === 'maslaka' ? t('src_maslaka') : t('src_manual'); }]
-        ], rows, { empty: t('no_products'), rowClass: function (r) { return r.active === false ? 'muted' : null; } }));
-        var tot = 0, tAct = 0; rows.forEach(function (r) { tot += n(r.balance); if (r.active !== false) tAct += n(r.balance); });
-        box.appendChild(totalsBox([[t('total') + ' ' + t('balance'), disp(tot), 'big'], [t('total_active'), disp(tAct)], [t('products_count'), fmt(rows.length)]]));
+        ], rows, { empty: t('no_products'), rowClass: function (r) { return r.active === false ? 'muted' : null; } })));
         if (kind === 'hishtalmut') box.appendChild(h('p', { class: 'help', text: t('hish_help') }));
         box.appendChild(editLink(kind === 'pension' ? 'pension' : 'hishtalmut'));
         if (!cmpBox.firstChild) {
@@ -1385,21 +1381,24 @@
     };
   }
 
+  function wealthParts() {
+    var s = calc.summary(), sum = function (kind) { return fundRows(kind).reduce(function (a, r) { return a + n(r.balance); }, 0); };
+    var parts = [['pension.html', 'nav_pension', sum('pension'), 'umbrella'], ['hishtalmut.html', 'nav_hishtalmut', sum('hishtalmut'), 'grad'],
+      ['savings.html', 'nav_savings', (s.cats.cat_cash || 0) + (s.cats.cat_standing || 0) + (s.cats.cat_bank || 0), 'piggy'],
+      ['portfolio.html', 'nav_portfolio', (s.cats.cat_portfolio || 0) + (s.cats.cat_trades || 0), 'chart'], ['options.html', 'nav_options', s.cats.cat_options || 0, 'key']];
+    return { parts: parts, total: parts.reduce(function (a, x) { return a + x[2]; }, 0) };
+  }
+
   /* ---------- category renderers ---------- */
   var pageRenderers = {
     pension: fundPage('pension'),
     hishtalmut: fundPage('hishtalmut'),
     wealth: function (main) {
-      var box = h('div', { class: 'hub' });
+      var box = h('section', { class: 'card', 'aria-label': t('wealth_title') });
       main.appendChild(box);
       function draw() {
-        var s = calc.summary(); box.innerHTML = '';
-        var pens = fundRows('pension').reduce(function (a, r) { return a + n(r.balance); }, 0), hish = fundRows('hishtalmut').reduce(function (a, r) { return a + n(r.balance); }, 0);
-        var sav = (s.cats.cat_cash || 0) + (s.cats.cat_standing || 0) + (s.cats.cat_bank || 0), pf = (s.cats.cat_portfolio || 0) + (s.cats.cat_trades || 0), op = s.cats.cat_options || 0;
-        [['pension.html', 'nav_pension', pens], ['hishtalmut.html', 'nav_hishtalmut', hish], ['savings.html', 'nav_savings', sav], ['portfolio.html', 'nav_portfolio', pf], ['options.html', 'nav_options', op]].forEach(function (x) {
-          box.appendChild(h('a', { class: 'hub-card', href: x[0] }, [h('span', { class: 'k', text: t(x[1]) }), h('span', { class: 'v num', text: disp(x[2]) }), h('span', { class: 'stamp', text: t('open_page') + ' ›' })]));
-        });
-        box.appendChild(totalsBox([[t('wealth_total'), disp(pens + hish + sav + pf + op), 'big']]));
+        var w = wealthParts(); box.innerHTML = '';
+        box.appendChild(rowList(w.parts, function (x) { return { icon: x[3], name: t(x[1]), value: disp(x[2]), note: w.total > 0 ? pct(x[2] / w.total * 100, 0) : null, href: x[0] }; }));
       }
       on('change', draw); on('quotes', draw); draw();
       main.appendChild(editLink('top'));
@@ -1412,7 +1411,10 @@
       main.appendChild(recBox); main.appendChild(fxCard());
       function draw() {
         box.innerHTML = '';
-        box.appendChild(table([[t('name'), function (r) { return r.name; }], [t('kind'), function (r) { return t(r.kind || 'c_checking'); }], [t('balance'), function (r) { var v = toILS(r.balance, r.currency); return v === null ? t('missing_rate') : disp(v); }, 'num'], [t('rate'), function (r) { return pct(n(r.rate), 2); }, 'num'], [t('maturity'), function (r) { return fmtYmd(r.maturity); }]], data.savings.cash));
+        box.appendChild(rowList(data.savings.cash, function (r) {
+          var v = toILS(r.balance, r.currency), k = r.kind || 'c_checking';
+          return { icon: k === 'c_checking' ? 'wallet' : 'piggy', name: r.name || t(k), sub: [r.name && r.name !== t(k) ? t(k) : null, n(r.rate) > 0 ? pct(n(r.rate), 2) : null, r.maturity ? t('maturity') + ' ' + fmtYmd(r.maturity) : null].filter(Boolean).join(' · '), value: v === null ? t('missing_rate') : disp(v) };
+        }));
         var s = 0; data.savings.cash.forEach(function (r) { s += n(toILS(r.balance, r.currency)); }); box.appendChild(totalsBox([[t('total'), disp(s), 'big']])); box.appendChild(editLink('cash'));
         bankBox.innerHTML = '';
         var acc = calc.bankAccounts();
@@ -1450,9 +1452,11 @@
       function draw() {
         pfBox.innerHTML = '';
         var rows = []; data.savings.portfolios.forEach(function (p) { p.rows.forEach(function (r) { var x = calc.portfolioRow(r); rows.push({ pf: p.name, r: r, x: x }); }); });
-        pfBox.appendChild(table([[t('portfolio'), function (o) { return o.pf || '—'; }], [t('ticker'), function (o) { return o.r.ticker; }, 'num'], [t('qty'), function (o) { return fmt(n(o.r.qty), 2); }, 'num'], [t('price'), function (o) { return o.x.price === null ? '—' : money(o.x.price, o.r.currency || 'ILS', 2); }, 'num'], [t('value'), function (o) { return o.x.valueILS === null ? '—' : disp(o.x.valueILS); }, 'num'], [t('pl'), function (o) { return o.x.pl === null ? '—' : disp(o.x.pl) + ' (' + pct(o.x.plPct) + ')'; }, 'num']], rows));
-        var v = 0, c = 0; data.savings.portfolios.forEach(function (p) { var s = calc.portfolio(p); v += s.valueILS; c += s.costILS; });
-        pfBox.appendChild(totalsBox([[t('value'), disp(v), 'big'], [t('pl'), disp(v - c)]])); pfBox.appendChild(editLink('portfolios'));
+        pfBox.appendChild(rowList(rows, function (o) {
+          return { icon: 'chart', name: o.r.ticker, sub: [o.pf, fmt(n(o.r.qty), 2) + ' × ' + (o.x.price === null ? '—' : money(o.x.price, o.r.currency || 'ILS', 2))].filter(Boolean).join(' · '),
+            value: o.x.valueILS === null ? '—' : disp(o.x.valueILS), note: o.x.pl === null ? null : disp(o.x.pl) + ' (' + pct(o.x.plPct) + ')', tone: o.x.pl === null ? null : o.x.pl < 0 ? 'num neg' : 'num pos' };
+        }));
+        pfBox.appendChild(editLink('portfolios'));
         trBox.innerHTML = '';
         var pos = calc.positions();
         trBox.appendChild(table([[t('ticker'), function (p) { return p.symbol; }, 'num'], [t('qty'), function (p) { return fmt(p.qty, 2); }, 'num'], [t('avg_cost'), function (p) { return p.qty > 0 ? money(p.cost / p.qty, p.currency, 2) : '—'; }, 'num'], [t('price'), function (p) { return p.price === null ? '—' : money(p.price, p.currency, 2); }, 'num'], [t('value'), function (p) { return p.valueILS === null ? '—' : disp(p.valueILS); }, 'num'], [t('pl'), function (p) { return p.pl === null ? '—' : disp(p.pl); }, 'num'], [t('realized'), function (p) { return money(p.realized, p.currency, 0); }, 'num']], pos, { empty: t('journal_empty') }));
@@ -1488,9 +1492,12 @@
       function draw() {
         var rows = data.mortgage.tracks;
         box.innerHTML = '';
-        box.appendChild(table([[t('name'), function (r) { return r.name; }], [t('track_type'), function (r) { return t(r.type || 't_prime'); }], [t('balance'), function (r) { return disp(n(r.balance)); }, 'num'], [t('rate'), function (r) { return pct(n(r.rate), 2); }, 'num'], [t('months'), function (r) { return fmt(n(r.months)); }, 'num'], [t('pmt'), function (r) { return disp(nn(r.payment) !== null ? n(r.payment) : calc.mortgage(r).pmt); }, 'num'], [t('interest_left'), function (r) { return disp(calc.mortgage(r).interest); }, 'num']], rows));
-        var b = 0, p = 0; rows.forEach(function (x) { b += n(x.balance); p += nn(x.payment) !== null ? n(x.payment) : calc.mortgage(x).pmt; });
-        box.appendChild(totalsBox([[t('total') + ' ' + t('balance'), disp(b), 'big'], [t('pmt'), disp(p)]])); box.appendChild(h('p', { class: 'help', text: t('mortgage_help') })); box.appendChild(editLink('mortgage'));
+        box.appendChild(rowList(rows, function (r) {
+          return { icon: 'house', name: r.name || t(r.type || 't_prime'), sub: [t(r.type || 't_prime'), pct(n(r.rate), 2), fmt(n(r.months)) + ' ' + t('months_short')].join(' · '),
+            value: disp(n(r.balance)), note: disp(nn(r.payment) !== null ? n(r.payment) : calc.mortgage(r).pmt) + ' ' + t('per_month') };
+        }));
+        if (rows.length) box.appendChild(fullTable(table([[t('name'), function (r) { return r.name; }], [t('track_type'), function (r) { return t(r.type || 't_prime'); }], [t('balance'), function (r) { return disp(n(r.balance)); }, 'num'], [t('rate'), function (r) { return pct(n(r.rate), 2); }, 'num'], [t('months'), function (r) { return fmt(n(r.months)); }, 'num'], [t('pmt'), function (r) { return disp(nn(r.payment) !== null ? n(r.payment) : calc.mortgage(r).pmt); }, 'num'], [t('interest_left'), function (r) { return disp(calc.mortgage(r).interest); }, 'num']], rows)));
+        box.appendChild(h('p', { class: 'help', text: t('mortgage_help') })); box.appendChild(editLink('mortgage'));
         refiBox.innerHTML = '';
         var tot = 0, items = rows.map(function (r) {
           var avg = nn(ins.boi[r.type]); if (avg === null || !(n(r.balance) > 0) || !(n(r.months) > 0)) return null;
@@ -1517,9 +1524,12 @@
       function draw() {
         var rows = data.home.loans.slice().sort(function (a, b) { return n(b.rate) - n(a.rate); });
         box.innerHTML = '';
-        box.appendChild(table([[t('order'), function (r) { return String(rows.indexOf(r) + 1); }, 'num'], [t('lender'), function (r) { return r.lender || r.name || '—'; }], [t('rate'), function (r) { return pct(n(r.rate), 2); }, 'num'], [t('balance'), function (r) { return disp(n(r.balance)); }, 'num'], [t('pmt'), function (r) { return disp(pmtOf(r)); }, 'num'], [t('end_date'), function (r) { return fmtYmd(r.endDate); }], [t('interest_left'), function (r) { return disp(calc.mortgage(r).interest); }, 'num']], rows));
+        box.appendChild(rowList(rows, function (r) {
+          return { icon: 'wallet', name: r.lender || r.name || '—', sub: [pct(n(r.rate), 2), r.endDate ? t('end_date') + ' ' + fmtYmd(r.endDate) : null].filter(Boolean).join(' · '),
+            value: disp(n(r.balance)), note: disp(pmtOf(r)) + ' ' + t('per_month') };
+        }));
+        if (rows.length) box.appendChild(fullTable(table([[t('order'), function (r) { return String(rows.indexOf(r) + 1); }, 'num'], [t('lender'), function (r) { return r.lender || r.name || '—'; }], [t('rate'), function (r) { return pct(n(r.rate), 2); }, 'num'], [t('balance'), function (r) { return disp(n(r.balance)); }, 'num'], [t('pmt'), function (r) { return disp(pmtOf(r)); }, 'num'], [t('end_date'), function (r) { return fmtYmd(r.endDate); }], [t('interest_left'), function (r) { return disp(calc.mortgage(r).interest); }, 'num']], rows)));
         var b = 0, p = 0, i = 0; rows.forEach(function (r) { b += n(r.balance); p += pmtOf(r); i += calc.mortgage(r).interest; });
-        box.appendChild(totalsBox([[t('total') + ' ' + t('balance'), disp(b), 'big'], [t('pmt'), disp(p)], [t('interest_left'), disp(i)]]));
         box.appendChild(h('p', { class: 'help', text: t('avalanche_help') })); box.appendChild(editLink('loans'));
         consBox.innerHTML = '';
         var cr = nn(ins.consolidationRate), rec = [];
@@ -1545,9 +1555,11 @@
       function draw() {
         var rows = data.cards.cards;
         box.innerHTML = '';
-        box.appendChild(table([[t('card_name'), function (r) { return r.name; }], [t('charge'), function (r) { return disp(n(r.charge)); }, 'num'], [t('limit'), function (r) { return disp(n(r.limit)); }, 'num'], [t('utilization'), function (r) { return n(r.limit) > 0 ? pct(n(r.charge) / n(r.limit) * 100, 0) : '—'; }, 'num'], [t('annual_fee'), function (r) { return nn(r.annualFee) === null ? '—' : disp(n(r.annualFee)); }, 'num'], [t('fx_fee'), function (r) { return nn(r.fxFee) === null ? '—' : pct(n(r.fxFee), 2); }, 'num']], rows));
-        var c = 0, l = 0; rows.forEach(function (x) { c += n(x.charge); l += n(x.limit); });
-        box.appendChild(totalsBox([[t('total') + ' ' + t('charge'), disp(c), 'big'], [t('limit'), disp(l)]])); box.appendChild(editLink('cards'));
+        box.appendChild(rowList(rows, function (r) {
+          return { icon: 'card', name: r.name || t('card_name'), sub: n(r.limit) > 0 ? t('utilization') + ' ' + pct(n(r.charge) / n(r.limit) * 100, 0) : null, value: disp(n(r.charge)), note: n(r.limit) > 0 ? t('limit') + ' ' + disp(n(r.limit)) : null };
+        }));
+        if (rows.length) box.appendChild(fullTable(table([[t('card_name'), function (r) { return r.name; }], [t('charge'), function (r) { return disp(n(r.charge)); }, 'num'], [t('limit'), function (r) { return disp(n(r.limit)); }, 'num'], [t('utilization'), function (r) { return n(r.limit) > 0 ? pct(n(r.charge) / n(r.limit) * 100, 0) : '—'; }, 'num'], [t('annual_fee'), function (r) { return nn(r.annualFee) === null ? '—' : disp(n(r.annualFee)); }, 'num'], [t('fx_fee'), function (r) { return nn(r.fxFee) === null ? '—' : pct(n(r.fxFee), 2); }, 'num']], rows)));
+        box.appendChild(editLink('cards'));
         txBox.innerHTML = '';
         var byMonth = {}, feesTx = 0;
         data.journals.cardTx.forEach(function (r) { var m = String(r.date || '').slice(0, 7) || '—'; byMonth[m] = byMonth[m] || { m: m, total: 0, count: 0, fees: 0 }; byMonth[m].total += n(r.amount); byMonth[m].count++; byMonth[m].fees += n(r.fee); feesTx += n(r.fee); });
@@ -2185,20 +2197,70 @@
     setTimeout(function () { if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); } }, 50);
   };
 
+  /* ---------- page hero: the headline number of a page, with its main action ---------- */
+  function fundHero(kind) {
+    return function () {
+      var rows = fundRows(kind), tot = 0, act = 0; rows.forEach(function (r) { tot += n(r.balance); if (r.active !== false) act += n(r.balance); });
+      return { empty: !rows.length, label: t(kind === 'pension' ? 'hero_pension' : 'hero_hish'), value: tot, stats: [[t('total_active'), disp(act)], [t('products_count'), fmt(rows.length)]] };
+    };
+  }
+  var HEROES = {
+    pension: fundHero('pension'), hishtalmut: fundHero('hishtalmut'),
+    wealth: function () { var w = wealthParts(); return { empty: !(w.total > 0), label: t('hero_wealth'), value: w.total, stats: [] }; },
+    savings: function () {
+      var s = calc.summary(), v = (s.cats.cat_cash || 0) + (s.cats.cat_standing || 0) + (s.cats.cat_bank || 0), m = 0;
+      data.savings.standing.forEach(function (r) { m += n(r.monthly); });
+      return { empty: !data.savings.cash.length && !data.savings.standing.length && !(v > 0), label: t('hero_savings'), value: v, stats: m > 0 ? [[t('standing_title'), disp(m) + ' ' + t('per_month')]] : [] };
+    },
+    portfolio: function () {
+      var v = 0, c = 0, rows = 0; data.savings.portfolios.forEach(function (p) { var s = calc.portfolio(p); v += s.valueILS; c += s.costILS; rows += p.rows.length; });
+      return { empty: !rows, label: t('hero_portfolio'), value: v, stats: [[t('pl'), disp(v - c)], [t('cost'), disp(c)]] };
+    },
+    mortgage: function () {
+      var b = 0, p = 0, rows = data.mortgage.tracks; rows.forEach(function (x) { b += n(x.balance); p += nn(x.payment) !== null ? n(x.payment) : calc.mortgage(x).pmt; });
+      return { empty: !rows.length, label: t('hero_mortgage'), value: b, stats: [[t('pmt'), disp(p)]] };
+    },
+    loans: function () {
+      var b = 0, p = 0, i = 0, rows = data.home.loans; rows.forEach(function (r) { var m = calc.mortgage(r); b += n(r.balance); p += nn(r.payment) !== null ? n(r.payment) : m.pmt; i += m.interest; });
+      return { empty: !rows.length, label: t('hero_loans'), value: b, stats: [[t('pmt'), disp(p)], [t('interest_left'), disp(i)]] };
+    },
+    cards: function () {
+      var c = 0, l = 0, rows = data.cards.cards; rows.forEach(function (x) { c += n(x.charge); l += n(x.limit); });
+      return { empty: !rows.length, label: t('hero_cards'), value: c, stats: l > 0 ? [[t('limit'), disp(l)], [t('utilization'), pct(c / l * 100, 0)]] : [] };
+    }
+  };
+  function pageHero(page, lead, pa) {
+    var box = h('section', { class: 'page-hero' });
+    function draw() {
+      var x = HEROES[page](); box.innerHTML = '';
+      if (x.empty) box.appendChild(h('p', { class: 'ph-lead', text: lead }));
+      else {
+        box.appendChild(h('p', { class: 'ph-label', text: x.label }));
+        box.appendChild(h('p', { class: 'ph-big num', text: disp(x.value) }));
+        if (x.stats.length) box.appendChild(h('div', { class: 'ph-stats' }, x.stats.map(function (st) { return h('div', null, [h('span', { text: st[0] }), h('b', { class: 'num', text: st[1] })]); })));
+      }
+      if (pa) box.appendChild(h('a', { class: 'btn primary-action', href: pa[1], text: t(pa[0]) }));
+    }
+    on('change', draw); on('quotes', draw); draw();
+    return box;
+  }
+
   function init() {
     var page = document.body.getAttribute('data-page') || 'home';
     var root = $('portal');
-    chrome(page).forEach(function (e) { root.appendChild(e); });
     var titles = { home: ['home_title', 'home_sub'], wealth: ['wealth_title', 'wealth_sub'], pension: ['pension_title', 'pension_sub'], hishtalmut: ['hish_title', 'hish_sub'], mortgage: ['mortgage_title', 'mortgage_sub'], loans: ['loans_title', 'loans_sub'], cards: ['cards_title', 'cards_sub'], savings: ['savings_title', 'savings_sub'], portfolio: ['portfolio_title', 'portfolio_sub'], budget: ['budget_title', 'budget_sub'], me: ['me_title', 'me_sub'] };
     var EXT = window.PORTAL_PAGES || {};
     if (EXT[page]) titles[page] = EXT[page].title;
     var tt = titles[page] || titles.home;
-    var navE = (window.PORTAL_NAV || []).filter(function (e) { return e.id === page; })[0], parentE = navE && navE.parent && (window.PORTAL_NAV || []).filter(function (e) { return e.id === navE.parent; })[0];
+    var navE = (window.PORTAL_NAV || []).filter(function (e) { return e.id === page; })[0];
     var PRIMARY = { wealth: ['pa_wealth', 'me.html#cash'], pension: ['pa_pension', 'me.html#pension'], hishtalmut: ['pa_hish', 'me.html#hishtalmut'], savings: ['pa_savings', 'me.html#cash'], portfolio: ['pa_portfolio', 'me.html#portfolios'], mortgage: ['pa_mortgage', 'me.html#mortgage'], loans: ['pa_loans', 'me.html#loans'], cards: ['pa_cards', 'me.html#cards'], me: ['pa_me', '#maslaka'] };
     var pa = PRIMARY[page];
-    root.appendChild(h('header', { class: 'top-header' + (page === 'home' ? ' sr-only' : '') }, [
-      parentE && !navE.tab ? h('a', { class: 'back-link', href: parentE.href }, [h('span', { 'aria-hidden': 'true', text: settings.lang === 'he' ? '→ ' : '← ' }), t('back_to').replace('{p}', (parentE.label && (parentE.label[settings.lang] || parentE.label.he)) || '')]) : null,
-      h('h1', { text: t(tt[0]) }), h('p', { text: t(tt[1]) }),
+    chrome(page, page === 'home' ? greeting() : t(tt[0])).forEach(function (e) { root.appendChild(e); });
+    root.appendChild(h('div', { class: 'top-header' + (page === 'home' ? ' sr-only' : '') }, HEROES[page] ? [
+      pageHero(page, t(tt[1]), pa),
+      navE && navE.soon ? h('div', { class: 'notice amber soon-banner', role: 'status', text: t('soon_banner') }) : null
+    ] : [
+      h('p', { text: t(tt[1]) }),
       navE && navE.soon ? h('div', { class: 'notice amber soon-banner', role: 'status', text: t('soon_banner') }) : null,
       pa ? h('a', { class: 'btn btn-primary primary-action', href: pa[1], text: t(pa[0]) }) : null
     ]));

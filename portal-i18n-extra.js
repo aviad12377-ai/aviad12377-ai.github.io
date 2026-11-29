@@ -2,6 +2,8 @@
 (function () {
   var X = {
 he: {
+  full_table: 'כל הפרטים בטבלה', fee_short: 'דמי ניהול', months_short: 'חודשים', per_month: 'לחודש', hero_wealth: 'סך החיסכון, ההשקעות והפנסיה', hero_pension: 'סך הצבירה בפנסיה ובגמל', hero_hish: 'סך הצבירה בקרנות ההשתלמות',
+  hero_savings: 'סך החסכונות והפיקדונות', hero_portfolio: 'שווי תיק ההשקעות', hero_mortgage: 'יתרת המשכנתא', hero_loans: 'יתרת ההלוואות', hero_cards: 'החיוב הקרוב בכרטיסים',
   disclaimer: 'כלי מעקב ואומדן בלבד, לא ייעוץ השקעות. בלי חשבון, הנתונים נשמרים רק בדפדפן במכשיר הזה. עם חשבון, הם נשמרים גם בחשבון הפרטי שלך (ראו פרטיות).',
   nav_wealth: 'חיסכון, השקעות ופנסיה', nav_savings: 'חסכונות ופיקדונות', nav_portfolio: 'תיק השקעות', nav_loans: 'הלוואות', nav_budget: 'תקציב', nav_me: 'האזור האישי',
   wealth_title: 'חיסכון, השקעות ופנסיה', wealth_sub: 'פנסיה, השתלמות, חסכונות, תיק השקעות ואופציות', wealth_total: 'סה"כ בקטגוריה',
@@ -86,6 +88,8 @@ he: {
   g_mortgage_h: 'משכנתא והלוואות', g_mortgage: 'באתר הבנק: "משכנתא" ← "פירוט הלוואות" או בדוח השנתי. לכל מסלול: סוג, ריבית, יתרה, חודשים שנותרו והחזר. להלוואות: מלווה, ריבית, יתרה ותאריך סיום.'
 },
 en: {
+  full_table: 'All details in a table', fee_short: 'Fee', months_short: 'months', per_month: 'a month', hero_wealth: 'Savings, investments and pension', hero_pension: 'Pension and provident balance', hero_hish: 'Study fund balance',
+  hero_savings: 'Savings and deposits', hero_portfolio: 'Portfolio value', hero_mortgage: 'Mortgage balance', hero_loans: 'Loans balance', hero_cards: 'Upcoming card charges',
   disclaimer: 'Tracking and estimation tool only, not investment advice. Without an account, data stays only in this browser. With an account it is also stored in your private account (see Privacy).',
   nav_wealth: 'Savings, investments & pension', nav_savings: 'Savings & deposits', nav_portfolio: 'Portfolio', nav_loans: 'Loans', nav_budget: 'Budget', nav_me: 'My area',
   wealth_title: 'Savings, investments & pension', wealth_sub: 'Pension, study fund, savings, portfolio and options', wealth_total: 'Category total',
@@ -164,6 +168,8 @@ en: {
   g_mortgage_h: 'Mortgage and loans', g_mortgage: 'On the bank site: mortgage → loan details, or the annual statement. Per track: type, rate, balance, remaining months and payment. Loans: lender, rate, balance and end date.'
 },
 es: {
+  full_table: 'Todos los detalles en una tabla', fee_short: 'Comisión', months_short: 'meses', per_month: 'al mes', hero_wealth: 'Ahorro, inversiones y pensión', hero_pension: 'Saldo de pensión y previsión', hero_hish: 'Saldo de fondos de estudios',
+  hero_savings: 'Ahorros y depósitos', hero_portfolio: 'Valor de la cartera', hero_mortgage: 'Saldo de la hipoteca', hero_loans: 'Saldo de préstamos', hero_cards: 'Cargos próximos de tarjetas',
   disclaimer: 'Herramienta de seguimiento y estimación, no asesoramiento de inversión. Sin cuenta, los datos quedan solo en este navegador. Con cuenta, también se guardan en tu cuenta privada (ver Privacidad).',
   nav_wealth: 'Ahorro, inversión y pensión', nav_savings: 'Ahorros y depósitos', nav_portfolio: 'Cartera', nav_loans: 'Préstamos', nav_budget: 'Presupuesto', nav_me: 'Mi área',
   wealth_title: 'Ahorro, inversión y pensión', wealth_sub: 'Pensión, fondo de estudios, ahorros, cartera y opciones', wealth_total: 'Total de la categoría',
