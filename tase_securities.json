@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T15:30:34Z",
-  "source": "Wikidata SPARQL: items with P414 = Tel Aviv Stock Exchange (Q1507974). Security numbers derived from Israeli ISINs. Official TASE APIs were not reachable without a key (HTTP 403 / Data Hub). data.gov.il has no matching dataset.",
+  "generatedAt": "2026-11-30T15:38:18Z",
+  "source": "Wikidata SPARQL: items with P414 = Tel Aviv Stock Exchange (Q1507974). Security numbers derived from Israeli ISINs. Official TASE APIs were not reachable without a key (HTTP 403 / Data Hub). data.gov.il has no matching dataset. Mutual-fund NAVs: funder.co.il (primary, official daily price); Fair public pages as fallback.",
   "count": 3192,
   "withSecurityNumber": 2646,
   "withYahooSymbol": 307,
@@ -522,6 +522,18 @@
       "source": "funder.co.il/fundlist"
     },
     {
+      "id": "5133236",
+      "he": "ATF מחקה (40) אינדקס בנקים וביטוח ישראל",
+      "en": "ATF 40 iNDEX Israel Banks & Insurance Index IL",
+      "symbol": null,
+      "ticker": null,
+      "isin": null,
+      "type": "fund",
+      "manager": "אנליסט",
+      "lastUpdate": "2026-11-26",
+      "source": "funder.co.il/fundlist"
+    },
+    {
       "id": "5139175",
       "he": "ATF מחקה (4A) אינדקס בנקים ישראל",
       "en": "Analyst ATF 4A Israeli Banks iNDEX IL",
@@ -615,18 +627,6 @@
       "type": "fund",
       "manager": "אנליסט",
       "lastUpdate": "2026-11-25",
-      "source": "funder.co.il/fundlist"
-    },
-    {
-      "id": "5133236",
-      "he": "ATF מחקה אינדקס בנקים וביטוח ישראל",
-      "en": "ATF 40 iNDEX Israel Banks & Insurance Index IL",
-      "symbol": null,
-      "ticker": null,
-      "isin": null,
-      "type": "fund",
-      "manager": "אנליסט",
-      "lastUpdate": "2026-11-26",
       "source": "funder.co.il/fundlist"
     },
     {
@@ -9456,6 +9456,18 @@
       "source": "funder.co.il/fundlist"
     },
     {
+      "id": "5136262",
+      "he": "אינווסטור 360 (4D) גמישה",
+      "en": "Investor 360 4D Flexible",
+      "symbol": null,
+      "ticker": null,
+      "isin": null,
+      "type": "fund",
+      "manager": "איילון",
+      "lastUpdate": "2026-11-25",
+      "source": "funder.co.il/fundlist"
+    },
+    {
       "id": "5135801",
       "he": "אינווסטור 360 (4D) מניות חו\"ל",
       "en": "Investor 360 4D Global Equity",
@@ -9471,18 +9483,6 @@
       "id": "5142278",
       "he": "אינווסטור 360 (4D) מניות חו\"ל נקובת דולר",
       "en": "Investor 360 4D Global Stocks Denominated in Dollar",
-      "symbol": null,
-      "ticker": null,
-      "isin": null,
-      "type": "fund",
-      "manager": "איילון",
-      "lastUpdate": "2026-11-25",
-      "source": "funder.co.il/fundlist"
-    },
-    {
-      "id": "5136262",
-      "he": "אינווסטור 360 גמישה",
-      "en": "Investor 360 4D Flexible",
       "symbol": null,
       "ticker": null,
       "isin": null,
@@ -17028,9 +17028,9 @@
       "source": "funder.co.il/fundlist"
     },
     {
-      "id": "5129275",
-      "he": "הראל מחקה (4D)יS&P 500",
-      "en": "Harel Htf 4D S&P 500",
+      "id": "5129283",
+      "he": "הראל מחקה (4D)יNASDAQ 100",
+      "en": "Harel Htf 4D NASDAQ 100",
       "symbol": null,
       "ticker": null,
       "isin": null,
@@ -17040,9 +17040,9 @@
       "source": "funder.co.il/fundlist"
     },
     {
-      "id": "5129283",
-      "he": "הראל מחקה NASDAQ 100",
-      "en": "Harel Htf 4D NASDAQ 100",
+      "id": "5129275",
+      "he": "הראל מחקה (4D)יS&P 500",
+      "en": "Harel Htf 4D S&P 500",
       "symbol": null,
       "ticker": null,
       "isin": null,
@@ -22167,6 +22167,18 @@
       "source": "funder.co.il/fundlist"
     },
     {
+      "id": "5124805",
+      "he": "מור (3B) תיק השקעות 50%",
+      "en": "MORE 3B Portfolio IL 50%",
+      "symbol": null,
+      "ticker": null,
+      "isin": null,
+      "type": "fund",
+      "manager": "מור",
+      "lastUpdate": "2026-11-25",
+      "source": "funder.co.il/fundlist"
+    },
+    {
       "id": "5141411",
       "he": "מור (4A) מניות MID CAP ישראל",
       "en": "More 4A Israel Mid Cap Equities IL",
@@ -22962,18 +22974,6 @@
       "type": "fund",
       "manager": "מור",
       "lastUpdate": "2026-11-26",
-      "source": "funder.co.il/fundlist"
-    },
-    {
-      "id": "5124805",
-      "he": "מור תיק השקעות 50%",
-      "en": "MORE 3B Portfolio IL 50%",
-      "symbol": null,
-      "ticker": null,
-      "isin": null,
-      "type": "fund",
-      "manager": "מור",
-      "lastUpdate": "2026-11-25",
       "source": "funder.co.il/fundlist"
     },
     {
@@ -24015,6 +24015,18 @@
       "source": "funder.co.il/fundlist"
     },
     {
+      "id": "5140504",
+      "he": "מיטב (4A) ת\"א 125 מומנטום",
+      "en": "Meitav 4A TA 125 Momentum",
+      "symbol": null,
+      "ticker": null,
+      "isin": null,
+      "type": "fund",
+      "manager": "מיטב",
+      "lastUpdate": "2026-11-26",
+      "source": "funder.co.il/fundlist"
+    },
+    {
       "id": "5100474",
       "he": "מיטב (4A) ת״א 125",
       "en": "MEITAV 4A T.A 125 IL",
@@ -24246,18 +24258,6 @@
       "type": "fund",
       "manager": "מיטב",
       "lastUpdate": "2026-11-25",
-      "source": "funder.co.il/fundlist"
-    },
-    {
-      "id": "5140504",
-      "he": "מיטב ת\"א 125 מומנטום",
-      "en": "Meitav 4A TA 125 Momentum",
-      "symbol": null,
-      "ticker": null,
-      "isin": null,
-      "type": "fund",
-      "manager": "מיטב",
-      "lastUpdate": "2026-11-26",
       "source": "funder.co.il/fundlist"
     },
     {
@@ -34233,18 +34233,6 @@
       "source": "funder.co.il/fundlist"
     },
     {
-      "id": "5131925",
-      "he": "תכלית TTF אינדקס בנקים ישראל",
-      "en": "Tachlit TTF 40 INDEX ISRAEL BANKS IL",
-      "symbol": null,
-      "ticker": null,
-      "isin": null,
-      "type": "fund",
-      "manager": "מיטב",
-      "lastUpdate": "2026-11-26",
-      "source": "funder.co.il/fundlist"
-    },
-    {
       "id": "5136023",
       "he": "תכלית TTF י(00) אינדקס A-AA לפדיון 2028 (מתגלגל כל 3 שנים)",
       "en": "Tachlit TTF 00 Index A-AA to Maturity 2028 Rolling Every 3 Years IL",
@@ -34728,6 +34716,18 @@
       "id": "5128772",
       "he": "תכלית TTFי (0D)י All-Bond מט\"ח וטופ 5 תל בונד-20 צמודות",
       "en": "Tachlit TTF 0D All-Bond Currency And TOP 5 Tel Bond 20 CPI-Linked IL",
+      "symbol": null,
+      "ticker": null,
+      "isin": null,
+      "type": "fund",
+      "manager": "מיטב",
+      "lastUpdate": "2026-11-26",
+      "source": "funder.co.il/fundlist"
+    },
+    {
+      "id": "5131925",
+      "he": "תכלית TTFי (40) אינדקס בנקים ישראל",
+      "en": "Tachlit TTF 40 INDEX ISRAEL BANKS IL",
       "symbol": null,
       "ticker": null,
       "isin": null,
