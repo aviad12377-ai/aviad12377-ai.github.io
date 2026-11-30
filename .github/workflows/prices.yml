@@ -43,6 +43,13 @@ jobs:
           FUND_NAV_MAX: "4000"   # refresh every stale fund each run (~3 min), not 150 at a time
         run: python3 scripts/fetch_fund_nav.py
 
+      - name: Rebuild market heatmap (TA-35, S&P 100) at most hourly
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          age=$(python3 -c "import json,datetime as d;g=json.load(open('data/heatmap.json'))['generatedAt'].replace('Z','+00:00');print(int((d.datetime.now(d.timezone.utc)-d.datetime.fromisoformat(g)).total_seconds()))" 2>/dev/null || echo 999999)
+          if [ "$age" -gt 3000 ]; then python3 scripts/build_heatmap.py; else echo "heatmap is ${age}s old, skip"; fi
+
       - name: Commit prices and TASE lookup if changed
         run: |
-          bash scripts/commit_data.sh "chore: update prices.json and tase_securities.json" prices.json tase_securities.json
+          bash scripts/commit_data.sh "chore: update prices.json and tase_securities.json" prices.json tase_securities.json data/heatmap.json

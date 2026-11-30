@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "27 5 * * 1"   # weekly, Monday 07:27/08:27 Israel time
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/compare-rates.yml", "scripts/fetch_compare_rates.py"]
 
 permissions:
   contents: write
