@@ -525,6 +525,7 @@
       '<div class="periods" role="group" aria-label="תקופה">' + [['1', 'חודש'], ['6', '6 חודשים'], ['12', 'שנה'], ['36', '3 שנים']].map(function (pt, i) { return '<button class="chip" data-p="' + pt[0] + '" aria-pressed="' + (i === 2) + '">' + pt[1] + '</button>'; }).join('') + '</div>' + heroStats(S) + '</section>' +
       quickActions() +
       '<section class="card" aria-labelledby="al-h"><div class="card-h"><h2 id="al-h">איפה הכסף שלך</h2><a class="more" href="#/savings">הכול ‹</a></div>' + allocBlock(S) + '</section>' +
+      (S.demo ? '' : '<section class="card" aria-labelledby="rt-h"><div class="card-h"><h2 id="rt-h">תשואה לפי תיק</h2></div><div id="rets">' + retBlock(null) + '</div></section>') +
       '</div><div class="stack">' +
       '<section class="card" aria-labelledby="st-h"><div class="card-h"><h2 id="st-h">הצעדים הבאים</h2>' + demoBadge(S) + '</div>' + stepsHtml + '</section>' +
       '<section aria-labelledby="br-h"><h2 class="sec" id="br-h">הסקירה האחרונה של הדסק</h2><div id="brief"><div class="card"><div class="skel h"></div><div class="skel l"></div><div class="skel l" style="width:80%"></div></div></div></section>' +
@@ -572,7 +573,52 @@
       }).catch(function () { if (brief) brief.innerHTML = '<div class="card empty"><b>הסקירה לא נטענה</b>נסה לרענן בעוד רגע.</div>'; });
     }
     loadPrices().then(drawMkts, drawMkts);
+    if (!S.demo) load('../funds.json').then(function (fj) { var el = $('#rets'); if (el) el.innerHTML = retBlock(fj); }, function () {});
   });
+
+  // Return per portfolio: each investment portfolio since purchase, and each pension / gemel / hishtalmut fund by its track's published year-to-date return.
+  function retBlock(fj) {
+    var P = window.Portal; if (!P || !P.data) return '';
+    var d = P.data, groups = [['invest', 'תיקי השקעות'], ['pension', 'פנסיה'], ['gemel', 'קופות גמל'], ['hishtalmut', 'קרנות השתלמות']], rows = { invest: [], pension: [], gemel: [], hishtalmut: [] };
+    (d.savings.portfolios || []).forEach(function (pf) {
+      if (!(pf.rows || []).length) return;
+      var x = P.calc.portfolio(pf);
+      rows.invest.push({ name: pf.name || 'תיק', val: x.valueILS, pl: x.costILS > 0 ? x.pl : null, note: 'מאז הקנייה' + (x.missing ? ' · חסר מחיר ל־' + x.missing : '') });
+    });
+    var jv = 0, jc = 0;
+    (P.calc.positions() || []).forEach(function (p) { if (p.qty > 0 && p.costILS) { jv += p.valueILS || 0; jc += p.costILS; } });
+    if (jc > 0) rows.invest.push({ name: 'יומן מסחר', val: jv, pl: jv - jc, note: 'פוזיציות פתוחות' });
+    function track(r) {
+      if (!fj || !fj.sets || !r.trackId) return null;
+      var set = fj.sets[r.trackSet]; if (!set) return null;
+      return (set.funds || []).filter(function (f) { return String(f.id) === String(r.trackId); })[0] || null;
+    }
+    function fundRow(g, r) {
+      var bal = Number(r.balance) || 0; if (!(bal > 0)) return;
+      var f = track(r), ytd = f && Number.isFinite(Number(f.ytd)) ? Number(f.ytd) : null;
+      var name = String(r.name || '').split(' · ').slice(0, 2).join(' · ');
+      if (ytd === null) {
+        rows[g].push({ name: name, val: bal, pl: null, note: r.trackId ? (fj ? 'אין נתון תשואה למסלול' : 'טוען…') : '<a href="../me.html#' + (g === 'hishtalmut' ? 'hishtalmut' : 'pension') + '">בחר מסלול כדי לראות תשואה</a>', raw: true });
+      } else {
+        rows[g].push({ name: name, val: bal, pl: bal * ytd / (100 + ytd), note: 'מתחילת השנה · תשואת המסלול' + (r.trackName ? ' ' + esc(r.trackName) : ''), raw: true });
+      }
+    }
+    (d.pension.funds || []).forEach(function (r) { fundRow(r.kind === 'k_gemel' || r.kind === 'k_gemel_inv' ? 'gemel' : 'pension', r); });
+    (d.hishtalmut.funds || []).forEach(function (r) { fundRow('hishtalmut', r); });
+    function line(name, pl, base, note, strong) {
+      var right = pl == null ? '<span class="muted">—</span>' : '<span class="' + cls(pl) + '">' + arrow(pl) + ' ' + ils(pl) + (base > 0 ? ' (' + pct(pl / base * 100, true) + ')' : '') + '</span>';
+      return '<div class="ret-row' + (strong ? ' ret-total' : '') + '" style="display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line, rgba(127,127,127,.15))"><span><span style="display:block' + (strong ? ';font-weight:700' : '') + '">' + esc(name) + '</span>' + (note ? '<span class="muted" style="font-size:13px">' + note + '</span>' : '') + '</span><span style="white-space:nowrap;text-align:left' + (strong ? ';font-weight:700' : '') + '">' + right + '</span></div>';
+    }
+    var html = '', any = false;
+    groups.forEach(function (g) {
+      var list = rows[g[0]]; if (!list.length) return; any = true;
+      var known = list.filter(function (x) { return x.pl != null; }), tpl = known.reduce(function (a, x) { return a + x.pl; }, 0), tbase = known.reduce(function (a, x) { return a + (x.val - x.pl); }, 0);
+      html += '<div style="margin-top:12px"><div class="hold-group" style="margin-bottom:2px">' + g[1] + '</div>';
+      if (list.length > 1) html += line('סה״כ ' + g[1], known.length ? tpl : null, tbase, known.length < list.length ? 'רק לפי מה שיש לו נתון' : '', true);
+      html += list.map(function (x) { return line(x.name, x.pl, x.pl != null ? x.val - x.pl : 0, x.raw ? x.note : esc(x.note), false); }).join('') + '</div>';
+    });
+    return any ? html + '<p class="muted" style="font-size:13px;margin-top:10px">בפנסיה, בגמל ובהשתלמות התשואה מחושבת לפי התשואה המפורסמת של המסלול מתחילת השנה, על היתרה הנוכחית. זו הערכה ולא דוח רשמי.</p>' : '<p class="muted">אין עדיין תיקים עם נתונים.</p>';
+  }
 
   function heroStats(S) {
     var liabs = Number(S.debts) || 0, assets = S.summary && Number.isFinite(S.summary.assets) ? S.summary.assets : (Number(S.net) || 0) + liabs;
