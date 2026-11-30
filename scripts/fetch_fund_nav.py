@@ -135,6 +135,20 @@ def tase_fund_updates() -> dict[str, str | None]:
     return out
 
 
+def expected_nav_date() -> str:
+    """Latest weekday (Mon-Fri) before today in Israel: the newest NAV date that should exist."""
+    from datetime import timedelta
+    try:
+        from zoneinfo import ZoneInfo
+        today = datetime.now(ZoneInfo("Asia/Jerusalem")).date()
+    except Exception:
+        today = datetime.now(timezone.utc).date()
+    d = today - timedelta(days=1)
+    while d.weekday() >= 5:  # Sat=5, Sun=6
+        d -= timedelta(days=1)
+    return d.isoformat()
+
+
 def needed_ids(prices: dict) -> list[str]:
     """Universe + extra_tickers always; every listed fund whose NAV is missing or stale.
 
@@ -151,7 +165,9 @@ def needed_ids(prices: dict) -> list[str]:
             continue
         q = quotes.get(fid) or quotes.get(fid + ".TA")
         stored = (q or {}).get("navDate")
-        if q and stored and (not list_date or str(stored) >= str(list_date)):
+        # The Funder list can lag a day or more, so a NAV older than the last
+        # Israeli trading day (Mon-Fri) is refetched even if the list agrees.
+        if q and stored and (not list_date or str(stored) >= str(list_date)) and str(stored) >= expected_nav_date():
             continue
         (stale if q else missing).append(fid)
         seen.add(fid)

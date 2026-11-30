@@ -38,7 +38,9 @@ jobs:
 
       - name: Fetch Israeli mutual-fund NAVs (agorot -> ILS, public prices only)
         continue-on-error: true
-        timeout-minutes: 8
+        timeout-minutes: 10
+        env:
+          FUND_NAV_MAX: "4000"   # refresh every stale fund each run (~3 min), not 150 at a time
         run: python3 scripts/fetch_fund_nav.py
 
       - name: Commit prices and TASE lookup if changed

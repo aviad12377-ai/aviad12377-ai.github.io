@@ -1069,5 +1069,16 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
   window.addEventListener('portal-cloud', function () { lastPath = null; go(); });
+  /* Holdings use the shared quote cache in portal.js. /next/ never refreshed it, so values froze at the last classic visit. Refresh on load, every 10 minutes, and when the tab comes back. */
+  var lastQuoteRefresh = 0;
+  function refreshHoldingQuotes() {
+    var P = window.Portal;
+    if (!P || typeof P.refreshQuotes !== 'function' || Date.now() - lastQuoteRefresh < 60 * 1000) return;
+    lastQuoteRefresh = Date.now();
+    Promise.resolve(P.refreshQuotes(null, true)).then(function () { lastPath = null; go(); }, function () {});
+  }
+  setTimeout(refreshHoldingQuotes, 1500);
+  setInterval(refreshHoldingQuotes, 10 * 60 * 1000);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) refreshHoldingQuotes(); });
   (window.requestIdleCallback || setTimeout)(function () { load('../data/news.json').catch(function () {}); loadPrices().catch(function () {}); });
 })();
