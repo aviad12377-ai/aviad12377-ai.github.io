@@ -43,7 +43,11 @@ def http_text(url: str, timeout: int = 40) -> str:
         "User-Agent": USER_AGENT,
         "Accept": "text/html,application/xhtml+xml",
         "Accept-Language": "he-IL,he,en;q=0.8",
+        "Cache-Control": "no-cache",
+        "Pragma": "no-cache",
     }
+    # Cache-bust: the runner sometimes got a days-old cached copy of the list pages.
+    url = url + ("&" if "?" in url else "?") + "_=" + str(int(time.time()))
     for attempt in range(RETRIES):
         try:
             req = Request(url, headers=headers)
@@ -249,6 +253,8 @@ def main(argv: list[str]) -> int:
     etfs, etf_quotes = parse_etfs(etf_html)
     if not etfs:
         print("WARN: etflist was empty or unparseable.", file=sys.stderr)
+    etf_dates = sorted({(q.get("navDate") or "") for _, q in etf_quotes})
+    print(f"ETF list navDates: {etf_dates[-3:]}")
 
     tase = load_tase(TASE_PATH)
     rows = list(tase.get("securities") or [])
