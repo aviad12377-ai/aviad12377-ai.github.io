@@ -1,0 +1,310 @@
+{
+ "id": "2026-12-03-open",
+ "slot": "open",
+ "kind": "daily",
+ "edition": "פתיחת המסחר בתל אביב",
+ "time": "2026-12-03T10:58+02:00",
+ "date": "03.12.2026",
+ "day": "חמישי",
+ "title": "ת״א 35 עולה 1.81%; חוזה S&P 500 −0.38%; ביטקוין −5.15%",
+ "summary": "ת״א 35 עולה 1.81% ל־4,129.41 ות״א 125 עולה 1.86% ל־4,063.52 (במסחר, 10:43). בת״א 35 בולטות בעליות פאלו אלטו (+9.51%), דוראל אנרגיה (+4.43%), נקסט ויז'ן (+4.36%) ובירידות נייס (−1.30%), איי.סי.אל (−0.89%), טבע (−0.76%). דולר/שקל עולה 0.35% ל־3.258 שקלים. בנעילה האחרונה (02.12) S&P 500 ננעל כמעט ללא שינוי ב־7,401.26, נאסד״ק ננעל בירידה של 0.45% ב־24,689.01 ודאו ג׳ונס ננעל בעלייה של 0.63% ב־51,257.32. בחוזים: חוזה…",
+ "stories": [
+  {
+   "title": "תל אביב",
+   "text": "ת״א 35 עולה 1.81% ל־4,129.41 ות״א 125 עולה 1.86% ל־4,063.52 (במסחר, 10:43). בת״א 35 בולטות בעליות פאלו אלטו (+9.51%), דוראל אנרגיה (+4.43%), נקסט ויז'ן (+4.36%) ובירידות נייס (−1.30%), איי.סי.אל (−0.89%), טבע (−0.76%). דולר/שקל עולה 0.35% ל־3.258 שקלים."
+  },
+  {
+   "title": "וול סטריט",
+   "text": "בנעילה האחרונה (02.12) S&P 500 ננעל כמעט ללא שינוי ב־7,401.26, נאסד״ק ננעל בירידה של 0.45% ב־24,689.01 ודאו ג׳ונס ננעל בעלייה של 0.63% ב־51,257.32. בחוזים: חוזה S&P 500 יורד 0.38% ל־7,386.75 וחוזה נאסד״ק 100 יורד 0.21% ל־27,357.25. ב־S&P 100 ביום המסחר האחרון בולטות בעליות CVS Health (+3.95%), Thermo Fisher (+3.77%), Accenture (+3.41%) ובירידות Sandisk (−4.58%), General Motors (−4.39%), Applied Materials (−4.15%)."
+  },
+  {
+   "title": "אסיה",
+   "text": "ניקיי ננעל בעלייה של 1.61% ב־61,609.90, קוספי ננעל בעלייה של 3.17% ב־5,518.27, טאייוואן ננעל בעלייה של 1.92% ב־42,043.09 והאנג סנג ננעל בירידה של 0.56% ב־22,536.62."
+  },
+  {
+   "title": "אג״ח ומטבעות",
+   "text": "תשואת 10 שנים בארה״ב עלתה ב־2 נקודות בסיס ל־5.08% ואירו/שקל יורד 0.15% ל־3.525 שקלים."
+  },
+  {
+   "title": "סחורות וקריפטו",
+   "text": "נפט WTI יורד 0.75% ל־86.34 דולר לחבית, זהב יורד 0.07% ל־3,676.9 דולר לאונקיה וביטקוין צונח 5.15% ל־55,837 דולר."
+  },
+  {
+   "title": "היום ביומן",
+   "text": "11:00: נאום נשיאת הבנק המרכזי האירופי (אירופה). 17:00: מדד מנהלי הרכש בשירותים (ISM) (ארה״ב)."
+  }
+ ],
+ "indices": [
+  {
+   "group": "ישראל",
+   "name": "ת״א 35",
+   "display": "4,129.41",
+   "change_text": "+1.81%",
+   "dir": "up",
+   "note": "10:43",
+   "live": true
+  },
+  {
+   "group": "ישראל",
+   "name": "ת״א 125",
+   "display": "4,063.52",
+   "change_text": "+1.86%",
+   "dir": "up",
+   "note": "10:43",
+   "live": true
+  },
+  {
+   "group": "ישראל",
+   "name": "דולר/שקל",
+   "display": "3.258",
+   "change_text": "+0.35%",
+   "dir": "up",
+   "note": "10:58",
+   "live": true
+  },
+  {
+   "group": "ישראל",
+   "name": "אירו/שקל",
+   "display": "3.525",
+   "change_text": "−0.15%",
+   "dir": "down",
+   "note": "10:58",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "S&P 500",
+   "display": "7,401.26",
+   "change_text": "−0.04%",
+   "dir": "level",
+   "note": "02.12",
+   "live": false
+  },
+  {
+   "group": "ארה״ב",
+   "name": "נאסד״ק",
+   "display": "24,689.01",
+   "change_text": "−0.45%",
+   "dir": "down",
+   "note": "02.12",
+   "live": false
+  },
+  {
+   "group": "ארה״ב",
+   "name": "דאו ג׳ונס",
+   "display": "51,257.32",
+   "change_text": "+0.63%",
+   "dir": "up",
+   "note": "02.12",
+   "live": false
+  },
+  {
+   "group": "ארה״ב",
+   "name": "ראסל 2000",
+   "display": "2,781.24",
+   "change_text": "+0.55%",
+   "dir": "up",
+   "note": "02.12",
+   "live": false
+  },
+  {
+   "group": "ארה״ב",
+   "name": "מדד הפחד VIX",
+   "display": "18.94",
+   "change_text": "+3.05%",
+   "dir": "up",
+   "note": "10:43",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "חוזה S&P 500",
+   "display": "7,386.75",
+   "change_text": "−0.38%",
+   "dir": "down",
+   "note": "10:48",
+   "live": true
+  },
+  {
+   "group": "אירופה ואסיה",
+   "name": "סטוקס 600",
+   "display": "657.49",
+   "change_text": "+0.22%",
+   "dir": "up",
+   "note": "10:43",
+   "live": true
+  },
+  {
+   "group": "אג״ח",
+   "name": "תשואת 10 שנים בארה״ב",
+   "display": "5.08%",
+   "change_text": "+2 נ״ב",
+   "dir": "up",
+   "note": "02.12",
+   "live": false
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "נפט WTI",
+   "display": "86.34",
+   "change_text": "−0.75%",
+   "dir": "down",
+   "note": "10:48",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "זהב",
+   "display": "3,676.9",
+   "change_text": "−0.07%",
+   "dir": "down",
+   "note": "10:48",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "ביטקוין",
+   "display": "55,837",
+   "change_text": "−5.15%",
+   "dir": "down",
+   "note": "10:58",
+   "live": true
+  }
+ ],
+ "movers": {
+  "il": {
+   "up": [
+    {
+     "sym": "CYBR",
+     "name": "פאלו אלטו",
+     "chg": 9.51
+    },
+    {
+     "sym": "DORL",
+     "name": "דוראל אנרגיה",
+     "chg": 4.43
+    },
+    {
+     "sym": "NXSN",
+     "name": "נקסט ויז'ן",
+     "chg": 4.36
+    }
+   ],
+   "down": [
+    {
+     "sym": "NICE",
+     "name": "נייס",
+     "chg": -1.3
+    },
+    {
+     "sym": "ICL",
+     "name": "איי.סי.אל",
+     "chg": -0.89
+    },
+    {
+     "sym": "TEVA",
+     "name": "טבע",
+     "chg": -0.76
+    }
+   ]
+  },
+  "us": {
+   "up": [
+    {
+     "sym": "CVS",
+     "name": "CVS Health",
+     "chg": 3.95
+    },
+    {
+     "sym": "TMO",
+     "name": "Thermo Fisher",
+     "chg": 3.77
+    },
+    {
+     "sym": "ACN",
+     "name": "Accenture",
+     "chg": 3.41
+    }
+   ],
+   "down": [
+    {
+     "sym": "SNDK",
+     "name": "Sandisk",
+     "chg": -4.58
+    },
+    {
+     "sym": "GM",
+     "name": "General Motors",
+     "chg": -4.39
+    },
+    {
+     "sym": "AMAT",
+     "name": "Applied Materials",
+     "chg": -4.15
+    }
+   ]
+  }
+ },
+ "calendar": [
+  {
+   "when": "2026-12-03T11:00+02:00",
+   "day": "חמישי",
+   "hm": "11:00",
+   "title": "נאום נשיאת הבנק המרכזי האירופי",
+   "country": "אירופה",
+   "impact": "בינונית",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "when": "2026-12-03T17:00+02:00",
+   "day": "חמישי",
+   "hm": "17:00",
+   "title": "מדד מנהלי הרכש בשירותים (ISM)",
+   "country": "ארה״ב",
+   "impact": "בינונית",
+   "forecast": "54.6",
+   "previous": "54.5"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "עליות קלות במסחר באירופה; הביטקוין צונח בחדות",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001566101#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "עליות חדות בת\"א על רקע הדרמה הפוליטית; השקל מתחזק",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001566046#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "על רקע הדרמה הפוליטית: זינוק בבורסה בתל אביב",
+   "source": "ynet כלכלה",
+   "url": "https://www.ynet.co.il/economy/article/hk9ybj0kql",
+   "lang": "he"
+  },
+  {
+   "title": "ECB May Conclude December Rate Hike Is Warranted, Rehn Says",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-may-conclude-december-rate-hike-is-warranted-rehn-says",
+   "lang": "en"
+  },
+  {
+   "title": "Tech companies issue urgent call for advanced security over AI threat",
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+   "lang": "en"
+  },
+  {
+   "title": "Bitcoin drifts toward $56,000 as crypto selloff deepens",
+   "source": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4678996-bitcoin-drifts-toward-56000-as-crypto-selloff-deepens?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "lang": "en"
+  }
+ ],
+ "source_note": "נתוני שוק ציבוריים (עשויים להתעכב עד 20 דקות), כותרות מאתרי החדשות ולוח אירועים ציבורי.",
+ "disclaimer": "מידע כללי בלבד, לא ייעוץ. אין כאן המלצה לקנות, למכור או להחזיק נייר ערך כלשהו."
+}
