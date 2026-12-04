@@ -1,0 +1,272 @@
+{
+ "id": "2026-12-04-close",
+ "slot": "close",
+ "kind": "daily",
+ "edition": "סגירת המסחר",
+ "time": "2026-12-04T23:39+02:00",
+ "date": "04.12.2026",
+ "day": "שישי",
+ "title": "וול סטריט ננעלה בירידה: S&P 500 −1.47%, נאסד״ק −2.37%; ת״א 35 ללא שינוי; ביטקוין −8.95%",
+ "summary": "ת״א 35 ננעל כמעט ללא שינוי ב־4,190.95 ות״א 125 ננעל כמעט ללא שינוי ב־4,120.55 (בנעילה, 13:44). בת״א 35 בולטות בעליות או.פי.סי אנרגיה (+2.63%), אורמת (+2.53%), אלביט מערכות (+1.95%) ובירידות טאואר (−3.07%), טבע (−1.66%), קמטק (−1.54%). דולר/שקל עולה 0.56% ל־3.283 שקלים. S&P 500 ננעל בירידה של 1.47% ב־7,297.07, נאסד״ק ננעל בירידה של 2.37% ב־24,186.78 ודאו ג׳ונס ננעל בירידה של 0.77% ב־50,760.79 (בנעילה). ראסל 2000…",
+ "stories": [
+  {
+   "title": "תל אביב",
+   "text": "ת״א 35 ננעל כמעט ללא שינוי ב־4,190.95 ות״א 125 ננעל כמעט ללא שינוי ב־4,120.55 (בנעילה, 13:44). בת״א 35 בולטות בעליות או.פי.סי אנרגיה (+2.63%), אורמת (+2.53%), אלביט מערכות (+1.95%) ובירידות טאואר (−3.07%), טבע (−1.66%), קמטק (−1.54%). דולר/שקל עולה 0.56% ל־3.283 שקלים."
+  },
+  {
+   "title": "וול סטריט",
+   "text": "S&P 500 ננעל בירידה של 1.47% ב־7,297.07, נאסד״ק ננעל בירידה של 2.37% ב־24,186.78 ודאו ג׳ונס ננעל בירידה של 0.77% ב־50,760.79 (בנעילה). ראסל 2000 ננעל בירידה של 0.21% ב־2,772.90 ומדד הפחד VIX ננעל בעלייה של 17.39% ב־21.67. ב־S&P 100 בולטות בעליות General Motors (+3.44%), American Tower (+3.30%), Altria (+2.79%) ובירידות Oracle (−9.44%), AMD (−8.01%), Broadcom (−7.82%)."
+  },
+  {
+   "title": "אג״ח ומטבעות",
+   "text": "תשואת 10 שנים בארה״ב ירדה ב־5 נקודות בסיס ל־5.02% ואירו/שקל עולה 0.34% ל־3.556 שקלים."
+  },
+  {
+   "title": "סחורות וקריפטו",
+   "text": "נפט WTI יורד 1.59% ל־83.02 דולר לחבית, זהב עולה 1.00% ל־3,808.7 דולר לאונקיה וביטקוין צונח 8.95% ל־48,041 דולר."
+  }
+ ],
+ "indices": [
+  {
+   "group": "ישראל",
+   "name": "ת״א 35",
+   "display": "4,190.95",
+   "change_text": "−0.05%",
+   "dir": "level",
+   "note": "13:44",
+   "live": false
+  },
+  {
+   "group": "ישראל",
+   "name": "ת״א 125",
+   "display": "4,120.55",
+   "change_text": "−0.00%",
+   "dir": "level",
+   "note": "13:48",
+   "live": false
+  },
+  {
+   "group": "ישראל",
+   "name": "דולר/שקל",
+   "display": "3.283",
+   "change_text": "+0.56%",
+   "dir": "up",
+   "note": "23:39",
+   "live": true
+  },
+  {
+   "group": "ישראל",
+   "name": "אירו/שקל",
+   "display": "3.556",
+   "change_text": "+0.34%",
+   "dir": "up",
+   "note": "23:39",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "S&P 500",
+   "display": "7,297.07",
+   "change_text": "−1.47%",
+   "dir": "down",
+   "note": "23:20",
+   "live": false
+  },
+  {
+   "group": "ארה״ב",
+   "name": "נאסד״ק",
+   "display": "24,186.78",
+   "change_text": "−2.37%",
+   "dir": "down",
+   "note": "23:39",
+   "live": false
+  },
+  {
+   "group": "ארה״ב",
+   "name": "דאו ג׳ונס",
+   "display": "50,760.79",
+   "change_text": "−0.77%",
+   "dir": "down",
+   "note": "23:20",
+   "live": false
+  },
+  {
+   "group": "ארה״ב",
+   "name": "ראסל 2000",
+   "display": "2,772.90",
+   "change_text": "−0.21%",
+   "dir": "down",
+   "note": "23:02",
+   "live": false
+  },
+  {
+   "group": "ארה״ב",
+   "name": "מדד הפחד VIX",
+   "display": "21.67",
+   "change_text": "+17.39%",
+   "dir": "up",
+   "note": "23:15",
+   "live": false
+  },
+  {
+   "group": "אירופה ואסיה",
+   "name": "סטוקס 600",
+   "display": "656.60",
+   "change_text": "−0.01%",
+   "dir": "level",
+   "note": "19:00",
+   "live": false
+  },
+  {
+   "group": "אג״ח",
+   "name": "תשואת 10 שנים בארה״ב",
+   "display": "5.02%",
+   "change_text": "−5 נ״ב",
+   "dir": "down",
+   "note": "21:59",
+   "live": false
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "נפט WTI",
+   "display": "83.02",
+   "change_text": "−1.59%",
+   "dir": "down",
+   "note": "23:29",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "זהב",
+   "display": "3,808.7",
+   "change_text": "+1.00%",
+   "dir": "up",
+   "note": "23:29",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "ביטקוין",
+   "display": "48,041",
+   "change_text": "−8.95%",
+   "dir": "down",
+   "note": "23:39",
+   "live": true
+  }
+ ],
+ "movers": {
+  "il": {
+   "up": [
+    {
+     "sym": "OPCE",
+     "name": "או.פי.סי אנרגיה",
+     "chg": 2.63
+    },
+    {
+     "sym": "ORA",
+     "name": "אורמת",
+     "chg": 2.53
+    },
+    {
+     "sym": "ESLT",
+     "name": "אלביט מערכות",
+     "chg": 1.95
+    }
+   ],
+   "down": [
+    {
+     "sym": "TSEM",
+     "name": "טאואר",
+     "chg": -3.07
+    },
+    {
+     "sym": "TEVA",
+     "name": "טבע",
+     "chg": -1.66
+    },
+    {
+     "sym": "CAMT",
+     "name": "קמטק",
+     "chg": -1.54
+    }
+   ]
+  },
+  "us": {
+   "up": [
+    {
+     "sym": "GM",
+     "name": "General Motors",
+     "chg": 3.44
+    },
+    {
+     "sym": "AMT",
+     "name": "American Tower",
+     "chg": 3.3
+    },
+    {
+     "sym": "MO",
+     "name": "Altria",
+     "chg": 2.79
+    }
+   ],
+   "down": [
+    {
+     "sym": "ORCL",
+     "name": "Oracle",
+     "chg": -9.44
+    },
+    {
+     "sym": "AMD",
+     "name": "AMD",
+     "chg": -8.01
+    },
+    {
+     "sym": "AVGO",
+     "name": "Broadcom",
+     "chg": -7.82
+    }
+   ]
+  }
+ },
+ "calendar": [],
+ "headlines": [
+  {
+   "title": "וול סטריט ננעלה בירידות חדות ואנבידיה שוב במוקד; הביטקוין צלל",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001566347#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "זוהו מספר חשודים מעבר לגבול בתוך סוריה, צה\"ל תקף אותם",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001566343#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "המדען הישראלי שחתם על עסקת ענק עם אלי לילי: \"נרפא יותר מחלות עם AI, אבל לא נהפוך לבני אלמוות\"",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001566310#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "Nvidia stock tumbles as new AI concerns spook investors",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+   "lang": "en"
+  },
+  {
+   "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+   "lang": "en"
+  },
+  {
+   "title": "Nvidia Slides 8% on Filing Concerns as Anthropic Surges Ahead of Nasdaq 100 Debut | Closing Bell",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-slides-as-anthropic-surges-closing-bell-video",
+   "lang": "en"
+  }
+ ],
+ "source_note": "נתוני שוק ציבוריים (עשויים להתעכב עד 20 דקות), כותרות מאתרי החדשות ולוח אירועים ציבורי.",
+ "disclaimer": "מידע כללי בלבד, לא ייעוץ. אין כאן המלצה לקנות, למכור או להחזיק נייר ערך כלשהו."
+}
