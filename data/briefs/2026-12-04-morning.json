@@ -1,0 +1,288 @@
+{
+ "id": "2026-12-04-morning",
+ "slot": "morning",
+ "kind": "daily",
+ "edition": "מבזק בוקר",
+ "time": "2026-12-04T07:50+02:00",
+ "date": "04.12.2026",
+ "day": "שישי",
+ "title": "קוספי צונח 4.44%; חוזה S&P 500 −1.19%; ביטקוין −12.10%",
+ "summary": "הבורסה בתל אביב לא נסחרת כרגע. ת״א 35 ננעל בעלייה של 3.37% ב־4,192.92 ביום המסחר האחרון (03.12). בנעילה האחרונה (03.12) S&P 500 ננעל בעלייה של 0.06% ב־7,405.98, נאסד״ק ננעל בעלייה של 0.34% ב־24,773.02 ודאו ג׳ונס ננעל בירידה של 0.20% ב־51,156.87. בחוזים: חוזה S&P 500 יורד 1.19% ל־7,327.50 וחוזה נאסד״ק 100 צונח 2.36% ל־27,003.25. ב־S&P 100 ביום המסחר האחרון בולטות בעליות Palo Alto Networks (+14.17%), IBM (+8.71%),…",
+ "stories": [
+  {
+   "title": "תל אביב",
+   "text": "הבורסה בתל אביב לא נסחרת כרגע. ת״א 35 ננעל בעלייה של 3.37% ב־4,192.92 ביום המסחר האחרון (03.12)."
+  },
+  {
+   "title": "וול סטריט",
+   "text": "בנעילה האחרונה (03.12) S&P 500 ננעל בעלייה של 0.06% ב־7,405.98, נאסד״ק ננעל בעלייה של 0.34% ב־24,773.02 ודאו ג׳ונס ננעל בירידה של 0.20% ב־51,156.87. בחוזים: חוזה S&P 500 יורד 1.19% ל־7,327.50 וחוזה נאסד״ק 100 צונח 2.36% ל־27,003.25. ב־S&P 100 ביום המסחר האחרון בולטות בעליות Palo Alto Networks (+14.17%), IBM (+8.71%), Cisco (+7.51%) ובירידות Salesforce (−4.93%), Abbott (−3.74%), Meta (−2.91%)."
+  },
+  {
+   "title": "אסיה",
+   "text": "ניקיי צונח 2.61% ל־60,001.18, קוספי צונח 4.44% ל־5,273.37, טאייוואן ננעל בירידה של 2.61% ב־40,945.95 והאנג סנג יורד 1.06% ל־22,297.79."
+  },
+  {
+   "title": "אג״ח ומטבעות",
+   "text": "תשואת 10 שנים בארה״ב ננעלה סביב 5.08%, דולר/שקל עולה 0.40% ל־3.277 שקלים ואירו/שקל יורד 0.06% ל־3.542 שקלים."
+  },
+  {
+   "title": "סחורות וקריפטו",
+   "text": "נפט WTI יורד 1.01% ל־83.51 דולר לחבית, זהב צונח 2.47% ל־3,677.7 דולר לאונקיה וביטקוין צונח 12.10% ל־51,744 דולר."
+  },
+  {
+   "title": "היום ביומן",
+   "text": "15:30: דוח התעסוקה (משרות חדשות) (ארה״ב). 15:30: שיעור האבטלה (ארה״ב). 17:00: סנטימנט הצרכנים (מישיגן) (ארה״ב)."
+  }
+ ],
+ "indices": [
+  {
+   "group": "אירופה ואסיה",
+   "name": "ניקיי",
+   "display": "60,001.18",
+   "change_text": "−2.61%",
+   "dir": "down",
+   "note": "07:35",
+   "live": true
+  },
+  {
+   "group": "אירופה ואסיה",
+   "name": "קוספי",
+   "display": "5,273.37",
+   "change_text": "−4.44%",
+   "dir": "down",
+   "note": "07:30",
+   "live": true
+  },
+  {
+   "group": "אירופה ואסיה",
+   "name": "טאייוואן",
+   "display": "40,945.95",
+   "change_text": "−2.61%",
+   "dir": "down",
+   "note": "07:30",
+   "live": false
+  },
+  {
+   "group": "אירופה ואסיה",
+   "name": "האנג סנג",
+   "display": "22,297.79",
+   "change_text": "−1.06%",
+   "dir": "down",
+   "note": "07:35",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "חוזה S&P 500",
+   "display": "7,327.50",
+   "change_text": "−1.19%",
+   "dir": "down",
+   "note": "07:40",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "חוזה נאסד״ק 100",
+   "display": "27,003.25",
+   "change_text": "−2.36%",
+   "dir": "down",
+   "note": "07:39",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "S&P 500",
+   "display": "7,405.98",
+   "change_text": "+0.06%",
+   "dir": "up",
+   "note": "03.12",
+   "live": false
+  },
+  {
+   "group": "ארה״ב",
+   "name": "נאסד״ק",
+   "display": "24,773.02",
+   "change_text": "+0.34%",
+   "dir": "up",
+   "note": "03.12",
+   "live": false
+  },
+  {
+   "group": "ארה״ב",
+   "name": "דאו ג׳ונס",
+   "display": "51,156.87",
+   "change_text": "−0.20%",
+   "dir": "down",
+   "note": "03.12",
+   "live": false
+  },
+  {
+   "group": "ישראל",
+   "name": "ת״א 35",
+   "display": "4,192.92",
+   "change_text": "+3.37%",
+   "dir": "up",
+   "note": "03.12",
+   "live": false
+  },
+  {
+   "group": "ישראל",
+   "name": "דולר/שקל",
+   "display": "3.277",
+   "change_text": "+0.40%",
+   "dir": "up",
+   "note": "07:50",
+   "live": true
+  },
+  {
+   "group": "אג״ח",
+   "name": "תשואת 10 שנים בארה״ב",
+   "display": "5.08%",
+   "change_text": "0 נ״ב",
+   "dir": "level",
+   "note": "03.12",
+   "live": false
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "נפט WTI",
+   "display": "83.51",
+   "change_text": "−1.01%",
+   "dir": "down",
+   "note": "07:39",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "זהב",
+   "display": "3,677.7",
+   "change_text": "−2.47%",
+   "dir": "down",
+   "note": "07:39",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "ביטקוין",
+   "display": "51,744",
+   "change_text": "−12.10%",
+   "dir": "down",
+   "note": "07:49",
+   "live": true
+  }
+ ],
+ "movers": {
+  "il": {
+   "up": [],
+   "down": []
+  },
+  "us": {
+   "up": [
+    {
+     "sym": "PANW",
+     "name": "Palo Alto Networks",
+     "chg": 14.17
+    },
+    {
+     "sym": "IBM",
+     "name": "IBM",
+     "chg": 8.71
+    },
+    {
+     "sym": "CSCO",
+     "name": "Cisco",
+     "chg": 7.51
+    }
+   ],
+   "down": [
+    {
+     "sym": "CRM",
+     "name": "Salesforce",
+     "chg": -4.93
+    },
+    {
+     "sym": "ABT",
+     "name": "Abbott",
+     "chg": -3.74
+    },
+    {
+     "sym": "META",
+     "name": "Meta",
+     "chg": -2.91
+    }
+   ]
+  }
+ },
+ "calendar": [
+  {
+   "when": "2026-12-04T15:30+02:00",
+   "day": "שישי",
+   "hm": "15:30",
+   "title": "דוח התעסוקה (משרות חדשות)",
+   "country": "ארה״ב",
+   "impact": "גבוהה",
+   "forecast": "92K",
+   "previous": "165K"
+  },
+  {
+   "when": "2026-12-04T15:30+02:00",
+   "day": "שישי",
+   "hm": "15:30",
+   "title": "שיעור האבטלה",
+   "country": "ארה״ב",
+   "impact": "גבוהה",
+   "forecast": "4.1%",
+   "previous": "4.1%"
+  },
+  {
+   "when": "2026-12-04T17:00+02:00",
+   "day": "שישי",
+   "hm": "17:00",
+   "title": "סנטימנט הצרכנים (מישיגן)",
+   "country": "ארה״ב",
+   "impact": "בינונית",
+   "forecast": "53.4",
+   "previous": "51.0"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "חמישה דברים שכדאי לדעת לקראת פתיחת המסחר בבורסה",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001566260#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "נעילה מעורבת בוול סטריט; פאלו אלטו זינקה ב-14%, סטרטג'י נפלה",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001566101#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "לכל ילד הדרך שלו",
+   "source": "ynet כלכלה",
+   "url": "https://www.ynet.co.il/economy/localjerusalem/article/rk11sbdbyxx",
+   "lang": "he"
+  },
+  {
+   "title": "The big November jobs report will be released Friday. Here's what to expect",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+   "lang": "en"
+  },
+  {
+   "title": "Nasdaq futures slide 1.6% on OpenAI funding questions; nonfarm payrolls awaited",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-flat-amid-023100991.html?.tsrc=rss",
+   "lang": "en"
+  },
+  {
+   "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/articles/asian-shares-fall-us-stocks-053600516.html?.tsrc=rss",
+   "lang": "en"
+  }
+ ],
+ "source_note": "נתוני שוק ציבוריים (עשויים להתעכב עד 20 דקות), כותרות מאתרי החדשות ולוח אירועים ציבורי.",
+ "disclaimer": "מידע כללי בלבד, לא ייעוץ. אין כאן המלצה לקנות, למכור או להחזיק נייר ערך כלשהו."
+}
