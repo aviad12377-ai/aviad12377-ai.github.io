@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:03+02:00",
+ "updated": "2026-12-08T05:11+02:00",
  "disclaimer": "כותרות ותקצירים קצרים מאתרי החדשות, עם קישור לכתבה המלאה. מידע בלבד, לא ייעוץ.",
  "sources": [
   "AP",
@@ -56,14 +56,14 @@
    "id": "calcalist",
    "source": "כלכליסט",
    "ok": true,
-   "count": 19,
+   "count": 20,
    "error": null
   },
   {
    "id": "bizportal",
    "source": "ביזפורטל",
    "ok": true,
-   "count": 11,
+   "count": 10,
    "error": null
   },
   {
@@ -237,6 +237,78 @@
  ],
  "items": [
   {
+   "id": "5fdc78c53c63bc",
+   "title": "Toro reports Q3 results",
+   "snippet": "",
+   "url": "https://seekingalpha.com/news/4680184-toro-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "feed": "seekingalpha",
+   "lang": "en",
+   "cats": [
+    "stocks"
+   ],
+   "time": "2026-12-08T05:07+02:00",
+   "score": 0
+  },
+  {
+   "id": "c546e5cf70d00f",
+   "title": "Virco Manufacturing reports Q3 results",
+   "snippet": "",
+   "url": "https://seekingalpha.com/news/4680183-virco-manufacturing-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "feed": "seekingalpha",
+   "lang": "en",
+   "cats": [
+    "stocks"
+   ],
+   "time": "2026-12-08T05:06+02:00",
+   "score": 0
+  },
+  {
+   "id": "a7de9b84825829",
+   "title": "Australia charges man over alleged China foreign interference",
+   "snippet": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
+   "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
+   "source": "CNBC",
+   "feed": "cnbc-top",
+   "lang": "en",
+   "cats": [
+    "us"
+   ],
+   "time": "2026-12-08T05:05+02:00",
+   "score": 0
+  },
+  {
+   "id": "605bf4e4d82c42",
+   "title": "Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports",
+   "snippet": "",
+   "url": "https://www.investing.com/news/stock-market-news/some-nvidia-directors-want-more-time-to-submit-delayed-10q-semafor-reports-5072374",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-08T04:57+02:00",
+   "score": 3,
+   "also": []
+  },
+  {
+   "id": "71f10e7bd828e6",
+   "title": "Why one Nvidia bull keeps less tech than the S&P 500",
+   "snippet": "George Seay, founder and chairman of Annandale Capital, explains why he is buying select AI stocks while putting a greater share of his portfolio into energy.",
+   "url": "https://www.thestreet.com/investing/why-one-nvidia-bull-keeps-less-tech-than-the-sp-500?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "feed": "yahoo-spx",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-08T04:57+02:00",
+   "score": 3
+  },
+  {
    "id": "eded943a93d478",
    "title": "West Pharmaceutical declares $0.26 dividend",
    "snippet": "",
@@ -279,6 +351,36 @@
    "score": 0
   },
   {
+   "id": "4b6280fbe53133",
+   "title": "\"Slow down,\" says Anthropic CEO. AI sold this chip giant after a 227% gain",
+   "snippet": "",
+   "url": "https://www.investing.com/news/stock-market-news/slow-down-says-anthropic-ceo-ai-sold-this-chip-giant-after-a-227-gain-5072373",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-08T04:54+02:00",
+   "score": 0,
+   "also": []
+  },
+  {
+   "id": "c662a1fbc67700",
+   "title": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
+   "snippet": "",
+   "url": "https://www.investing.com/news/economy-news/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat-5071996",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "us"
+   ],
+   "time": "2026-12-08T04:54+02:00",
+   "score": 0,
+   "also": []
+  },
+  {
    "id": "5647742d7e3978",
    "title": "Mexico Equity & Income Fund declares $1.90 dividend",
    "snippet": "",
@@ -306,21 +408,6 @@
    ],
    "time": "2026-12-08T04:52+02:00",
    "score": 6
-  },
-  {
-   "id": "95f3af50f8564a",
-   "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-   "snippet": "The Nasdaq nearly triggered a highly bearish market signal Monday as Tesla, Nvidia, Anthropic and CrowdStrike led big losers.",
-   "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "feed": "yahoo-spx",
-   "lang": "en",
-   "cats": [
-    "us",
-    "stocks"
-   ],
-   "time": "2026-12-08T04:52+02:00",
-   "score": 3
   },
   {
    "id": "9ae45f5be1569d",
@@ -351,17 +438,74 @@
    "score": 0
   },
   {
-   "id": "f596c1072bf269",
-   "title": "Korn Ferry declares $0.55 dividend",
+   "id": "399633f1f98158",
+   "title": "China’s November exports grow 30.2% y/y, trade surplus hits $1.16 trillion",
    "snippet": "",
-   "url": "https://seekingalpha.com/news/4680176-korn-ferry-declares-0_55-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "feed": "seekingalpha",
+   "url": "https://www.investing.com/news/economy-news/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-5072368",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-08T04:48+02:00",
+   "score": 0,
+   "also": []
+  },
+  {
+   "id": "f41973234f19e1",
+   "title": "Atlanta Braves Holdings officer sells $332,701 in stock",
+   "snippet": "",
+   "url": "https://www.investing.com/news/insider-trading-news/atlanta-braves-holdings-officer-sells-332701-in-stock-93CH-5072366",
+   "source": "Investing.com",
+   "feed": "investing-news",
    "lang": "en",
    "cats": [
     "stocks"
    ],
-   "time": "2026-12-08T04:49+02:00",
+   "time": "2026-12-08T04:46+02:00",
+   "score": 0
+  },
+  {
+   "id": "246ab53c9e2aae",
+   "title": "Atlanta Braves Holdings CFO sells $332,617 in series C stock",
+   "snippet": "",
+   "url": "https://www.investing.com/news/insider-trading-news/atlanta-braves-holdings-cfo-sells-332617-in-series-c-stock-93CH-5072367",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "stocks"
+   ],
+   "time": "2026-12-08T04:46+02:00",
+   "score": 0
+  },
+  {
+   "id": "d120cb4fbee395",
+   "title": "Atlanta Braves Holdings executive sells $482,093 in company stock",
+   "snippet": "",
+   "url": "https://www.investing.com/news/insider-trading-news/atlanta-braves-holdings-executive-sells-482093-in-company-stock-93CH-5072365",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "stocks"
+   ],
+   "time": "2026-12-08T04:46+02:00",
+   "score": 0
+  },
+  {
+   "id": "492a1c408e16f0",
+   "title": "Gigacloud Technology president sells $216,243 in company stock",
+   "snippet": "",
+   "url": "https://www.investing.com/news/insider-trading-news/gigacloud-technology-president-sells-216243-in-company-stock-93CH-5072364",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "stocks"
+   ],
+   "time": "2026-12-08T04:45+02:00",
    "score": 0
   },
   {
@@ -425,16 +569,15 @@
    "score": 0
   },
   {
-   "id": "e20e7466a98a6f",
+   "id": "cb78ee9f35ef7c",
    "title": "China Trade Surplus Swells Closer to Record Despite Import Surge",
    "snippet": "China’s trade surplus ballooned to $1.16 trillion through November, inching closer to last year’s record as Beijing leans ever more heavily on exports to power growth.",
    "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-trade-surplus-swells-closer-to-record-despite-import-surge",
    "source": "Bloomberg",
-   "feed": "bloomberg-markets",
+   "feed": "bloomberg-econ",
    "lang": "en",
    "cats": [
-    "us",
-    "stocks"
+    "macro"
    ],
    "time": "2026-12-08T04:36+02:00",
    "score": 6
@@ -469,93 +612,46 @@
    "score": 0
   },
   {
-   "id": "cc62436df28a5e",
-   "title": "Tyra Biosciences VP of finance sells $224,257 in company stock",
-   "snippet": "",
-   "url": "https://www.investing.com/news/insider-trading-news/tyra-biosciences-vp-of-finance-sells-224257-in-company-stock-93CH-5072351",
-   "source": "Investing.com",
-   "feed": "investing-news",
-   "lang": "en",
-   "cats": [
-    "stocks"
-   ],
-   "time": "2026-12-08T04:31+02:00",
-   "score": 0
-  },
-  {
-   "id": "548c2591ec32c4",
-   "title": "Justin Mateen buys $2.1M in American Bitcoin shares",
-   "snippet": "",
-   "url": "https://www.investing.com/news/insider-trading-news/justin-mateen-buys-21m-in-american-bitcoin-shares-93CH-5072349",
-   "source": "Investing.com",
-   "feed": "investing-news",
-   "lang": "en",
-   "cats": [
-    "crypto",
-    "us",
-    "stocks"
-   ],
-   "time": "2026-12-08T04:30+02:00",
-   "score": 0
-  },
-  {
-   "id": "635aa8c65e3e94",
-   "title": "GSI Technology CFO buys $29,570 in company stock",
-   "snippet": "",
-   "url": "https://www.investing.com/news/insider-trading-news/gsi-technology-cfo-buys-29570-in-company-stock-93CH-5072348",
-   "source": "Investing.com",
-   "feed": "investing-news",
-   "lang": "en",
-   "cats": [
-    "stocks"
-   ],
-   "time": "2026-12-08T04:30+02:00",
-   "score": 0
-  },
-  {
-   "id": "a31b89d9011200",
+   "id": "cf3630286cd72b",
    "title": "Why is Collins Foods stock plunging today?",
    "snippet": "",
    "url": "https://www.investing.com/news/stock-market-news/why-is-collins-foods-stock-plunging-today-93CH-5072341",
    "source": "Investing.com",
-   "feed": "investing-news",
+   "feed": "investing-stocks",
    "lang": "en",
    "cats": [
     "stocks"
    ],
    "time": "2026-12-08T04:22+02:00",
-   "score": 0,
-   "also": []
+   "score": 0
   },
   {
-   "id": "d3af71888c5f63",
+   "id": "562926394f81ba",
    "title": "Why is Worley stock rising today?",
    "snippet": "",
    "url": "https://www.investing.com/news/stock-market-news/why-is-worley-stock-rising-today-93CH-5072340",
    "source": "Investing.com",
-   "feed": "investing-news",
+   "feed": "investing-stocks",
    "lang": "en",
    "cats": [
     "stocks"
    ],
    "time": "2026-12-08T04:22+02:00",
-   "score": 0,
-   "also": []
+   "score": 0
   },
   {
-   "id": "7a1d51776979ea",
+   "id": "f16cad26501bce",
    "title": "Analysis-India’s silver economy grows, but senior care is out of reach for most people",
    "snippet": "",
    "url": "https://www.investing.com/news/stock-market-news/analysisindias-silver-economy-grows-but-senior-care-is-out-of-reach-for-most-people-5072328",
    "source": "Investing.com",
-   "feed": "investing-news",
+   "feed": "investing-stocks",
    "lang": "en",
    "cats": [
-    "world"
+    "stocks"
    ],
    "time": "2026-12-08T04:18+02:00",
-   "score": 0,
-   "also": []
+   "score": 0
   },
   {
    "id": "169c740ca2ffc2",
@@ -570,20 +666,6 @@
     "stocks"
    ],
    "time": "2026-12-08T04:16+02:00",
-   "score": 0
-  },
-  {
-   "id": "fc3b5bc1938163",
-   "title": "Five Star Bancorp director buys $198,450 in stock",
-   "snippet": "",
-   "url": "https://www.investing.com/news/insider-trading-news/five-star-bancorp-director-buys-198450-in-stock-93CH-5072338",
-   "source": "Investing.com",
-   "feed": "investing-news",
-   "lang": "en",
-   "cats": [
-    "stocks"
-   ],
-   "time": "2026-12-08T04:15+02:00",
    "score": 0
   },
   {
@@ -602,19 +684,19 @@
    "score": 0
   },
   {
-   "id": "2ccf7be2472a0f",
+   "id": "7b85fb3968bd01",
    "title": "US soldier goes on trial over bets on Maduro ouster",
    "snippet": "",
    "url": "https://www.investing.com/news/stock-market-news/us-soldier-faces-trial-on-charges-of-gambling-on-maduro-ouster-5070427",
    "source": "Investing.com",
-   "feed": "investing-news",
+   "feed": "investing-stocks",
    "lang": "en",
    "cats": [
+    "stocks",
     "us"
    ],
    "time": "2026-12-08T04:12+02:00",
-   "score": 0,
-   "also": []
+   "score": 0
   },
   {
    "id": "4e56afb1788791",
@@ -690,34 +772,6 @@
    "score": 0
   },
   {
-   "id": "d691791ca533a2",
-   "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
-   "snippet": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
-   "url": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
-   "source": "CNBC",
-   "feed": "cnbc-top",
-   "lang": "en",
-   "cats": [
-    "us"
-   ],
-   "time": "2026-12-08T03:46+02:00",
-   "score": 0
-  },
-  {
-   "id": "8eb20bbf06a03f",
-   "title": "Albemarle says will not restart Kemerton lithium processing operations",
-   "snippet": "",
-   "url": "https://seekingalpha.com/news/4680175-albemarle-says-will-not-restart-kemerton-lithium-processing-operations?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "feed": "seekingalpha",
-   "lang": "en",
-   "cats": [
-    "stocks"
-   ],
-   "time": "2026-12-08T03:42+02:00",
-   "score": 0
-  },
-  {
    "id": "0940773f51779c",
    "title": "Citi favours China machine vision, robotics stocks as physical AI gains traction",
    "snippet": "",
@@ -744,21 +798,6 @@
    ],
    "time": "2026-12-08T03:35+02:00",
    "score": 3
-  },
-  {
-   "id": "1028c859535b09",
-   "title": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
-   "snippet": "",
-   "url": "https://www.investing.com/news/economy-news/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat-5071996",
-   "source": "Investing.com",
-   "feed": "investing-econ",
-   "lang": "en",
-   "cats": [
-    "macro",
-    "us"
-   ],
-   "time": "2026-12-08T03:30+02:00",
-   "score": 0
   },
   {
    "id": "4b60e9c6665edb",
@@ -807,20 +846,6 @@
    "score": 3
   },
   {
-   "id": "30af89ce96ea61",
-   "title": "Nvidia lawyer says Megaspeed raised no ’red flags’ during customer review",
-   "snippet": "",
-   "url": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-5071965",
-   "source": "Investing.com",
-   "feed": "investing-stocks",
-   "lang": "en",
-   "cats": [
-    "stocks"
-   ],
-   "time": "2026-12-08T03:06+02:00",
-   "score": 3
-  },
-  {
    "id": "f956c0094894f2",
    "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
    "snippet": "",
@@ -862,20 +887,6 @@
     "us"
    ],
    "time": "2026-12-08T03:06+02:00",
-   "score": 3
-  },
-  {
-   "id": "acbd5ca74d193d",
-   "title": "Takeaways from Nvidia lawyer’s testimony on China chip sales",
-   "snippet": "",
-   "url": "https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-lawyers-testimony-on-china-chip-sales-5072248",
-   "source": "Investing.com",
-   "feed": "investing-stocks",
-   "lang": "en",
-   "cats": [
-    "stocks"
-   ],
-   "time": "2026-12-08T03:00+02:00",
    "score": 3
   },
   {
@@ -1074,20 +1085,6 @@
    "score": 0
   },
   {
-   "id": "1d1d338e77f817",
-   "title": "Hegseth plans to halt Ukraine aid, pull Europe troops in event of shutdown- WSJ",
-   "snippet": "",
-   "url": "https://www.investing.com/news/economy-news/hegseth-plans-to-halt-ukraine-aid-pull-europe-troops-in-event-of-shutdown-wsj-5072166",
-   "source": "Investing.com",
-   "feed": "investing-econ",
-   "lang": "en",
-   "cats": [
-    "macro"
-   ],
-   "time": "2026-12-08T01:45+02:00",
-   "score": 0
-  },
-  {
    "id": "3e38e591e9f44d",
    "title": "Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations",
    "snippet": "Budget cuts by the Federal Housing Finance Agency’s director, Bill Pulte, have caused a pullback on mortgage fraud investigations, according to the agency’s inspector general.",
@@ -1186,6 +1183,21 @@
     "stocks"
    ],
    "time": "2026-12-08T01:08+02:00",
+   "score": 0
+  },
+  {
+   "id": "1efc3fe6951120",
+   "title": "Latest Oil Market News and Analysis for Dec. 8",
+   "snippet": "Oil dropped for a fourth day as resilient crude exports from the Persian Gulf outweighed escalating attacks on tankers.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
+   "source": "Bloomberg",
+   "feed": "bloomberg-markets",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-08T01:03+02:00",
    "score": 0
   },
   {
@@ -1384,8 +1396,8 @@
   },
   {
    "id": "b9e746e9b0bbab",
-   "title": "Nasdaq Futures Advance as AI Trade Steadies: Markets Wrap",
-   "snippet": "Nasdaq futures edged higher as investors reassessed the outlook for the artificial intelligence trade following two days of selling fueled by deepening turmoil at Nvidia Corp. The chipmaker’s shares…",
+   "title": "Nasdaq Futures Rise as AI Trade Steadies, Oil Dips: Markets Wrap",
+   "snippet": "Nasdaq futures edged higher, and Nvidia Corp. shares rallied in overnight trading, as investors reassessed the AI trade after two days of selling fueled by turmoil at the chipmaker.",
    "url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
    "source": "Bloomberg",
    "feed": "bloomberg-markets",
@@ -1527,6 +1539,20 @@
     "stocks"
    ],
    "time": "2026-12-08T00:00+02:00",
+   "score": 0
+  },
+  {
+   "id": "d9128f477a9555",
+   "title": "White House taps $300M from TikTok settlement to pay for Trump’s construction projects in Washington",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVTIyQUJ5R21QUG1MVHZJbDVaNTBfNm9NbGxzSF9UTWdrNThFZHp1aUhKM3g5cHM1R0hSUHNHTFc3ejBzTF8wc19ZSV84bHNsd0pzZzRRMHNSbUtzYlRpdFIwci01dGxldTV3UEJnSGhCYmg2aXptTUY2TjIyQzQ2bTNnWXFMODN4Q0VwWmJMNU81cXNMcFAtSTJha19JS1k?oc=5",
+   "source": "AP",
+   "feed": "ap",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-07T23:51+02:00",
    "score": 0
   },
   {
@@ -2596,20 +2622,6 @@
    "score": 0
   },
   {
-   "id": "d376c1e5598c01",
-   "title": "Ice shuts schools in Serbia as cold snap grips southeastern Europe",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeVcxeUJWQV9CR2xIWXAtOUJqeDlGVE8zRzlRc2xBTVpYOWpsdDFpdzY4Q3VpenRnODRXNV9XdjhvWGN2aE56SlVKOGoxR1k2T0ZNd2NJTm1SM1FSYW9HNWE2WERrSWRMS0YwRGJtSHUzSHZnMGU3anJxbFF4Vkt2Q2hZY2Q0QQ?oc=5",
-   "source": "AP",
-   "feed": "ap",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-07T17:01+02:00",
-   "score": 0
-  },
-  {
    "id": "3ae868409b7692",
    "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
    "snippet": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
@@ -2637,21 +2649,6 @@
    ],
    "time": "2026-12-07T16:50+02:00",
    "score": 6
-  },
-  {
-   "id": "8a09a9735bb67d",
-   "title": "US Federal Government Employment Drops to Lowest Since 1960s",
-   "snippet": "US federal employment fell to a fresh six-decade low in November, highlighting how President Donald Trump has reshaped the government workforce since taking office last year.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/us-federal-government-employment-drops-to-lowest-since-1960s",
-   "source": "Bloomberg",
-   "feed": "bloomberg-econ",
-   "lang": "en",
-   "cats": [
-    "macro",
-    "us"
-   ],
-   "time": "2026-12-07T16:45+02:00",
-   "score": 0
   },
   {
    "id": "890eb93545eb76",
@@ -2835,6 +2832,20 @@
    "cats": [
     "us",
     "stocks"
+   ],
+   "time": "2026-12-07T15:21+02:00",
+   "score": 0
+  },
+  {
+   "id": "15c6cb31ea9dfb",
+   "title": "Inde Navarrette’s fast-track year, from Twitch streams to ‘Obsession’",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNemh1V3FiZ1JoTms4ckgtUUtVejlsaFdXYzhfampUQlR2RkNyTjZuSm5DQ1RoSEJVU2tIWU5SZlZELTl3ZlJETWx5SlNQT0lET3BRRlVHSzNyMG4zbDZ5RzhzOVVYdm9ITUFjX0MycW51ZXRPSGRCaGl2Q2F6dEpsdVgydWpLS0F2RVVaRVk1M2xVMVdFNEdpbnBCWFdROHNjVGNkNE9VeFJ6Vmwz?oc=5",
+   "source": "AP",
+   "feed": "ap",
+   "lang": "en",
+   "cats": [
+    "world"
    ],
    "time": "2026-12-07T15:21+02:00",
    "score": 0
@@ -3959,20 +3970,6 @@
    "score": 0
   },
   {
-   "id": "2a6238b351829d",
-   "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5",
-   "source": "AP",
-   "feed": "ap",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-06T20:43+02:00",
-   "score": 0
-  },
-  {
    "id": "6d04249d3bb915",
    "title": "The stock market has become impossible to value",
    "snippet": "Soaring earnings are confounding the usual gauges",
@@ -4378,6 +4375,20 @@
    "score": 6
   },
   {
+   "id": "667e6d9c1146e7",
+   "title": "לאומי פרטנרס וכלל ביטוח במשא ומתן מתקדם להשקעת ענק בתנובה",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ualdKX3FvZE1ISHgxNHZfM25HeE1yd2VENkdfWHpWNDBlR3BiY2NGdVQ1ZFZmdUJCb3FEQ3I0Q1RCanYzSm1uRlk5a2FEQ0kzTFV0THNCdkpxMGhVM0dPWFRCMA?oc=5",
+   "source": "כלכליסט",
+   "feed": "calcalist",
+   "lang": "he",
+   "cats": [
+    "il"
+   ],
+   "time": "2026-12-06T06:00+02:00",
+   "score": 3
+  },
+  {
    "id": "ff03b7f7ab1ae1",
    "title": "לא, אל תצטרפו לחגיגת המסחר 23/5 במניות אמריקאיות",
    "snippet": "לא רק שמסחר נוסף אינו תורם לתשואה של המשקיע — הוא פוגע בה ■ המסחר מחוץ לשעות העבודה בארה\"ב יהיה נזיל פחות ותנודתי יותר, מרווחי הקנייה והמכירה יהיו גדולים יותר, וההזדמנויות לטעויות יהיו גדולות יותר ■…",
@@ -4725,21 +4736,6 @@
     "stocks"
    ],
    "time": "2026-12-04T07:17+02:00",
-   "score": 0
-  },
-  {
-   "id": "837bacc4ca413a",
-   "title": "סוגרים שבוע: או פי סי אנרגיה עלתה 2.6%, טאואר ירדה 3.1%",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BaFB2ekhNVi05UlQyRE9henUzajdJUHAzbE0zWnpQRzdnNEhVUXVRM1ppZkhOeEJTb0t0Q1BqQm1uRURZZlYxZzJJd29YNGdMVHRnNENDenpMU0tZeGM5c1phSWR6a3Q2OEhtWkNtVTM?oc=5",
-   "source": "ביזפורטל",
-   "feed": "bizportal",
-   "lang": "he",
-   "cats": [
-    "il",
-    "stocks"
-   ],
-   "time": "2026-12-04T05:04+02:00",
    "score": 0
   }
  ]
