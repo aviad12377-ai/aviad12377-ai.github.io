@@ -1,0 +1,288 @@
+{
+ "id": "2026-12-16-morning",
+ "slot": "morning",
+ "kind": "daily",
+ "edition": "מבזק בוקר",
+ "time": "2026-12-16T08:48+02:00",
+ "date": "16.12.2026",
+ "day": "רביעי",
+ "title": "האנג סנג יורד 1.61%; חוזה S&P 500 +1.52%; ביטקוין −3.06%",
+ "summary": "הבורסה בתל אביב לא נסחרת כרגע. ת״א 35 ננעל בירידה של 0.66% ב־4,201.23 ביום המסחר האחרון (15.12). בנעילה האחרונה (15.12) S&P 500 ננעל בירידה של 1.30% ב־6,893.46, נאסד״ק ננעל בירידה של 0.87% ב־23,106.43 ודאו ג׳ונס ננעל בירידה של 1.62% ב־47,713.51. בחוזים: חוזה S&P 500 עולה 1.52% ל־7,003.75 וחוזה נאסד״ק 100 מזנק 2.14% ל־26,298.50. ב־S&P 100 ביום המסחר האחרון בולטות בעליות Oracle (+9.86%), Palo Alto Networks…",
+ "stories": [
+  {
+   "title": "תל אביב",
+   "text": "הבורסה בתל אביב לא נסחרת כרגע. ת״א 35 ננעל בירידה של 0.66% ב־4,201.23 ביום המסחר האחרון (15.12)."
+  },
+  {
+   "title": "וול סטריט",
+   "text": "בנעילה האחרונה (15.12) S&P 500 ננעל בירידה של 1.30% ב־6,893.46, נאסד״ק ננעל בירידה של 0.87% ב־23,106.43 ודאו ג׳ונס ננעל בירידה של 1.62% ב־47,713.51. בחוזים: חוזה S&P 500 עולה 1.52% ל־7,003.75 וחוזה נאסד״ק 100 מזנק 2.14% ל־26,298.50. ב־S&P 100 ביום המסחר האחרון בולטות בעליות Oracle (+9.86%), Palo Alto Networks (+2.21%), AMD (+1.78%) ובירידות Pfizer (−4.90%), Sandisk (−4.58%), Uber (−4.35%)."
+  },
+  {
+   "title": "אסיה",
+   "text": "ניקיי ננעל בירידה של 1.11% ב־58,033.11, קוספי ננעל בירידה של 1.57% ב־5,050.59, טאייוואן ננעל בירידה של 0.44% ב־36,866.52 והאנג סנג יורד 1.61% ל־21,972.76."
+  },
+  {
+   "title": "אג״ח ומטבעות",
+   "text": "תשואת 10 שנים בארה״ב ירדה ב־2 נקודות בסיס ל־4.84%, דולר/שקל עולה 1.57% ל־3.386 שקלים ואירו/שקל עולה 1.58% ל־3.638 שקלים."
+  },
+  {
+   "title": "סחורות וקריפטו",
+   "text": "נפט WTI עולה 0.51% ל־76.47 דולר לחבית, זהב יורד 1.04% ל־3,699.1 דולר לאונקיה וביטקוין צונח 3.06% ל־44,297 דולר."
+  },
+  {
+   "title": "היום ביומן",
+   "text": "09:00: מדד המחירים לצרכן (בריטניה). 15:30: מכירות קמעונאיות, ליבה (ארה״ב). 15:30: מכירות קמעונאיות (ארה״ב)."
+  }
+ ],
+ "indices": [
+  {
+   "group": "אירופה ואסיה",
+   "name": "ניקיי",
+   "display": "58,033.11",
+   "change_text": "−1.11%",
+   "dir": "down",
+   "note": "08:30",
+   "live": false
+  },
+  {
+   "group": "אירופה ואסיה",
+   "name": "קוספי",
+   "display": "5,050.59",
+   "change_text": "−1.57%",
+   "dir": "down",
+   "note": "08:28",
+   "live": false
+  },
+  {
+   "group": "אירופה ואסיה",
+   "name": "טאייוואן",
+   "display": "36,866.52",
+   "change_text": "−0.44%",
+   "dir": "down",
+   "note": "07:33",
+   "live": false
+  },
+  {
+   "group": "אירופה ואסיה",
+   "name": "האנג סנג",
+   "display": "21,972.76",
+   "change_text": "−1.61%",
+   "dir": "down",
+   "note": "08:33",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "חוזה S&P 500",
+   "display": "7,003.75",
+   "change_text": "+1.52%",
+   "dir": "up",
+   "note": "08:38",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "חוזה נאסד״ק 100",
+   "display": "26,298.50",
+   "change_text": "+2.14%",
+   "dir": "up",
+   "note": "08:38",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "S&P 500",
+   "display": "6,893.46",
+   "change_text": "−1.30%",
+   "dir": "down",
+   "note": "15.12",
+   "live": false
+  },
+  {
+   "group": "ארה״ב",
+   "name": "נאסד״ק",
+   "display": "23,106.43",
+   "change_text": "−0.87%",
+   "dir": "down",
+   "note": "15.12",
+   "live": false
+  },
+  {
+   "group": "ארה״ב",
+   "name": "דאו ג׳ונס",
+   "display": "47,713.51",
+   "change_text": "−1.62%",
+   "dir": "down",
+   "note": "15.12",
+   "live": false
+  },
+  {
+   "group": "ישראל",
+   "name": "ת״א 35",
+   "display": "4,201.23",
+   "change_text": "−0.66%",
+   "dir": "down",
+   "note": "15.12",
+   "live": false
+  },
+  {
+   "group": "ישראל",
+   "name": "דולר/שקל",
+   "display": "3.386",
+   "change_text": "+1.57%",
+   "dir": "up",
+   "note": "08:48",
+   "live": true
+  },
+  {
+   "group": "אג״ח",
+   "name": "תשואת 10 שנים בארה״ב",
+   "display": "4.84%",
+   "change_text": "−2 נ״ב",
+   "dir": "down",
+   "note": "15.12",
+   "live": false
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "נפט WTI",
+   "display": "76.47",
+   "change_text": "+0.51%",
+   "dir": "up",
+   "note": "08:38",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "זהב",
+   "display": "3,699.1",
+   "change_text": "−1.04%",
+   "dir": "down",
+   "note": "08:38",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "ביטקוין",
+   "display": "44,297",
+   "change_text": "−3.06%",
+   "dir": "down",
+   "note": "08:47",
+   "live": true
+  }
+ ],
+ "movers": {
+  "il": {
+   "up": [],
+   "down": []
+  },
+  "us": {
+   "up": [
+    {
+     "sym": "ORCL",
+     "name": "Oracle",
+     "chg": 9.86
+    },
+    {
+     "sym": "PANW",
+     "name": "Palo Alto Networks",
+     "chg": 2.21
+    },
+    {
+     "sym": "AMD",
+     "name": "AMD",
+     "chg": 1.78
+    }
+   ],
+   "down": [
+    {
+     "sym": "PFE",
+     "name": "Pfizer",
+     "chg": -4.9
+    },
+    {
+     "sym": "SNDK",
+     "name": "Sandisk",
+     "chg": -4.58
+    },
+    {
+     "sym": "UBER",
+     "name": "Uber",
+     "chg": -4.35
+    }
+   ]
+  }
+ },
+ "calendar": [
+  {
+   "when": "2026-12-16T09:00+02:00",
+   "day": "רביעי",
+   "hm": "09:00",
+   "title": "מדד המחירים לצרכן",
+   "country": "בריטניה",
+   "impact": "גבוהה",
+   "forecast": "3.7%",
+   "previous": "3.6%"
+  },
+  {
+   "when": "2026-12-16T15:30+02:00",
+   "day": "רביעי",
+   "hm": "15:30",
+   "title": "מכירות קמעונאיות, ליבה",
+   "country": "ארה״ב",
+   "impact": "גבוהה",
+   "forecast": "-0.1%",
+   "previous": "0.6%"
+  },
+  {
+   "when": "2026-12-16T15:30+02:00",
+   "day": "רביעי",
+   "hm": "15:30",
+   "title": "מכירות קמעונאיות",
+   "country": "ארה״ב",
+   "impact": "גבוהה",
+   "forecast": "0.0%",
+   "previous": "0.2%"
+  }
+ ],
+ "headlines": [
+  {
+   "title": "חמישה דברים שכדאי לדעת לקראת פתיחת המסחר בבורסה",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001567620#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "\"מרחב הפעולה של בנק ישראל מצטמצם\": הדולר מזנק ל-3.39 שקלים - רמתו הגבוהה מאז אוגוסט 2025",
+   "source": "TheMarker",
+   "url": "https://www.themarker.com/markets/2026-12-16/ty-article-live/000001a2-7d8c-de8a-abe2-7d9c3caa0000",
+   "lang": "he"
+  },
+  {
+   "title": "הנחות של יותר מ-50%: מחירי מוצרי החשמל בחנויות העודפים צונחים",
+   "source": "ynet כלכלה",
+   "url": "https://www.ynet.co.il/economy/article/yokra14991391",
+   "lang": "he"
+  },
+  {
+   "title": "Nvidia stock halves from October’s record high",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+   "lang": "en"
+  },
+  {
+   "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
+   "source": "Yahoo Finance",
+   "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-steep-market-loss-on-oil-plunge-spy-nvda-qqq-ant-in-focus/cN56xckRaR9?.tsrc=rss",
+   "lang": "en"
+  },
+  {
+   "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+   "lang": "en"
+  }
+ ],
+ "source_note": "נתוני שוק ציבוריים (עשויים להתעכב עד 20 דקות), כותרות מאתרי החדשות ולוח אירועים ציבורי.",
+ "disclaimer": "מידע כללי בלבד, לא ייעוץ. אין כאן המלצה לקנות, למכור או להחזיק נייר ערך כלשהו."
+}
