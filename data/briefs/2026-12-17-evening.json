@@ -1,0 +1,285 @@
+{
+ "id": "2026-12-17-evening",
+ "slot": "evening",
+ "kind": "daily",
+ "edition": "מבזק ערב",
+ "time": "2026-12-17T20:39+02:00",
+ "date": "17.12.2026",
+ "day": "חמישי",
+ "title": "S&P 500 מזנק 2.94%, נאסד״ק +3.92%; ת״א 35 ננעל בעלייה של 0.85%; ביטקוין +4.72%",
+ "summary": "ת״א 35 ננעל בעלייה של 0.85% ב־4,255.37 ות״א 125 ננעל בעלייה של 0.53% ב־4,156.35 (בנעילה, 17:24). בת״א 35 בולטות בעליות טאואר (+7.50%), קמטק (+7.26%), אנלייט אנרגיה (+6.63%) ובירידות שפיר הנדסה (−1.77%), שטראוס (−1.39%), הבורסה לניירות ערך (−1.37%). דולר/שקל יורד 1.99% ל־3.317 שקלים. S&P 500 מזנק 2.94% ל־7,178.82, נאסד״ק מזנק 3.92% ל־24,366.88 ודאו ג׳ונס עולה 1.99% ל־48,869.70 (במסחר). ראסל 2000 מזנק 2.24%…",
+ "stories": [
+  {
+   "title": "תל אביב",
+   "text": "ת״א 35 ננעל בעלייה של 0.85% ב־4,255.37 ות״א 125 ננעל בעלייה של 0.53% ב־4,156.35 (בנעילה, 17:24). בת״א 35 בולטות בעליות טאואר (+7.50%), קמטק (+7.26%), אנלייט אנרגיה (+6.63%) ובירידות שפיר הנדסה (−1.77%), שטראוס (−1.39%), הבורסה לניירות ערך (−1.37%). דולר/שקל יורד 1.99% ל־3.317 שקלים."
+  },
+  {
+   "title": "וול סטריט",
+   "text": "S&P 500 מזנק 2.94% ל־7,178.82, נאסד״ק מזנק 3.92% ל־24,366.88 ודאו ג׳ונס עולה 1.99% ל־48,869.70 (במסחר). ראסל 2000 מזנק 2.24% ל־2,665.25 ומדד הפחד VIX צונח 13.80% ל־20.49. ב־S&P 100 בולטות בעליות Nvidia (+11.50%), AMD (+10.15%), Dell (+8.10%) ובירידות Accenture (−3.66%), Abbott (−1.02%), Procter & Gamble (−0.66%)."
+  },
+  {
+   "title": "אירופה",
+   "text": "סטוקס 600 ננעל בעלייה של 1.20% ב־636.55 ודאקס ננעל בעלייה של 1.42% ב־25,175.51."
+  },
+  {
+   "title": "אג״ח ומטבעות",
+   "text": "תשואת 10 שנים בארה״ב עולה ב־8 נקודות בסיס ל־4.98% ואירו/שקל צונח 2.18% ל־3.559 שקלים."
+  },
+  {
+   "title": "סחורות וקריפטו",
+   "text": "נפט WTI מזנק 2.87% ל־80.59 דולר לחבית, זהב מזנק 2.61% ל־3,733.6 דולר לאונקיה וביטקוין מזנק 4.72% ל־46,066 דולר."
+  }
+ ],
+ "indices": [
+  {
+   "group": "ישראל",
+   "name": "ת״א 35",
+   "display": "4,255.37",
+   "change_text": "+0.85%",
+   "dir": "up",
+   "note": "17:24",
+   "live": false
+  },
+  {
+   "group": "ישראל",
+   "name": "ת״א 125",
+   "display": "4,156.35",
+   "change_text": "+0.53%",
+   "dir": "up",
+   "note": "17:24",
+   "live": false
+  },
+  {
+   "group": "ישראל",
+   "name": "דולר/שקל",
+   "display": "3.317",
+   "change_text": "−1.99%",
+   "dir": "down",
+   "note": "20:39",
+   "live": true
+  },
+  {
+   "group": "ישראל",
+   "name": "אירו/שקל",
+   "display": "3.559",
+   "change_text": "−2.18%",
+   "dir": "down",
+   "note": "20:35",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "S&P 500",
+   "display": "7,178.82",
+   "change_text": "+2.94%",
+   "dir": "up",
+   "note": "20:39",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "נאסד״ק",
+   "display": "24,366.88",
+   "change_text": "+3.92%",
+   "dir": "up",
+   "note": "20:39",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "דאו ג׳ונס",
+   "display": "48,869.70",
+   "change_text": "+1.99%",
+   "dir": "up",
+   "note": "20:39",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "ראסל 2000",
+   "display": "2,665.25",
+   "change_text": "+2.24%",
+   "dir": "up",
+   "note": "20:24",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "מדד הפחד VIX",
+   "display": "20.49",
+   "change_text": "−13.80%",
+   "dir": "down",
+   "note": "20:24",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "חוזה S&P 500",
+   "display": "7,251.00",
+   "change_text": "+4.00%",
+   "dir": "up",
+   "note": "20:29",
+   "live": true
+  },
+  {
+   "group": "אירופה ואסיה",
+   "name": "סטוקס 600",
+   "display": "636.55",
+   "change_text": "+1.20%",
+   "dir": "up",
+   "note": "19:00",
+   "live": false
+  },
+  {
+   "group": "אג״ח",
+   "name": "תשואת 10 שנים בארה״ב",
+   "display": "4.98%",
+   "change_text": "+8 נ״ב",
+   "dir": "up",
+   "note": "20:24",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "נפט WTI",
+   "display": "80.59",
+   "change_text": "+2.87%",
+   "dir": "up",
+   "note": "20:29",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "זהב",
+   "display": "3,733.6",
+   "change_text": "+2.61%",
+   "dir": "up",
+   "note": "20:29",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "ביטקוין",
+   "display": "46,066",
+   "change_text": "+4.72%",
+   "dir": "up",
+   "note": "20:39",
+   "live": true
+  }
+ ],
+ "movers": {
+  "il": {
+   "up": [
+    {
+     "sym": "TSEM",
+     "name": "טאואר",
+     "chg": 7.5
+    },
+    {
+     "sym": "CAMT",
+     "name": "קמטק",
+     "chg": 7.26
+    },
+    {
+     "sym": "ENLT",
+     "name": "אנלייט אנרגיה",
+     "chg": 6.63
+    }
+   ],
+   "down": [
+    {
+     "sym": "SPEN",
+     "name": "שפיר הנדסה",
+     "chg": -1.77
+    },
+    {
+     "sym": "STRS",
+     "name": "שטראוס",
+     "chg": -1.39
+    },
+    {
+     "sym": "TASE",
+     "name": "הבורסה לניירות ערך",
+     "chg": -1.37
+    }
+   ]
+  },
+  "us": {
+   "up": [
+    {
+     "sym": "NVDA",
+     "name": "Nvidia",
+     "chg": 11.5
+    },
+    {
+     "sym": "AMD",
+     "name": "AMD",
+     "chg": 10.15
+    },
+    {
+     "sym": "DELL",
+     "name": "Dell",
+     "chg": 8.1
+    }
+   ],
+   "down": [
+    {
+     "sym": "ACN",
+     "name": "Accenture",
+     "chg": -3.66
+    },
+    {
+     "sym": "ABT",
+     "name": "Abbott",
+     "chg": -1.02
+    },
+    {
+     "sym": "PG",
+     "name": "Procter & Gamble",
+     "chg": -0.66
+    }
+   ]
+  }
+ },
+ "calendar": [],
+ "headlines": [
+  {
+   "title": "העליות בוול סטריט מתגברות; אנבידיה ואינטל מזנקות",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001567848#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "האוצר יאריך את העלאת דמי הביטוח הלאומי גם ל-2027 | כך זה ישפיע עליכם",
+   "source": "ynet כלכלה",
+   "url": "https://www.ynet.co.il/economy/article/ry9lvczzmg",
+   "lang": "he"
+  },
+  {
+   "title": "נוירונוס, שעובדת על תרופה לטיפול באוטיזם, נכנסה לבורסה במיזוג לשלד של יוניבו",
+   "source": "TheMarker",
+   "url": "https://www.themarker.com/markets/2026-12-17/ty-article/.premium/000001a2-8478-d91a-a1ff-b47c6c610000",
+   "lang": "he"
+  },
+  {
+   "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+   "lang": "en"
+  },
+  {
+   "title": "ECB raises rates and opens door to further hike as inflation rises",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/economy-news/ecb-raises-rates-and-opens-door-to-further-hike-as-inflation-rises-5093243",
+   "lang": "en"
+  },
+  {
+   "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+   "lang": "en"
+  }
+ ],
+ "source_note": "נתוני שוק ציבוריים (עשויים להתעכב עד 20 דקות), כותרות מאתרי החדשות ולוח אירועים ציבורי.",
+ "disclaimer": "מידע כללי בלבד, לא ייעוץ. אין כאן המלצה לקנות, למכור או להחזיק נייר ערך כלשהו."
+}
