@@ -1,0 +1,285 @@
+{
+ "id": "2026-12-18-evening",
+ "slot": "evening",
+ "kind": "daily",
+ "edition": "מבזק ערב",
+ "time": "2026-12-18T20:24+02:00",
+ "date": "18.12.2026",
+ "day": "שישי",
+ "title": "S&P 500 עולה 1.32%, נאסד״ק +1.43%; ת״א 35 ננעל בעלייה של 0.10%; הדולר נחלש ל־3.321 שקלים",
+ "summary": "ת״א 35 ננעל בעלייה של 0.10% ב־4,259.45 ות״א 125 ננעל בעלייה של 0.23% ב־4,165.89 (בנעילה, 13:44). בת״א 35 בולטות בעליות מגה אור (+8.00%), ביג (+5.21%), פאלו אלטו (+2.99%) ובירידות דוראל אנרגיה (−1.67%), אלביט מערכות (−1.52%), לאומי (−1.30%). דולר/שקל צונח 2.02% ל־3.321 שקלים. S&P 500 עולה 1.32% ל־7,291.57, נאסד״ק עולה 1.43% ל־24,768.80 ודאו ג׳ונס עולה 1.27% ל־49,596.04 (במסחר). ראסל 2000 עולה 0.80% ל־2,689.33 ומדד…",
+ "stories": [
+  {
+   "title": "תל אביב",
+   "text": "ת״א 35 ננעל בעלייה של 0.10% ב־4,259.45 ות״א 125 ננעל בעלייה של 0.23% ב־4,165.89 (בנעילה, 13:44). בת״א 35 בולטות בעליות מגה אור (+8.00%), ביג (+5.21%), פאלו אלטו (+2.99%) ובירידות דוראל אנרגיה (−1.67%), אלביט מערכות (−1.52%), לאומי (−1.30%). דולר/שקל צונח 2.02% ל־3.321 שקלים."
+  },
+  {
+   "title": "וול סטריט",
+   "text": "S&P 500 עולה 1.32% ל־7,291.57, נאסד״ק עולה 1.43% ל־24,768.80 ודאו ג׳ונס עולה 1.27% ל־49,596.04 (במסחר). ראסל 2000 עולה 0.80% ל־2,689.33 ומדד הפחד VIX צונח 10.94% ל־18.15. ב־S&P 100 בולטות בעליות Palo Alto Networks (+4.54%), Accenture (+4.45%), Palantir (+4.40%) ובירידות Sandisk (−7.53%), Micron (−6.15%), Lam Research (−1.77%)."
+  },
+  {
+   "title": "אירופה",
+   "text": "סטוקס 600 ננעל בעלייה של 1.13% ב־643.73 ודאקס ננעל בעלייה של 1.15% ב־25,464.88."
+  },
+  {
+   "title": "אג״ח ומטבעות",
+   "text": "תשואת 10 שנים בארה״ב עולה ב־1 נקודות בסיס ל־4.98% ואירו/שקל יורד 1.87% ל־3.552 שקלים."
+  },
+  {
+   "title": "סחורות וקריפטו",
+   "text": "נפט WTI יורד 0.53% ל־81.08 דולר לחבית, זהב יורד 1.56% ל־3,676.4 דולר לאונקיה וביטקוין מזנק 2.46% ל־45,872 דולר."
+  }
+ ],
+ "indices": [
+  {
+   "group": "ישראל",
+   "name": "ת״א 35",
+   "display": "4,259.45",
+   "change_text": "+0.10%",
+   "dir": "up",
+   "note": "13:44",
+   "live": false
+  },
+  {
+   "group": "ישראל",
+   "name": "ת״א 125",
+   "display": "4,165.89",
+   "change_text": "+0.23%",
+   "dir": "up",
+   "note": "13:48",
+   "live": false
+  },
+  {
+   "group": "ישראל",
+   "name": "דולר/שקל",
+   "display": "3.321",
+   "change_text": "−2.02%",
+   "dir": "down",
+   "note": "20:24",
+   "live": true
+  },
+  {
+   "group": "ישראל",
+   "name": "אירו/שקל",
+   "display": "3.552",
+   "change_text": "−1.87%",
+   "dir": "down",
+   "note": "20:20",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "S&P 500",
+   "display": "7,291.57",
+   "change_text": "+1.32%",
+   "dir": "up",
+   "note": "20:24",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "נאסד״ק",
+   "display": "24,768.80",
+   "change_text": "+1.43%",
+   "dir": "up",
+   "note": "20:24",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "דאו ג׳ונס",
+   "display": "49,596.04",
+   "change_text": "+1.27%",
+   "dir": "up",
+   "note": "20:24",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "ראסל 2000",
+   "display": "2,689.33",
+   "change_text": "+0.80%",
+   "dir": "up",
+   "note": "20:09",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "מדד הפחד VIX",
+   "display": "18.15",
+   "change_text": "−10.94%",
+   "dir": "down",
+   "note": "20:09",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "חוזה S&P 500",
+   "display": "7,358.00",
+   "change_text": "+2.25%",
+   "dir": "up",
+   "note": "20:14",
+   "live": true
+  },
+  {
+   "group": "אירופה ואסיה",
+   "name": "סטוקס 600",
+   "display": "643.73",
+   "change_text": "+1.13%",
+   "dir": "up",
+   "note": "19:00",
+   "live": false
+  },
+  {
+   "group": "אג״ח",
+   "name": "תשואת 10 שנים בארה״ב",
+   "display": "4.98%",
+   "change_text": "+1 נ״ב",
+   "dir": "up",
+   "note": "20:09",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "נפט WTI",
+   "display": "81.08",
+   "change_text": "−0.53%",
+   "dir": "down",
+   "note": "20:14",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "זהב",
+   "display": "3,676.4",
+   "change_text": "−1.56%",
+   "dir": "down",
+   "note": "20:14",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "ביטקוין",
+   "display": "45,872",
+   "change_text": "+2.46%",
+   "dir": "up",
+   "note": "20:24",
+   "live": true
+  }
+ ],
+ "movers": {
+  "il": {
+   "up": [
+    {
+     "sym": "MGOR",
+     "name": "מגה אור",
+     "chg": 8.0
+    },
+    {
+     "sym": "BIG",
+     "name": "ביג",
+     "chg": 5.21
+    },
+    {
+     "sym": "CYBR",
+     "name": "פאלו אלטו",
+     "chg": 2.99
+    }
+   ],
+   "down": [
+    {
+     "sym": "DORL",
+     "name": "דוראל אנרגיה",
+     "chg": -1.67
+    },
+    {
+     "sym": "ESLT",
+     "name": "אלביט מערכות",
+     "chg": -1.52
+    },
+    {
+     "sym": "LUMI",
+     "name": "לאומי",
+     "chg": -1.3
+    }
+   ]
+  },
+  "us": {
+   "up": [
+    {
+     "sym": "PANW",
+     "name": "Palo Alto Networks",
+     "chg": 4.54
+    },
+    {
+     "sym": "ACN",
+     "name": "Accenture",
+     "chg": 4.45
+    },
+    {
+     "sym": "PLTR",
+     "name": "Palantir",
+     "chg": 4.4
+    }
+   ],
+   "down": [
+    {
+     "sym": "SNDK",
+     "name": "Sandisk",
+     "chg": -7.53
+    },
+    {
+     "sym": "MU",
+     "name": "Micron",
+     "chg": -6.15
+    },
+    {
+     "sym": "LRCX",
+     "name": "Lam Research",
+     "chg": -1.77
+    }
+   ]
+  }
+ },
+ "calendar": [],
+ "headlines": [
+  {
+   "title": "וול סטריט עברה לעליות: דאו גונס קופץ באחוז וחצי",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001568107#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "ענקית בינה מלאכותית נוספת נכנסת לישראל ומגייסת צוות מכירות מקומי",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001568115#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "8 מיליארד שקל מעודפי בגבייה יעברו לקרן הפיצויים",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001568111#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+   "lang": "en"
+  },
+  {
+   "title": "Germany’s MTU considers counter-offer for UK aerospace group Melrose",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/666cbe51-a150-4f6d-ba28-e54ff9235e17?syn-25a6b1a6=1",
+   "lang": "en"
+  },
+  {
+   "title": "European shares gain as investors digest ECB rate decision",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/economy-news/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains-5094445",
+   "lang": "en"
+  }
+ ],
+ "source_note": "נתוני שוק ציבוריים (עשויים להתעכב עד 20 דקות), כותרות מאתרי החדשות ולוח אירועים ציבורי.",
+ "disclaimer": "מידע כללי בלבד, לא ייעוץ. אין כאן המלצה לקנות, למכור או להחזיק נייר ערך כלשהו."
+}
