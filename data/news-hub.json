@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:35+02:00",
+ "updated": "2026-12-27T23:07+02:00",
  "disclaimer": "כותרות ותקצירים קצרים מאתרי החדשות, עם קישור לכתבה המלאה. מידע בלבד, לא ייעוץ.",
  "sources": [
   "AP",
@@ -17,6 +17,7 @@
   "WSJ",
   "Yahoo Finance",
   "ynet כלכלה",
+  "ביזפורטל",
   "גלובס",
   "כלכליסט"
  ],
@@ -59,9 +60,9 @@
   {
    "id": "bizportal",
    "source": "ביזפורטל",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 17,
+   "error": null
   },
   {
    "id": "ynet-economy",
@@ -88,7 +89,7 @@
    "id": "bloomberg-markets",
    "source": "Bloomberg",
    "ok": true,
-   "count": 6,
+   "count": 8,
    "error": null
   },
   {
@@ -186,7 +187,7 @@
    "id": "bbc-business",
    "source": "BBC",
    "ok": true,
-   "count": 10,
+   "count": 12,
    "error": null
   },
   {
@@ -234,24 +235,682 @@
  ],
  "items": [
   {
-   "id": "09df6308e69990",
-   "title": "הבייבי החדש של צחי אבו: מלון בוטיק ליולדות באשדוד",
-   "snippet": "קבוצת אבו משיקה את NOA BABY, מלון הבוטיק הראשון ליולדות בדרום הארץ • לאוס מדיה ו-PayMe חוברות למיזם שיווק ופרסום לעסקים • ובית ההשקעות הפניקס מוביל יוזמה להגדלת מספר הנשים המשקיעות בשוק ההון • אירועי…",
-   "url": "https://www.globes.co.il/news/article.aspx?did=1001569104#utm_source=RSS",
+   "id": "d7b5d44afe5bf0",
+   "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+   "snippet": "The story of a tumultuous year in global markets, from record-breaking IPOs and the capitulation of longtime Treasury bulls to a soldier’s prediction-market windfall.",
+   "url": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
+   "source": "Bloomberg",
+   "feed": "bloomberg-markets",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks",
+    "macro"
+   ],
+   "time": "2026-12-27T23:00+02:00",
+   "score": 8
+  },
+  {
+   "id": "6c635138630870",
+   "title": "Trump says chip bill would lead to 'inevitable' Chinese attack on Taiwan: report",
+   "snippet": "",
+   "url": "https://seekingalpha.com/news/4686754-trump-says-chip-bill-would-lead-inevitable-chinese-attack-taiwan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "feed": "seekingalpha",
+   "lang": "en",
+   "cats": [
+    "stocks"
+   ],
+   "time": "2026-12-27T22:26+02:00",
+   "score": 5
+  },
+  {
+   "id": "f3cd5015d968d6",
+   "title": "ארה\"ב לאיראן במכתב סודי: \"מו\"מ ישיר למניעת הסלמה\"",
+   "snippet": "סגן נשיא ארה\"ב ג'יי-די ואנס ושר האוצר סקוט בסנט לטהראן: מו\"מ ישיר בתוך ימים, ללא מתווכים וללא הקלה בסנקציות • בלבנון קושרים את ההפצצה הישראלית לכאוס הפנימי: \"ישראל חזרה לחופש הפעולה\" • צה\"ל אישר באופ…",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569047#utm_source=RSS",
+   "source": "גלובס",
+   "feed": "globes-news",
+   "lang": "he",
+   "cats": [
+    "il",
+    "us"
+   ],
+   "time": "2026-12-27T21:39+02:00",
+   "score": 5
+  },
+  {
+   "id": "5c95474149d27a",
+   "title": "Guyana to Decide Whether to Downgrade Cuba Ties After Summit",
+   "snippet": "Guyanese President Irfaan Ali said Sunday he will decide whether to downgrade diplomatic relations with Cuba after he meets with regional leaders on Tuesday at US President Donald Trump’s Mar-a-Lago…",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-27/guyana-to-decide-whether-to-downgrade-cuba-ties-after-summit",
+   "source": "Bloomberg",
+   "feed": "bloomberg-markets",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-27T21:38+02:00",
+   "score": 5
+  },
+  {
+   "id": "a1de411632b82f",
+   "title": "Israel central bank chief to step down nearly two years early",
+   "snippet": "",
+   "url": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "macro",
+    "il"
+   ],
+   "time": "2026-12-27T21:36+02:00",
+   "score": 1,
+   "also": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "9a5b07136e1e04",
+   "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+   "source": "Reuters",
+   "feed": "reuters",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-27T21:30+02:00",
+   "score": 0
+  },
+  {
+   "id": "fab1c69cf6014a",
+   "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
+   "snippet": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
+   "url": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
+   "source": "New York Times",
+   "feed": "nyt-business",
+   "lang": "en",
+   "cats": [
+    "us"
+   ],
+   "time": "2026-12-27T21:20+02:00",
+   "score": 0
+  },
+  {
+   "id": "b33ec6c7d3a95d",
+   "title": "5 Smartest Consumer Stocks to Buy as Tech Stocks Stumble",
+   "snippet": "Technology stocks are facing mounting pressure from elevated valuations, profit-taking, and growing concerns about whether massive AI investments will generate sufficient returns. But as investors re…",
+   "url": "https://finance.yahoo.com/news/5-smartest-consumer-stocks-buy-191609991.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "feed": "yahoo-spx",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-27T21:16+02:00",
+   "score": 5
+  },
+  {
+   "id": "b7e8065735c109",
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "snippet": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "feed": "bbc-business",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-27T21:16+02:00",
+   "score": 0
+  },
+  {
+   "id": "f505753f13a4a5",
+   "title": "Why Darden Restaurants, Inc. (DRI) Is One of the Best Consumer Discretionary Stocks to Buy",
+   "snippet": "We just published our list, 10 Smartest Consumer Stocks to Buy as Tech Stocks Stumble, and Darden Restaurants, Inc. ranked 10th on this list. Technology stocks are facing mounting pressure from eleva…",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-darden-restaurants-inc-dri-191557579.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "feed": "yahoo-spx",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-27T21:15+02:00",
+   "score": 5
+  },
+  {
+   "id": "e52d8f17be9852",
+   "title": "Why Keurig Dr Pepper Inc. (KDP) Could Be a Top Consumer Staples Stock for 2027",
+   "snippet": "We just published our list, 10 Smartest Consumer Stocks to Buy as Tech Stocks Stumble, and Keurig Dr Pepper Inc. ranked 8th on this list. Technology stocks are facing mounting pressure from elevated…",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-keurig-dr-pepper-inc-191551917.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "feed": "yahoo-spx",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-27T21:15+02:00",
+   "score": 5
+  },
+  {
+   "id": "9641194fdf4a7e",
+   "title": "Why Performance Food Group Company (PFGC) Could Be a Smart Buy in an Uncertain Market",
+   "snippet": "We just published our list, 10 Smartest Consumer Stocks to Buy as Tech Stocks Stumble, and Darden Restaurants, Inc. ranked 9th on this list. Technology stocks are facing mounting pressure from elevat…",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-performance-food-group-company-191538672.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "feed": "yahoo-spx",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-27T21:15+02:00",
+   "score": 5
+  },
+  {
+   "id": "1affb5b000bb65",
+   "title": "Why Altria Group, Inc. (MO) Remains a Top Consumer Staples Stock for Income Investors",
+   "snippet": "We just published our list, 10 Smartest Consumer Stocks to Buy as Tech Stocks Stumble, and Altria Group, Inc. ranked 7th on this list. Technology stocks are facing mounting pressure from elevated val…",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-altria-group-inc-mo-191531406.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "feed": "yahoo-spx",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-27T21:15+02:00",
+   "score": 5
+  },
+  {
+   "id": "9efce5e80acdbb",
+   "title": "Sysco Corporation (SYY): A Defensive Dividend Stock Worth Considering in a Volatile Market",
+   "snippet": "We just published our list, 10 Smartest Consumer Stocks to Buy as Tech Stocks Stumble, and Sysco Corporation ranked 6th on this list. Technology stocks are facing mounting pressure from elevated valu…",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sysco-corporation-syy-defensive-dividend-191449348.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "feed": "yahoo-spx",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-27T21:14+02:00",
+   "score": 5
+  },
+  {
+   "id": "759a9eef0e34ae",
+   "title": "Disney's 'Avengers' dominates Christmas weekend box office",
+   "snippet": "",
+   "url": "https://seekingalpha.com/news/4686753-disneys-avengers-dominates-christmas-weekend-box-office?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "feed": "seekingalpha",
+   "lang": "en",
+   "cats": [
+    "stocks"
+   ],
+   "time": "2026-12-27T21:10+02:00",
+   "score": 0
+  },
+  {
+   "id": "0afc2025a7f295",
+   "title": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+   "snippet": "The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction.",
+   "url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
+   "source": "New York Times",
+   "feed": "nyt-business",
+   "lang": "en",
+   "cats": [
+    "us"
+   ],
+   "time": "2026-12-27T21:07+02:00",
+   "score": 0
+  },
+  {
+   "id": "ec141888e3ec87",
+   "title": "מה יעשו המניות הדואליות מחר, והמחלוקת הגדולה בתחזיות לשנה הבאה בוול סטריט",
+   "snippet": "השווקים בדרך לשבוע מסחר מקוצר נוסף • וול סטריט פתחה את תקופת הראלי סנטה קלאוס ברגל ימין, והמשקיעים יחכו לראות האם המומנטום החיובי יימשך • בישראל, ההתפתחויות הביטחוניות והפוליטיות יעמדו במוקד • הפרוטו…",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569082#utm_source=RSS",
+   "source": "גלובס",
+   "feed": "globes-markets",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks",
+    "us"
+   ],
+   "time": "2026-12-27T21:00+02:00",
+   "score": 0,
+   "also": []
+  },
+  {
+   "id": "194b2d386eda8b",
+   "title": "\"לא נראית טוב בכלל\": המקום שבו מוטרדים מפרישת הנגיד",
+   "snippet": "הודעת הפרישה של נגיד בנק ישראל, פרופ' אמיר ירון, הציתה גל של ספקולציות ברשתות החברתיות • בדיקה מיוחדת של מכון סקופר עבור גלובס מגלה כי אנשי הפיננסים נוטים לראות בעזיבה סימן אזהרה, בעוד שרוב השיח נמנע…",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569188#utm_source=RSS",
+   "source": "גלובס",
+   "feed": "globes-news",
+   "lang": "he",
+   "cats": [
+    "il",
+    "macro"
+   ],
+   "time": "2026-12-27T20:57+02:00",
+   "score": 0
+  },
+  {
+   "id": "7748ef58ea55a0",
+   "title": "\"אנשים כמוני מתרגשים מספרים\": משפיעני הטיקטוק הפכו את הקריאה לטרנדית",
+   "snippet": "ה\"בוקטוק\", קהילת הקריאה בטיקטוק, החזירה את הצעירים לספרים, והפכה קריאה מפעילות שעושים לבד לאירוע חברתי וגם מסחרי: \"משפיעניות יודעות לעורר עניין, והעוקבות מרותקות\"",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001568952#utm_source=RSS",
    "source": "גלובס",
    "feed": "globes-news",
    "lang": "he",
    "cats": [
     "il"
    ],
-   "time": "2026-12-27T18:32+02:00",
+   "time": "2026-12-27T20:43+02:00",
    "score": 0
   },
   {
-   "id": "5fe356bce32a56",
-   "title": "Commanders get late stop in 17-10 win to keep Vikings from clinching",
+   "id": "1349d353fc4d84",
+   "title": "הוועדה למאבק ביוקר המחיה לא נדרשת להמציא את הגלגל - אלא ליישם במהירות תוכניות קיימות",
    "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSldpWGFUVF95bXgtWkppN3JkVV94Zm8yS2NJdlFPZWFwWmFQNFFPVmZrQThodlZjOWlWMHNFTjVwSlVaaWloaTlLcjNWUWhCejNzUWJfQk9sY2IzOUx2VVdEMVlHZC0taS0zMFJ6TnY3Zk1nMFNMMTZFc2JHWm1oTC0zQ1FRcXNsa3pUcQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zU3NxbFlFOFRsX1FGRVRqUVE1RFRKa2dZWlZwX1BJXzJKUE5feGttUy0weU01OVpoZ0YyQm5FM1JXYTlPNmtxUTN5bklRVnJUWjVGS0UtR0cxWllHMHlBUHIwS3RweEk?oc=5",
+   "source": "כלכליסט",
+   "feed": "calcalist",
+   "lang": "he",
+   "cats": [
+    "il"
+   ],
+   "time": "2026-12-27T20:41+02:00",
+   "score": 0
+  },
+  {
+   "id": "7c39c4bf0435d5",
+   "title": "San Francisco Tribune Names 10 Companies Powering the Move From AI Experiments to Production",
+   "snippet": "",
+   "url": "https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-27T20:40+02:00",
+   "score": 0
+  },
+  {
+   "id": "6cb4554f714ed2",
+   "title": "‘Avengers: Doomsday’ Is Again No. 1 at Box Office Despite Slowing Sales",
+   "snippet": "The Marvel sequel held onto the No. 1 spot in North America, with $118 million in ticket sales, but had the steepest second-weekend drop in the “Avengers” series.",
+   "url": "https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html",
+   "source": "New York Times",
+   "feed": "nyt-business",
+   "lang": "en",
+   "cats": [
+    "us"
+   ],
+   "time": "2026-12-27T20:38+02:00",
+   "score": 0
+  },
+  {
+   "id": "abc2686761fdd3",
+   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+   "snippet": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+   "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "mw-top",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-27T20:29+02:00",
+   "score": 0
+  },
+  {
+   "id": "216676ed4c550e",
+   "title": "הנגיד עוזב ברגע הכי פחות נוח לממשלה | סבר פלוצקר",
+   "snippet": "אין מה לעטוף את הודעת הפרישה של פרופ' אמיר ירון בנייר צבעוני, מדובר בגלולה מרה לממשלת איזנקוט. הוא היה נגיד מופתי: מקצועי, עצמאי וחסין לפופוליזם. חובה למצוא לו מחליף במהירות, ולהימנע מפוליטיקה קטנה",
+   "url": "https://www.ynet.co.il/economy/article/bkzwbcrz7x",
+   "source": "ynet כלכלה",
+   "feed": "ynet-economy",
+   "lang": "he",
+   "cats": [
+    "il"
+   ],
+   "time": "2026-12-27T20:17+02:00",
+   "score": 0
+  },
+  {
+   "id": "885d7032998c9c",
+   "title": "India's West Bengal promises security for Sheikh Hasina, Bangladesh vows to arrest her",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
+   "source": "Reuters",
+   "feed": "reuters",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-27T20:12+02:00",
+   "score": 0
+  },
+  {
+   "id": "54d86d58cc8141",
+   "title": "הרכבת תגברה את הקווים לקראת ההפגנות במוצ\"ש. איך זה השפיע על העומסים?",
+   "snippet": "אחרי הכאוס בשבוע שעבר, שהוביל לשיתוק הפעילות, מערך הרכבות תוגבר בהוראת שרת התחבורה • לפי נתונים שהגיעו לידי גלובס, זמן ההמתנה הממוצע ברציפים נחתך כמעט בחצי והאיחורים התקצרו ב־3 דקות",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569140#utm_source=RSS",
+   "source": "גלובס",
+   "feed": "globes-news",
+   "lang": "he",
+   "cats": [
+    "il"
+   ],
+   "time": "2026-12-27T20:10+02:00",
+   "score": 0
+  },
+  {
+   "id": "d5eecdb9614e40",
+   "title": "שמונה שנים הכלכלה נווטה על ידי ה\"מבוגר האחראי\". האם היא בשלה לשינוי?",
+   "snippet": "המשק והציבור בישראל חייבים לירון חוב ענק על כריות הביטחון הפיננסיות והיציבות הבנקאית שהוא הצליח להביא לכלכלת ישראל בתקופה הסוערת הזו • אבל בגוף שמרני כל כך מטבעו, הנגיד או הנגידה הבאים יצטרכו להיות נ…",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569182#utm_source=RSS",
+   "source": "גלובס",
+   "feed": "globes-news",
+   "lang": "he",
+   "cats": [
+    "il"
+   ],
+   "time": "2026-12-27T20:09+02:00",
+   "score": 3
+  },
+  {
+   "id": "611f3b736be816",
+   "title": "Microsoft's Nadella calls for multinational cooperation on AI risks",
+   "snippet": "",
+   "url": "https://seekingalpha.com/news/4686752-microsofts-nadella-calls-multi-national-cooperation-ai-risks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "feed": "seekingalpha",
+   "lang": "en",
+   "cats": [
+    "stocks"
+   ],
+   "time": "2026-12-27T20:02+02:00",
+   "score": 3
+  },
+  {
+   "id": "e1badeaa889dec",
+   "title": "התוכנית הדרמטית של רשות המסים, והראיון שהכי אהבתם השנה",
+   "snippet": "מדי יום אנחנו בגלובס מקבלים מאות החלטות עריכתיות: אילו סיפורים להביא בפניכם, אילו תופעות לחקור, אילו שאלות לשאול ואת מי לראיין • אבל לצד הבחירות שלנו, גם אתם הקוראים מכוונים אותנו באמצעות הבחירה מה ל…",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569135#utm_source=RSS",
+   "source": "גלובס",
+   "feed": "globes-news",
+   "lang": "he",
+   "cats": [
+    "il"
+   ],
+   "time": "2026-12-27T20:00+02:00",
+   "score": 0
+  },
+  {
+   "id": "03108c75fce1db",
+   "title": "The $10B question: Where is crypto safe after 2026?",
+   "snippet": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
+   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "feed": "cointelegraph",
+   "lang": "en",
+   "cats": [
+    "crypto"
+   ],
+   "time": "2026-12-27T20:00+02:00",
+   "score": 0
+  },
+  {
+   "id": "0bb7ad3d7c4089",
+   "title": "Trump seeks to ban remittances from US to Somalia",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
+   "source": "Reuters",
+   "feed": "reuters",
+   "lang": "en",
+   "cats": [
+    "us"
+   ],
+   "time": "2026-12-27T19:55+02:00",
+   "score": 0
+  },
+  {
+   "id": "54e52a34040ac1",
+   "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+   "snippet": "",
+   "url": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "us"
+   ],
+   "time": "2026-12-27T19:34+02:00",
+   "score": 0,
+   "also": []
+  },
+  {
+   "id": "90609bce658e68",
+   "title": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
+   "snippet": "Greg Abel inherited a legend's empire, then lost the legend himself. Buybacks returned, cash got deployed, and a $10 billion Alphabet bet landed, but one warning sign in insurance could still test wh…",
+   "url": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "feed": "yahoo-spx",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-27T19:34+02:00",
+   "score": 3
+  },
+  {
+   "id": "5fef0e4ffa8998",
+   "title": "לראשונה בבורסה: פיתה בשר ויאשקה נערכות להיסחר בתל אביב",
+   "snippet": "לאחר הכישלון של הנפקת רשת קיסו, איש העסקים יהודה כמיסה מקדם רכישת שליטה בשלד הבורסאי נקסטפרם, כדי לצקת לתוכו סניפים של הרשתות \"פיתה בשר\" ו\"יאשקה\", לצד קצביות ומכירת אלכוהול • החברה מעריכה את שוק השוו…",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569108#utm_source=RSS",
+   "source": "גלובס",
+   "feed": "globes-markets",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2026-12-27T19:06+02:00",
+   "score": 0,
+   "also": []
+  },
+  {
+   "id": "90e8d0cedde379",
+   "title": "Will the Stock Market Crash in 2027? What History Says.",
+   "snippet": "While some investors are expecting a market crash, I would not bet on it.",
+   "url": "https://www.fool.com/investing/2026/12/27/will-the-stock-market-crash-in-2027-what-history-says/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "feed": "yahoo-spx",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-27T19:05+02:00",
+   "score": 5
+  },
+  {
+   "id": "9c8b7b12479f6e",
+   "title": "עשרות מינויים בכירים וסמכויות נרחבות: שאול מרידור יהיה שר הכלכלה החזק ביותר שהכרתם",
+   "snippet": "הממשלה אישרה את הקמת הוועדה הבין־משרדית ליוקר המחיה בראשות שר הכלכלה, במקביל להעברת רשות החברות ורשות האסדרה לאחריותו - לצד רשות התחרות שכבר פועלת תחתיו • מה מחכה לשר החדש על השולחן?",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569113#utm_source=RSS",
+   "source": "גלובס",
+   "feed": "globes-news",
+   "lang": "he",
+   "cats": [
+    "il"
+   ],
+   "time": "2026-12-27T19:00+02:00",
+   "score": 0
+  },
+  {
+   "id": "808c60a611d292",
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "snippet": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "mw-top",
+   "lang": "en",
+   "cats": [
+    "us"
+   ],
+   "time": "2026-12-27T19:00+02:00",
+   "score": 0
+  },
+  {
+   "id": "7f3a1ae7956797",
+   "title": "AI debt insurance cost surges to record level",
+   "snippet": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "feed": "ft-markets",
+   "lang": "en",
+   "cats": [
+    "stocks"
+   ],
+   "time": "2026-12-27T19:00+02:00",
+   "score": 9
+  },
+  {
+   "id": "ba68864354255b",
+   "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+   "snippet": "Plus, Democrats’ immigration dilemma and the clue that links a chain of European disasters to sabotage",
+   "url": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
+   "source": "WSJ",
+   "feed": "wsj-markets",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-27T18:49+02:00",
+   "score": 0
+  },
+  {
+   "id": "6e018b909915d8",
+   "title": "ענקית דיפנס-טק אמריקאית חדשה בישראל: שילד AI רוצה לעבוד עם מערכת הביטחון",
+   "snippet": "אחרי אנדוריל, חברת דיפנס-טק אמריקאית נוספת מרחיבה את פעילותה לישראל • שילד AI, ששוויה מוערך ב-12.7 מיליארד דולר, מגייסת עובדים מקומיים במטרה להיכנס לשוק הביטחוני הישראלי • החברה מפתחת כטב\"מים אוטונומ…",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569173#utm_source=RSS",
+   "source": "גלובס",
+   "feed": "globes-news",
+   "lang": "he",
+   "cats": [
+    "il"
+   ],
+   "time": "2026-12-27T18:48+02:00",
+   "score": 3,
+   "also": []
+  },
+  {
+   "id": "f8ff6d653c5880",
+   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "snippet": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "mw-top",
+   "lang": "en",
+   "cats": [
+    "us"
+   ],
+   "time": "2026-12-27T18:45+02:00",
+   "score": 0
+  },
+  {
+   "id": "c5f649ccf55977",
+   "title": "Christmas Sunday Special",
+   "snippet": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined b…",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
+   "source": "Bloomberg",
+   "feed": "bloomberg-markets",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-27T18:44+02:00",
+   "score": 0
+  },
+  {
+   "id": "cc8b096cb9bb00",
+   "title": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
+   "snippet": "",
+   "url": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-27T18:35+02:00",
+   "score": 0,
+   "also": []
+  },
+  {
+   "id": "98abd4aa258dbb",
+   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+   "snippet": "",
+   "url": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "il"
+   ],
+   "time": "2026-12-27T18:30+02:00",
+   "score": 0
+  },
+  {
+   "id": "ae8b5581b7ec25",
+   "title": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw?oc=5",
+   "source": "AP",
+   "feed": "ap",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-27T18:29+02:00",
+   "score": 0
+  },
+  {
+   "id": "607df00cf46622",
+   "title": "What to know about rising tensions between the US and Cuba",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9hcWNBQXp5bTRBYTNEY3VQTlFKdVlYUkhWNGU5aElVR2k1TFZ3RWtRNzVkV3NBOXVYN0YwYW1WNlNiMXZUdlQ3RlNSYTJSaFlJWWl2aUNTZWtTd3pKLWkzTHY5MERSZ1YzSTBGLWllRzlvamhBeHV3WkVwZmRTOFBCakowXzR6X2pvNUhLUHctV2JWamtYdEw0N19CY2c?oc=5",
+   "source": "AP",
+   "feed": "ap",
+   "lang": "en",
+   "cats": [
+    "us"
+   ],
+   "time": "2026-12-27T18:29+02:00",
+   "score": 0
+  },
+  {
+   "id": "b67e5e53d41715",
+   "title": "A Denver Post photo fuels new doubt over Pat Bryant fumble that sank the Broncos in loss to Bills",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSTh5TnlNMEh5R3VZeEtvT2dsOVlhSTdWbzJuTjNsVE04bE5ZWUJWUllCWjRGM1NvMXgxWWc3a1VPS2ZLeU93R1Mzdk1Tc1dHR1REOUdHSDZacDFvOEllMDZuUjlmMTZXVHBrZzdkNFFXUjFHYjRzdDhrTWQwSW0xZ3dKbjBvUjJnVGRJZ0FuTFltVkNPRWZkZXVZRElwSGstR2lSWQ?oc=5",
    "source": "AP",
    "feed": "ap",
    "lang": "en",
@@ -274,6 +933,50 @@
    ],
    "time": "2026-12-27T18:29+02:00",
    "score": 0
+  },
+  {
+   "id": "9513bb5d78348d",
+   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnNqNFgwRFZkYVJNd0c0QnNPQmtQeTdHcUF0Q19GMUd4Y3pUeUlraWo3d3RJVWMyQlZVTW9FVFdBVDRmSThab3B3VWZLNG81THg3MktISm5xS253b2RCcmhFbzZhNTZHdGM4V0FQOUNjRFBlZEVSQWc1V1RyeHZrdGh3dktTUG8?oc=5",
+   "source": "AP",
+   "feed": "ap",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-27T18:29+02:00",
+   "score": 0
+  },
+  {
+   "id": "25fb15e0e43917",
+   "title": "Fire in a town in Japan’s Hokkaido leaves 2 dead, 3 missing",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFJaWXJFejJRVlA4NWJRX2Y2Tnc0R25KVkh0V2F0cGMzOGZ1Vmo1TXRudkFPV0dNTl9aYkhfdGJvaWcxZ2pocjJMNi16bHhiaUpBVWhYQ0EzZkpldWF2XzVsZVJVOXdlNG8tVDVZdnBzdWd1X043RDl2bENlQzBHaUZvT2lQNGtTZ0ZacExZZw?oc=5",
+   "source": "AP",
+   "feed": "ap",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-27T18:29+02:00",
+   "score": 0
+  },
+  {
+   "id": "0b9b5602a67a25",
+   "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+   "snippet": "",
+   "url": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2026-12-27T18:26+02:00",
+   "score": 0,
+   "also": []
   },
   {
    "id": "505c8084a30c05",
@@ -320,18 +1023,17 @@
    "score": 5
   },
   {
-   "id": "161a9677f55245",
-   "title": "Prediction: Nvidia’s Next Growth Chapter Could Be Bigger Than Its First AI Boom",
-   "snippet": "Nvidia just posted its fastest product ramp ever, yet the stock keeps sliding while the CEO seat sits empty. The gap between the numbers and the share price may be hiding a rare setup for 2027.",
-   "url": "https://247wallst.com/investing/2026/12/27/prediction-nvidias-next-growth-chapter-could-be-bigger-than-its-first-ai-boom/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "feed": "yahoo-spx",
+   "id": "4c6f470b722a4e",
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "snippet": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "feed": "bbc-business",
    "lang": "en",
    "cats": [
-    "us",
-    "stocks"
+    "world"
    ],
-   "time": "2026-12-27T18:04+02:00",
+   "time": "2026-12-27T18:09+02:00",
    "score": 3
   },
   {
@@ -378,23 +1080,7 @@
     "stocks"
    ],
    "time": "2026-12-27T17:48+02:00",
-   "score": 0,
-   "also": []
-  },
-  {
-   "id": "8e2fd56f7fd4cc",
-   "title": "לאחר שבוטלה ב־2023: באוצר מנסים להחיות מחדש את הרפורמה בחקלאות",
-   "snippet": "לגלובס נודע כי באוצר מבקשים להחזיר לחוק ההסדרים את הרפורמה בחקלאות, הכוללת הפחתת מכסים מדורגת והקלות בתקנות היבוא של פירות וירקות, לצד הקדמת מענקים לחקלאים • המהלך, שקודם במקור בממשלת בנט־לפיד, עשוי…",
-   "url": "https://www.globes.co.il/news/article.aspx?did=1001569125#utm_source=RSS",
-   "source": "גלובס",
-   "feed": "globes-news",
-   "lang": "he",
-   "cats": [
-    "il",
-    "macro"
-   ],
-   "time": "2026-12-27T17:45+02:00",
-   "score": 4
+   "score": 0
   },
   {
    "id": "e0d8b9f0d11998",
@@ -483,21 +1169,6 @@
    "score": 0
   },
   {
-   "id": "69b7d8b6fd1cee",
-   "title": "The Best-Performing AI Stocks of 2026 Were Memory Stocks. Are They Buys for 2027?",
-   "snippet": "Micron and Sandisk could top the charts again in 2027.",
-   "url": "https://www.fool.com/investing/2026/12/27/the-best-performing-ai-stocks-of-2026-were-memory-stocks-are-they-buys-for-2027/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "feed": "yahoo-spx",
-   "lang": "en",
-   "cats": [
-    "us",
-    "stocks"
-   ],
-   "time": "2026-12-27T17:20+02:00",
-   "score": 0
-  },
-  {
    "id": "75da630568b809",
    "title": "שולחים מיילים באמצע הלילה כדי לא לאבד את העבודה: הכירו את הטרנד החדש",
    "snippet": "החשש מפיטורים ומכניסת ה-AI לשוק העבודה גורם לעובדים להבליט את מסירותם למעסיקים, לעיתים גם בחופשות ובסופי שבוע. התופעה זכתה לכינוי Loud Working, אבל מומחים מזהירים מהמחיר שלה - משחיקה ועד פגיעה ביחסים…",
@@ -526,38 +1197,6 @@
    "score": 0
   },
   {
-   "id": "43a754be8bd57e",
-   "title": "One of Vanguard’s cheapest ETFs is quietly crushing the S&P 500",
-   "snippet": "A surprising market shift is raising new questions for investors.",
-   "url": "https://www.thestreet.com/investing/vanguard-vtv-vs-voo-2026?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "feed": "yahoo-spx",
-   "lang": "en",
-   "cats": [
-    "us",
-    "stocks"
-   ],
-   "time": "2026-12-27T17:07+02:00",
-   "score": 0
-  },
-  {
-   "id": "ec141888e3ec87",
-   "title": "מה יעשו המניות הדואליות מחר, והמחלוקת הגדולה בתחזיות לשנה הבאה בוול סטריט",
-   "snippet": "השווקים בדרך לשבוע מסחר מקוצר נוסף • וול סטריט פתחה את תקופת הראלי סנטה קלאוס ברגל ימין, והמשקיעים יחכו לראות האם המומנטום החיובי יימשך • בישראל, ההתפתחויות הביטחוניות והפוליטיות יעמדו במוקד • הפרוטו…",
-   "url": "https://www.globes.co.il/news/article.aspx?did=1001569082#utm_source=RSS",
-   "source": "גלובס",
-   "feed": "globes-markets",
-   "lang": "he",
-   "cats": [
-    "il",
-    "stocks",
-    "us"
-   ],
-   "time": "2026-12-27T17:01+02:00",
-   "score": 0,
-   "also": []
-  },
-  {
    "id": "586fa39c9c9b9e",
    "title": "ראש הממשלה הודה, אנשי הנדל\"ן ביקרו: התגובות לפרישת נגיד בנק ישראל אמיר ירון",
    "snippet": "התפטרותו של פרופ' אמיר ירון, שנתיים לפני תום כהונתו, עוררה תגובות מעורבות במערכת הכלכלית • ראש הממשלה ושרת האוצר שיבחו את תרומתו של ירון ליציבות המשק ואת עמידתו על עצמאות בנק ישראל, ובמגזר העסקי הודו…",
@@ -571,8 +1210,7 @@
     "macro"
    ],
    "time": "2026-12-27T16:58+02:00",
-   "score": 0,
-   "also": []
+   "score": 0
   },
   {
    "id": "5ff5311f5221e0",
@@ -590,24 +1228,6 @@
    "score": 0
   },
   {
-   "id": "a1de411632b82f",
-   "title": "Israel’s central bank governor says he will step down early in March",
-   "snippet": "",
-   "url": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
-   "source": "Investing.com",
-   "feed": "investing-news",
-   "lang": "en",
-   "cats": [
-    "macro",
-    "il"
-   ],
-   "time": "2026-12-27T16:48+02:00",
-   "score": 1,
-   "also": [
-    "Reuters"
-   ]
-  },
-  {
    "id": "8164821bce5345",
    "title": "לוחות הזמנים והמועמד מבפנים: איך נראה הליך הבחירה של נגיד חדש?",
    "snippet": "לאחר פרישתו המפתיעה של נגיד בנק ישראל אמיר ירון, הליך המינוי לנגיד חדש ייצא לדרך • אנדרו אביר, המשנה לנגיד בנק ישראל, מסתמן כמועמד אפשרי • הנגיד הבא יידרש לשמור על עצמאות הבנק, להתמודד עם הלחצים האינ…",
@@ -621,23 +1241,6 @@
     "macro"
    ],
    "time": "2026-12-27T16:36+02:00",
-   "score": 0,
-   "also": []
-  },
-  {
-   "id": "87690b19ab693e",
-   "title": "Paying Allstate Every Month Was One Option. Owning the Stock Turned $1,000 Into More Than $4,000 in a Decade",
-   "snippet": "Drivers grumbled through years of brutal rate hikes while Allstate quietly rebuilt its margins. Now the insurer is sitting on a record buyback and a nagging question: has the pricing power behind the…",
-   "url": "https://247wallst.com/investing/2026/12/27/paying-allstate-every-month-was-one-option-owning-the-stock-turned-1000-into-more-than-4000-in-a-decade/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "feed": "yahoo-spx",
-   "lang": "en",
-   "cats": [
-    "us",
-    "stocks",
-    "macro"
-   ],
-   "time": "2026-12-27T16:34+02:00",
    "score": 0
   },
   {
@@ -654,20 +1257,6 @@
    "time": "2026-12-27T16:30+02:00",
    "score": 0,
    "also": []
-  },
-  {
-   "id": "98abd4aa258dbb",
-   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-   "snippet": "",
-   "url": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
-   "source": "Investing.com",
-   "feed": "investing-news",
-   "lang": "en",
-   "cats": [
-    "il"
-   ],
-   "time": "2026-12-27T16:30+02:00",
-   "score": 0
   },
   {
    "id": "3e8e3e390e0f7a",
@@ -714,20 +1303,6 @@
    ],
    "time": "2026-12-27T16:15+02:00",
    "score": 11
-  },
-  {
-   "id": "f3cd5015d968d6",
-   "title": "המכה לחיזבאללה בשיא המשבר: \"תקיפה שתטרוף את הקלפים\"",
-   "snippet": "בלבנון קושרים את ההפצצה הישראלית לכאוס הפנימי: \"ישראל חזרה לחופש הפעולה\" • צה\"ל אישר באופן רשמי את חיסולו של רמטכ\"ל חיזבאללה, בילאל אבו עיסא • מטוסי קרב תקפו את הדירה שבה שהה, שמונה פצצות \"ברד קל\" מד…",
-   "url": "https://www.globes.co.il/news/article.aspx?did=1001569047#utm_source=RSS",
-   "source": "גלובס",
-   "feed": "globes-news",
-   "lang": "he",
-   "cats": [
-    "il"
-   ],
-   "time": "2026-12-27T16:15+02:00",
-   "score": 5
   },
   {
    "id": "f8fa989648a429",
@@ -785,20 +1360,6 @@
    ],
    "time": "2026-12-27T16:00+02:00",
    "score": 5
-  },
-  {
-   "id": "b7e8065735c109",
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "snippet": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "feed": "bbc-business",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-27T16:00+02:00",
-   "score": 0
   },
   {
    "id": "9d5b3e8c8d3a80",
@@ -915,7 +1476,7 @@
     "us"
    ],
    "time": "2026-12-27T15:33+02:00",
-   "score": 2,
+   "score": 1,
    "also": [
     "Investing.com"
    ]
@@ -952,7 +1513,7 @@
   {
    "id": "6544cbb186df33",
    "title": "Bank of Israel Governor Yaron to Step Down by March",
-   "snippet": "Bank of Israel Governor Amir Yaron said he’ll step down by March, concluding an eight-year tenure in which he helped the economy weather the Covid pandemic, elections and an ongoing multi-front war.",
+   "snippet": "Bank of Israel Governor Amir Yaron said he’ll step down by March, concluding an eight-year tenure in which he helped the economy weather the Covid pandemic, elections and a multifront war.",
    "url": "https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march",
    "source": "Bloomberg",
    "feed": "bloomberg-econ",
@@ -1036,20 +1597,6 @@
    "score": 0
   },
   {
-   "id": "885d7032998c9c",
-   "title": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
-   "source": "Reuters",
-   "feed": "reuters",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-27T15:09+02:00",
-   "score": 0
-  },
-  {
    "id": "88383e0eb09fea",
    "title": "\"קנינו שטח ב-300 אלף שקל, אף אחד לא רצה לגור כאן. היום בית פה עולה 12 מיליון\"",
    "snippet": "הם הכירו בגיל 15 בקורס דוגמנות, ומאז הם בלתי נפרדים - בבית ובעסק. פנינה ושרון חושפים את המתכון לזוגיות ועבודה משותפת, מספרים למה הבת בת ה-27 מסרבת לעזוב את הפינוקים של אמא, ומסבירה מדוע השכונה היוקרת…",
@@ -1091,8 +1638,7 @@
     "macro"
    ],
    "time": "2026-12-27T14:55+02:00",
-   "score": 0,
-   "also": []
+   "score": 0
   },
   {
    "id": "cc711848ac36ce",
@@ -1124,6 +1670,21 @@
    "score": 0
   },
   {
+   "id": "4d18feb3e00a6c",
+   "title": "שנתיים לפני תום כהונתו: אמיר ירון פורש מתפקיד הנגיד",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NdG1wTUh3QTlJcVNYOHk0RHFNc2daWnd1U1BWaGlBMjBlV3NCU0dPb1hYd0hEWDQyckF2dFNuellWaDVvNk5VNkZKWnlKeEM5NHd5bmdnTmlGbVo4N1RoWkNYNF90cUhz?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2026-12-27T14:48+02:00",
+   "score": 0
+  },
+  {
    "id": "ec25545c02e7ce",
    "title": "נגיד בנק ישראל אמיר ירון הודיע במפתיע על פרישתו",
    "snippet": "פרופ' אמיר ירון הודיע לראש הממשלה גדי איזנקוט על החלטתו לסיים את כהונתו שנתיים לפני מועד סיומה, וציין כי יישאר בתפקיד במידת הצורך עד סוף מרץ 2027 • במכתב לראש הממשלה כתב ירון כי לאורך המלחמה הופעלו ע…",
@@ -1137,23 +1698,21 @@
     "macro"
    ],
    "time": "2026-12-27T14:47+02:00",
-   "score": 6,
-   "also": []
+   "score": 6
   },
   {
-   "id": "c7b1af1da6bc1c",
+   "id": "2479b9ac4e776a",
    "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%",
    "snippet": "",
    "url": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
    "source": "Investing.com",
-   "feed": "investing-news",
+   "feed": "investing-stocks",
    "lang": "en",
    "cats": [
     "stocks"
    ],
    "time": "2026-12-27T14:45+02:00",
-   "score": 0,
-   "also": []
+   "score": 0
   },
   {
    "id": "cfcf472ee505b6",
@@ -1173,7 +1732,7 @@
   {
    "id": "6a8aae9802fd9b",
    "title": "הקרב על מס הרכישה מתחמם: גולדקנופף לשרת האוצר - אל תפחיתי את המס",
-   "snippet": "פרסום ראשון: שר השיכון קורא לשרת האוצר להאריך את הוראת השעה הקובעת מס רכישה של 8% על דירות להשקעה, מחשש לעלייה מחודשת במחירי הדירות: \"הקבלנים צריכים להפנים ולהוריד מחירים\". מסתמן: מס הרכישה לא יופחת",
+   "snippet": "פרסום ראשון: שר השיכון קורא לשרת האוצר להאריך את הוראת השעה הקובעת מס רכישה של 8% על דירות להשקעה, מחשש לעלייה מחודשת במחירי הדירות: \"הקבלנים צריכים להפנים ולהוריד מחירים\". נשיא התאחדות הקבלנים: \"מכה…",
    "url": "https://www.ynet.co.il/economy/article/sktyeya11ml",
    "source": "ynet כלכלה",
    "feed": "ynet-economy",
@@ -1214,35 +1773,6 @@
    "score": 0
   },
   {
-   "id": "bbe6a82c730c59",
-   "title": "בליץ של מכרזי קרקעות לסוף השנה: כ-27 אלף דירות על הפרק",
-   "snippet": "בארבעת ימי העבודה האחרונים של 2026 תנסה רשות מקרקעי ישראל לשווק 56 מכרזים. בין הגדולים: יותר מ-3,300 דירות באשקלון, 2,750 בבאר יעקב וכ-2,000 בצפת. עם זאת, בחלק מהמכרזים טרם נפתחה האפשרות להגשת הצעות",
-   "url": "https://www.ynet.co.il/economy/article/bjudod0zxe",
-   "source": "ynet כלכלה",
-   "feed": "ynet-economy",
-   "lang": "he",
-   "cats": [
-    "il"
-   ],
-   "time": "2026-12-27T14:07+02:00",
-   "score": 0
-  },
-  {
-   "id": "2807f6646967fe",
-   "title": "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally",
-   "snippet": "Be opportunistic on stocks in 2027, pros warn.",
-   "url": "https://finance.yahoo.com/markets/article/the-stock-markets-biggest-2027-trap-could-be-hiding-behind-the-sp-500-rally-120000644.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "feed": "yahoo-spx",
-   "lang": "en",
-   "cats": [
-    "us",
-    "stocks"
-   ],
-   "time": "2026-12-27T14:00+02:00",
-   "score": 0
-  },
-  {
    "id": "e09f96496748e5",
    "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
    "snippet": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
@@ -1257,19 +1787,18 @@
    "score": 0
   },
   {
-   "id": "fe3288be7c21e4",
+   "id": "727ae56915b60d",
    "title": "Iran prioritises military spending as war squeezes finances",
    "snippet": "",
    "url": "https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
    "source": "Investing.com",
-   "feed": "investing-news",
+   "feed": "investing-econ",
    "lang": "en",
    "cats": [
-    "world"
+    "macro"
    ],
    "time": "2026-12-27T13:55+02:00",
-   "score": 5,
-   "also": []
+   "score": 5
   },
   {
    "id": "1c316a7798b667",
@@ -1301,20 +1830,6 @@
    "score": 0
   },
   {
-   "id": "195a47fa92b136",
-   "title": "InvestingPro’s Fair Value call on EPC delivered a 61% return in 7 months",
-   "snippet": "",
-   "url": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-call-on-epc-delivered-a-61-return-in-7-months-93CH-5104190",
-   "source": "Investing.com",
-   "feed": "investing-news",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-27T13:09+02:00",
-   "score": 0
-  },
-  {
    "id": "c68376c9aa91a9",
    "title": "הווידוי של דני אבדיה מגיע בעיתוי שעלול לעלות לו מיליונים",
    "snippet": "כוכב ה־NBA הישראלי חשף כי הוא מתמודד עם קשיים אישיים, על רקע הירידה ביכולתו על המגרש • רק בשבוע שעבר העריך ESPN כי שוויו בשוק עומד על יותר מ־40 מיליון דולר לעונה - פי שלושה משכרו הנוכחי • בקיץ הקרוב…",
@@ -1328,21 +1843,6 @@
     "il"
    ],
    "time": "2026-12-27T12:49+02:00",
-   "score": 0
-  },
-  {
-   "id": "8831efde1ca243",
-   "title": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
-   "snippet": "The S&P 500 is set for a ho-hum 2026. These three stocks could leave it in the dust next year.",
-   "url": "https://www.fool.com/investing/2026/12/27/prediction-these-3-stocks-will-beat-the-sp-500-in-2027/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "feed": "yahoo-spx",
-   "lang": "en",
-   "cats": [
-    "us",
-    "stocks"
-   ],
-   "time": "2026-12-27T12:45+02:00",
    "score": 0
   },
   {
@@ -1432,20 +1932,6 @@
    "score": 0
   },
   {
-   "id": "0bb9bdccfb0b44",
-   "title": "נבחרת 40 הצעירים המבטיחים של גלובס | ההרשמה נפתחה",
-   "snippet": "פרויקט 40 עד 40 של גלובס לשנת 2027 יוצא לדרך • לנבחרת הצעירים המבטיחים, שמתפרסמת זו השנה ה־22, אנחנו מחפשים נשים וגברים מכל קצות החברה הישראלית שמובילים שינוי ויוזמה, בעלי עשייה מרשימה מוכחת ואופק מב…",
-   "url": "https://www.globes.co.il/news/article.aspx?did=1001529090#utm_source=RSS",
-   "source": "גלובס",
-   "feed": "globes-news",
-   "lang": "he",
-   "cats": [
-    "il"
-   ],
-   "time": "2026-12-27T11:53+02:00",
-   "score": 0
-  },
-  {
    "id": "34c660ced67307",
    "title": "לא קיבל את האוצר, הפך לסופר־שר: כך הורחבו סמכויותיו של שאול מרידור",
    "snippet": "",
@@ -1521,6 +2007,20 @@
    "score": 0
   },
   {
+   "id": "39654178493932",
+   "title": "בדרך לרפורמות בתחבורה: טרנר מנסה לנטרל את התנגדות העובדים",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhWFk4MWdGMTVjRkxId2JrbUdTYkJ4YjdpbFpfVklCenBjWE11QVkxVHlvTHU0enZEUUVGaFFGcTZjdklubGd1c21IdmpEbV9lRVJtWlNNQUtVWHl6UEotZ2FRcGgxUWpL?oc=5",
+   "source": "כלכליסט",
+   "feed": "calcalist",
+   "lang": "he",
+   "cats": [
+    "il"
+   ],
+   "time": "2026-12-27T10:30+02:00",
+   "score": 0
+  },
+  {
    "id": "86b4de3695b1ef",
    "title": "הבית נפגע, המכונית הושחתה — האם הביטוח יכסה את נזקי ההתפרעויות בתל אביב?",
    "snippet": "שכונת מונטיפיורי בתל אביב חווה כבר שבוע שלישי ברציפות פגיעות ברכוש מצד מפגיני ימין ■ ביטוח דירה מכסה נזקים מהפגנות והתפרעויות, אך בביטוח רכב יש צורך בהרחבה מיוחדת ■ ומי משלם על הנזק שנגרם לגינות?",
@@ -1551,6 +2051,22 @@
    "score": 0
   },
   {
+   "id": "0800cb45406e23",
+   "title": "מניות בעלי המלונות בארה\"ב מקדימות השנה את רשתות המלונאות",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53cGhRQXNjS09YSHF1YnFJYm5wQUMxY0xzYkd6S1BSUEZCODl5NllIWVVIdHdIa1BqZjBubnFCTjVkZE12Q2VzWGFiMWlzWnhoaVl1SU9DOXpMdjh0bFpBODRGYjlWUWUxc3UteHVndjM?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks",
+    "us"
+   ],
+   "time": "2026-12-27T10:10+02:00",
+   "score": 0
+  },
+  {
    "id": "3dd27ec6e7ea31",
    "title": "UBS names top small- and mid-cap biotech picks for 2027",
    "snippet": "",
@@ -1565,20 +2081,18 @@
    "score": 0
   },
   {
-   "id": "b06317a08776af",
-   "title": "האם ראלי סוף השנה האמיתי מתרחש דווקא בתל אביב?",
-   "snippet": "מדד ת\"א־35 זינק ב־6.4% מתחילת דצמבר, פי חמישה ממדד S&P 500 • מניות האנרגיה והביטחוניות בולטות לחיוב בבורסה המקומית, בעוד מניות השבבים סובלות מירידות חדות • האם הפער יישמר גם בארבעת ימי המסחר האחרונים…",
-   "url": "https://www.globes.co.il/news/article.aspx?did=1001569044#utm_source=RSS",
-   "source": "גלובס",
-   "feed": "globes-markets",
-   "lang": "he",
+   "id": "40a95e3f4e8a1e",
+   "title": "Record rush to court before no-fault evictions ended",
+   "snippet": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "feed": "bbc-business",
+   "lang": "en",
    "cats": [
-    "il",
-    "stocks",
-    "us"
+    "world"
    ],
-   "time": "2026-12-27T09:44+02:00",
-   "score": 6
+   "time": "2026-12-27T10:03+02:00",
+   "score": 0
   },
   {
    "id": "3f83712f7034f1",
@@ -1595,6 +2109,22 @@
    "score": 3
   },
   {
+   "id": "7d7466685b7e75",
+   "title": "אחרי שמנייתה נחתכה בחצי והאג\"ח בתשואות דו-ספרתיות: פרופדו שוב מגייסת הון",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RZDd1b0gtX2lrRzlPVTQxZjIwcTE4SHdwSVlSaWNyNzRXLTdPaG5BTGg5UFdWeThWNmpuSWVlMUlJYldxOEs1NkN2LVgySllIMWlNc3R0MlAxZHVyc25aUFZXV21kQkoxMHZJNUVOMzA?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks",
+    "macro"
+   ],
+   "time": "2026-12-27T09:39+02:00",
+   "score": 0
+  },
+  {
    "id": "9c882065ebcffa",
    "title": "הנפקת הענק שהביאה לשוק מניית AI שלא מפסיקה לזנק",
    "snippet": "תוך חמש שנים מהקמתה, אנתרופיק כבשה את נאסד\"ק עם ההנפקה הגדולה בהיסטוריה, זינקה ב־87% בתוך חודש והגיעה לשווי של יותר מ־2 טריליון דולר",
@@ -1607,20 +2137,6 @@
     "stocks"
    ],
    "time": "2026-12-27T09:22+02:00",
-   "score": 0
-  },
-  {
-   "id": "25fb15e0e43917",
-   "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFJaWXJFejJRVlA4NWJRX2Y2Tnc0R25KVkh0V2F0cGMzOGZ1Vmo1TXRudkFPV0dNTl9aYkhfdGJvaWcxZ2pocjJMNi16bHhiaUpBVWhYQ0EzZkpldWF2XzVsZVJVOXdlNG8tVDVZdnBzdWd1X043RDl2bENlQzBHaUZvT2lQNGtTZ0ZacExZZw?oc=5",
-   "source": "AP",
-   "feed": "ap",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-27T09:12+02:00",
    "score": 0
   },
   {
@@ -1669,36 +2185,6 @@
    "also": []
   },
   {
-   "id": "dafd3d30ec1e7b",
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "snippet": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "mw-top",
-   "lang": "en",
-   "cats": [
-    "us"
-   ],
-   "time": "2026-12-27T08:27+02:00",
-   "score": 0
-  },
-  {
-   "id": "162057643392c6",
-   "title": "Warren Buffett Wrote, \"If You Wait for the Robins, Spring Will Be Over.\" History Says When the Stock Market Usually Bottoms in a Recession.",
-   "snippet": "Investors who wait for the economy to improve before buying stocks could miss out on some substantial gains.",
-   "url": "https://www.fool.com/investing/2026/12/27/warren-buffett-wrote-if-you-wait-for-the-robins-spring-will-be-over-history-says-when-the-stock-market-usually-bottoms-in-a-recession/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "feed": "yahoo-spx",
-   "lang": "en",
-   "cats": [
-    "us",
-    "stocks",
-    "macro"
-   ],
-   "time": "2026-12-27T08:03+02:00",
-   "score": 0
-  },
-  {
    "id": "05a3250c78fe58",
    "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
    "snippet": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
@@ -1713,6 +2199,20 @@
    "score": 0
   },
   {
+   "id": "5fe356bce32a56",
+   "title": "Commanders get late stop in 17-10 win to keep Vikings from clinching",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSldpWGFUVF95bXgtWkppN3JkVV94Zm8yS2NJdlFPZWFwWmFQNFFPVmZrQThodlZjOWlWMHNFTjVwSlVaaWloaTlLcjNWUWhCejNzUWJfQk9sY2IzOUx2VVdEMVlHZC0taS0zMFJ6TnY3Zk1nMFNMMTZFc2JHWm1oTC0zQ1FRcXNsa3pUcQ?oc=5",
+   "source": "AP",
+   "feed": "ap",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-27T07:54+02:00",
+   "score": 0
+  },
+  {
    "id": "845549d6773c4d",
    "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
    "snippet": "",
@@ -1724,24 +2224,6 @@
     "stocks"
    ],
    "time": "2026-12-27T07:36+02:00",
-   "score": 1,
-   "also": [
-    "Reuters"
-   ]
-  },
-  {
-   "id": "5c803935dc7dda",
-   "title": "Israel kills Hezbollah military commander near Beirut",
-   "snippet": "",
-   "url": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
-   "source": "Investing.com",
-   "feed": "investing-stocks",
-   "lang": "en",
-   "cats": [
-    "stocks",
-    "il"
-   ],
-   "time": "2026-12-27T07:28+02:00",
    "score": 0
   },
   {
@@ -1829,6 +2311,20 @@
     "stocks"
    ],
    "time": "2026-12-27T07:00+02:00",
+   "score": 0
+  },
+  {
+   "id": "aa0740965a996d",
+   "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5",
+   "source": "Reuters",
+   "feed": "reuters",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-27T06:22+02:00",
    "score": 0
   },
   {
@@ -1964,20 +2460,6 @@
    "score": 3
   },
   {
-   "id": "bde8f0f14d7530",
-   "title": "Musk says SpaceX to give two shares to newly claimed child accounts",
-   "snippet": "",
-   "url": "https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
-   "source": "Investing.com",
-   "feed": "investing-stocks",
-   "lang": "en",
-   "cats": [
-    "stocks"
-   ],
-   "time": "2026-12-27T05:09+02:00",
-   "score": 0
-  },
-  {
    "id": "70c9a740aeddf0",
    "title": "BOK Drops Reference to Rate Direction in Annual Statement",
    "snippet": "South Korea’s central bank said it will determine the rate path for next year based on inflation, economic growth and financial stability, while dropping a reference to possible further hikes.",
@@ -2003,21 +2485,6 @@
     "world"
    ],
    "time": "2026-12-27T04:43+02:00",
-   "score": 0
-  },
-  {
-   "id": "8ee19e16b5ff0c",
-   "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
-   "snippet": "",
-   "url": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
-   "source": "Investing.com",
-   "feed": "investing-stocks",
-   "lang": "en",
-   "cats": [
-    "stocks",
-    "us"
-   ],
-   "time": "2026-12-27T04:30+02:00",
    "score": 0
   },
   {
@@ -2079,21 +2546,6 @@
    "score": 0
   },
   {
-   "id": "7bacbc247890ec",
-   "title": "Stocks Have Plunged in December. Here's What Long-Term Investors Should Do Next.",
-   "snippet": "The power of long-term compounding growth is a magical machine for building wealth. Don’t meddle with it.",
-   "url": "https://www.fool.com/investing/2026/12/26/stocks-have-plunged-in-december-heres-what-long-term-investors-should-do-next/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "feed": "yahoo-spx",
-   "lang": "en",
-   "cats": [
-    "us",
-    "stocks"
-   ],
-   "time": "2026-12-27T03:20+02:00",
-   "score": 5
-  },
-  {
    "id": "b944b0d405a863",
    "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
    "snippet": "",
@@ -2151,6 +2603,20 @@
    "score": 0
   },
   {
+   "id": "cae6439744ba56",
+   "title": "Kwanzaa marks 60 years as Detroit and other cities plan public celebrations",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOHRqUkdySEZrdlNqZ2RsUkxSc3N5bDZ2ZFhmdDNrTHVscXdCTU1EeUs4R1llR3B4bG1Lbnd1RkZYb2FrVlZXeDdfM1dPazZuR2QzeU44T3FIeHktX2QzS1JHWWdURU9SNE5GWjVWLVNPcWEyR1RCWDE1MWlDaFBMay1MaDdMYWJuVUl0dVRYeFZNZUd0ODAyOGxqZS1rRDBJczRZcTh6Zw?oc=5",
+   "source": "AP",
+   "feed": "ap",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-27T01:52+02:00",
+   "score": 0
+  },
+  {
    "id": "25dc5d421310be",
    "title": "Coinbase says hackers exploited bug to steal corporate cash",
    "snippet": "",
@@ -2162,20 +2628,6 @@
     "world"
    ],
    "time": "2026-12-27T01:24+02:00",
-   "score": 0
-  },
-  {
-   "id": "48a1ffa8a0149f",
-   "title": "In the cold dark after Christmas, runners honor 38 Dakota men executed in 1862",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2hUdDIzbmthVFdXLTh6N3BsVU52d3F2LTJPUzE4SGYwSWlLUUJpRlhsQURrcmJhRUNRLVpRXzdkNHJUOXA2WmxhOEpGU2ZKYjYzRW15MTFGSk53cGdOdW9TOFlKTXY4ZmNhOUxjME9sdnZUOU1VREhudGRoNm5BZjZocmZRYWtpQjloNVc2RHVIcUs1VjBKMUl3?oc=5",
-   "source": "AP",
-   "feed": "ap",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-27T00:00+02:00",
    "score": 0
   },
   {
@@ -2193,20 +2645,6 @@
    "score": 0
   },
   {
-   "id": "b67e5e53d41715",
-   "title": "A Denver Post photo fuels new doubt over Pat Bryant fumble that sank the Broncos in loss to Bills",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSTh5TnlNMEh5R3VZeEtvT2dsOVlhSTdWbzJuTjNsVE04bE5ZWUJWUllCWjRGM1NvMXgxWWc3a1VPS2ZLeU93R1Mzdk1Tc1dHR1REOUdHSDZacDFvOEllMDZuUjlmMTZXVHBrZzdkNFFXUjFHYjRzdDhrTWQwSW0xZ3dKbjBvUjJnVGRJZ0FuTFltVkNPRWZkZXVZRElwSGstR2lSWQ?oc=5",
-   "source": "AP",
-   "feed": "ap",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-26T23:43+02:00",
-   "score": 0
-  },
-  {
    "id": "fe8a3f63ce521f",
    "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
    "snippet": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
@@ -2221,17 +2659,18 @@
    "score": 0
   },
   {
-   "id": "9a5b07136e1e04",
-   "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
+   "id": "11f7f561dc542d",
+   "title": "מכליות גז רוסי ממהרות להגיע לאירופה לפני כניסת איסור היבוא",
    "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
-   "source": "Reuters",
-   "feed": "reuters",
-   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TMmYxREw2bjc1dXpvQlRrWXRBZE1RRjFUNWUzUWpSRUZzcFk1LW9YOHJ1VVAyWGRMZjhtcjNXNnp0ZVI0M2NQdURXUVhIMUpyU2lLVGhwVWY0bGEydUE3Vk43czRNaWxoV1hCU0hNUXY?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
    "cats": [
-    "world"
+    "il",
+    "stocks"
    ],
-   "time": "2026-12-26T22:49+02:00",
+   "time": "2026-12-26T22:57+02:00",
    "score": 0
   },
   {
@@ -2249,20 +2688,6 @@
    "score": 0
   },
   {
-   "id": "ccf169b1965c19",
-   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "snippet": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "mw-top",
-   "lang": "en",
-   "cats": [
-    "us"
-   ],
-   "time": "2026-12-26T21:58+02:00",
-   "score": 0
-  },
-  {
    "id": "bd6250062dd35c",
    "title": "Gold to bounce back in 2027 after record selloff: FT survey",
    "snippet": "",
@@ -2277,34 +2702,6 @@
    "score": 5
   },
   {
-   "id": "a1cfa1aa1fa823",
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "snippet": "“I cannot get my head around spending.”",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "mw-top",
-   "lang": "en",
-   "cats": [
-    "us"
-   ],
-   "time": "2026-12-26T21:15+02:00",
-   "score": 0
-  },
-  {
-   "id": "ba006fe0a70b04",
-   "title": "20 women killed in second Nigeria stampede during Christmas food distribution, officials say",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5",
-   "source": "AP",
-   "feed": "ap",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-26T21:08+02:00",
-   "score": 0
-  },
-  {
    "id": "7cb5ac417b4cd7",
    "title": "Why fire departments are waiting years for new trucks",
    "snippet": "",
@@ -2316,21 +2713,6 @@
     "world"
    ],
    "time": "2026-12-26T21:03+02:00",
-   "score": 0
-  },
-  {
-   "id": "ea23a316e28d74",
-   "title": "האימפקט יורגש בכל מקום: AI תאפשר לשכפל במהירות ובזול הון טכנולוגי שלחברות טק לקח שנים לצבור",
-   "snippet": "ענקית הבינה המלאכותית אנתרופיק פרסמה שני מסמכים על פרויקטים שבוצעו בה, האחד על תפוקת עובדים והשני על היכולות הגוברות של הבינה המלאכותית • בעולם שבו חברות טק מבססות את נכסיהן על ידע שצברו במאמץ רב, הב…",
-   "url": "https://www.globes.co.il/news/article.aspx?did=1001568944#utm_source=RSS",
-   "source": "גלובס",
-   "feed": "globes-wallst",
-   "lang": "he",
-   "cats": [
-    "us",
-    "stocks"
-   ],
-   "time": "2026-12-26T21:00+02:00",
    "score": 0
   },
   {
@@ -2378,21 +2760,6 @@
    "score": 0
   },
   {
-   "id": "e4d4904c69bb94",
-   "title": "Christmas Saturday Special",
-   "snippet": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined b…",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
-   "source": "Bloomberg",
-   "feed": "bloomberg-markets",
-   "lang": "en",
-   "cats": [
-    "us",
-    "stocks"
-   ],
-   "time": "2026-12-26T19:51+02:00",
-   "score": 0
-  },
-  {
    "id": "30b58b1c0a9f1e",
    "title": "Renault says no driving of certain Alpine A390s due to fire risk",
    "snippet": "",
@@ -2405,20 +2772,6 @@
    ],
    "time": "2026-12-26T19:46+02:00",
    "score": 0
-  },
-  {
-   "id": "b3ecaf912d2610",
-   "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
-   "source": "AP",
-   "feed": "ap",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-26T19:32+02:00",
-   "score": 6
   },
   {
    "id": "423192399e14d1",
@@ -2467,46 +2820,18 @@
    "score": 0
   },
   {
-   "id": "48a8ae5ff67277",
-   "title": "Bayer faces appeals challenging $7.25B Roundup settlement",
+   "id": "b3ecaf912d2610",
+   "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
    "snippet": "",
-   "url": "https://seekingalpha.com/news/4686747-bayer-faces-appeals-challenging-7_25b-roundup-settlement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "feed": "seekingalpha",
-   "lang": "en",
-   "cats": [
-    "stocks"
-   ],
-   "time": "2026-12-26T18:41+02:00",
-   "score": 0
-  },
-  {
-   "id": "5e22f9bef850c9",
-   "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women. Help is available",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZnJGRWgwcG0zZF9uRXJIeFN1b2lXaG9mNmZkYUdDOFdOM2N3bjhFbm83UW8zRjk3UlhkQTNLRUVfWDNvMWFhYWQwa3JoOUEzbTZ1VXNjckE3QWs0c3JvMUNnblRzczZqblE2b3lrcmRCUk9FUll4eHlWUnRLX3FVNGJnVWhqZTBmeEw1OGctOEppZGxTWi05WXVOS1hRa0JSRTdGdQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
    "source": "AP",
    "feed": "ap",
    "lang": "en",
    "cats": [
     "world"
    ],
-   "time": "2026-12-26T18:35+02:00",
-   "score": 0
-  },
-  {
-   "id": "94a14feae65b79",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "source": "AP",
-   "feed": "ap",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-26T18:16+02:00",
-   "score": 0
+   "time": "2026-12-26T18:18+02:00",
+   "score": 6
   },
   {
    "id": "d1da125277ec86",
@@ -2521,20 +2846,6 @@
     "us"
    ],
    "time": "2026-12-26T17:51+02:00",
-   "score": 0
-  },
-  {
-   "id": "876da33af54dad",
-   "title": "Rogers says customer data exposed in cyberattack: Canadian Press",
-   "snippet": "",
-   "url": "https://seekingalpha.com/news/4686746-rogers-says-customer-data-exposed-cyberattack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "feed": "seekingalpha",
-   "lang": "en",
-   "cats": [
-    "stocks"
-   ],
-   "time": "2026-12-26T17:45+02:00",
    "score": 0
   },
   {
@@ -2578,21 +2889,6 @@
     "stocks"
    ],
    "time": "2026-12-26T17:21+02:00",
-   "score": 0
-  },
-  {
-   "id": "0edb72e12a90aa",
-   "title": "China pledges retaliatory measures if U.S. enacts chip export bill",
-   "snippet": "",
-   "url": "https://seekingalpha.com/news/4686745-china-vows-retaliatory-moves-over-us-chip-export-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "feed": "seekingalpha",
-   "lang": "en",
-   "cats": [
-    "stocks",
-    "us"
-   ],
-   "time": "2026-12-26T17:14+02:00",
    "score": 0
   },
   {
@@ -2737,20 +3033,6 @@
    "score": 4
   },
   {
-   "id": "fab1c69cf6014a",
-   "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
-   "snippet": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
-   "url": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
-   "source": "New York Times",
-   "feed": "nyt-business",
-   "lang": "en",
-   "cats": [
-    "us"
-   ],
-   "time": "2026-12-26T12:00+02:00",
-   "score": 0
-  },
-  {
    "id": "b4b6326356280b",
    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
    "snippet": "From keeping labels intact to avoiding online scammers, experts share their tips.",
@@ -2765,20 +3047,6 @@
    "score": 0
   },
   {
-   "id": "066d4e5a0c5448",
-   "title": "Indonesia denies planning to buy S-400 air defence from Turkey",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5",
-   "source": "Reuters",
-   "feed": "reuters",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-26T11:26+02:00",
-   "score": 0
-  },
-  {
    "id": "e6796c56acd405",
    "title": "Ethiopia rejects claims of RSF attacks launched from its territory",
    "snippet": "",
@@ -2790,6 +3058,48 @@
     "macro"
    ],
    "time": "2026-12-26T10:05+02:00",
+   "score": 0
+  },
+  {
+   "id": "522c85562085d7",
+   "title": "COMMENTARY: Law firm recruiting's 'worst nightmare': A $5.9 million Proskauer hire gone wrong",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSFRmNUlRWjFXeHFVRk1zM1ZJNlJaaW5CRktuNE95Wk85b0s3MlBIamJfa0k3bnBjSnZ3ZEp4UjRwT01QV18zX3NmcVN1aTlkbEdBYUhLdWtreHZXQXpaeE1EVW96MDJMQmVCblF3T2M1Q1VXQVQtcm9UQmZiOExZbGxPTUFoN1dNZklqUEM5cU16X2FTenZFdVI3d1hMNDk5OGlEUWRuZUxpbW5WTGdsa3ZSRG9xU3ltOG8xOG8zZHFIclAzZldMaA?oc=5",
+   "source": "Reuters",
+   "feed": "reuters",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-26T10:00+02:00",
+   "score": 0
+  },
+  {
+   "id": "066d4e5a0c5448",
+   "title": "Indonesia denies planning to buy S-400 air defence from Turkey",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5",
+   "source": "Reuters",
+   "feed": "reuters",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-26T08:57+02:00",
+   "score": 0
+  },
+  {
+   "id": "7cbfa910c05711",
+   "title": "McVay doesn’t mince words: ‘There’s no excuse’ after 4th-down play call in Rams’ loss to Seahawks",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQekpGcnV2UGZEODlZNGNnX3BOYmc3SkVxcEVseVRmWUIzckIxN1FBbS13akJCRGZJdUhmUnZEbDQyTWhGMzlWRnNHVUV4Zm9jZlhTc1VJWlZqWVlLWmZJWGZNR3V5T0ZFMmpCYm0zRUowRkJ2dThJUWYyaWJhZ2Z0M0RQUzRDNEE?oc=5",
+   "source": "AP",
+   "feed": "ap",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-26T08:39+02:00",
    "score": 0
   },
   {
@@ -2991,34 +3301,6 @@
    "score": 0
   },
   {
-   "id": "40473cffac607a",
-   "title": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaG5Jcnl5UzBNQXJTdHNqeXlGMTExZHQ5WXZ4M19hT19XVXkzbFFxdU1EOHlpRzFoRUo3VWhuTXNWVmFFUUYySDBkZW9tYjJIZUJfRTBlX28xZXlSMjRESkFfOWtCZ3JRZEFSOThtUmdqQWNIdHRCakRIUkNIRGxiczVNci1ySGxoZlpHbktWYmZtY2EzT0ZmdXZ5N1hiY1BKS1JYQlczeGVrY0xSREQtQWln?oc=5",
-   "source": "AP",
-   "feed": "ap",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-25T22:13+02:00",
-   "score": 0
-  },
-  {
-   "id": "aa0740965a996d",
-   "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5",
-   "source": "Reuters",
-   "feed": "reuters",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-25T21:10+02:00",
-   "score": 0
-  },
-  {
    "id": "f085e2280f9bb2",
    "title": "Bitcoin went mainstream, but can it stay revolutionary?",
    "snippet": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
@@ -3032,20 +3314,6 @@
    ],
    "time": "2026-12-25T20:00+02:00",
    "score": 0
-  },
-  {
-   "id": "ed8f98547cd058",
-   "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
-   "source": "Reuters",
-   "feed": "reuters",
-   "lang": "en",
-   "cats": [
-    "us"
-   ],
-   "time": "2026-12-25T19:15+02:00",
-   "score": 6
   },
   {
    "id": "df99f021a53646",
@@ -3089,20 +3357,6 @@
    ],
    "time": "2026-12-25T17:34+02:00",
    "score": 5
-  },
-  {
-   "id": "55b75410863e77",
-   "title": "ד\"ש מהעבר: למה 20 אלף מאזדות בנות כמעט 20 נקראות למוסך והאם זה יתפשט לטויוטה?",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpZWRVOVoxTU02b29KTVQ3ZUUzY2pLeHRzRU1HMVpvbWxGZFJxTVhjX1ZfbFVzbXhWNHlVT3RzVUtVZGhoWXVhRkJnWTBRS1A5S2pMTEZYMWp2MmFjbFU1TkZpMDVKVTlFMmd5RkVB?oc=5",
-   "source": "כלכליסט",
-   "feed": "calcalist",
-   "lang": "he",
-   "cats": [
-    "il"
-   ],
-   "time": "2026-12-25T17:21+02:00",
-   "score": 0
   },
   {
    "id": "a2cf8f85b399e4",
@@ -3192,17 +3446,33 @@
    "score": 0
   },
   {
-   "id": "18256ab88eb8c0",
-   "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
-   "snippet": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
-   "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
-   "source": "New York Times",
-   "feed": "nyt-business",
-   "lang": "en",
+   "id": "50e33081cb5cd2",
+   "title": "התקפות סייבר מסביב לעולם - שאלות ותשובות",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GWTQ2OXRzWXpKemd5T1pHYW8wZ2t4WnJIaWUtVXlLX0ZOOE1PelhCUENyUDNHWVpfQXYxUWZWd1RCaWo3al9BbVVnNmtaZzAtSHJNX1dmUHdxVWVLaVNTVVJfa184akZu?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
    "cats": [
-    "us"
+    "il",
+    "stocks"
    ],
-   "time": "2026-12-25T13:58+02:00",
+   "time": "2026-12-25T14:49+02:00",
+   "score": 0
+  },
+  {
+   "id": "4c8763a10fd083",
+   "title": "מאות מיליוני דולרים בחיסכון: מייסדי IntSights חוזרים עם PointFive",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vQ1lnYlJ6UmhjN0dKU1ZkdHhZWVJtTzkwTVhJNVNZWVBNckt6d2NmdF8zLUNFS1VicjRWSW9vRXNBbGI3T094c1hrMWNBNDBxTjFsaUptWEZmRlE5a29wRGJfb0VPRHhV?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2026-12-25T14:47+02:00",
    "score": 0
   },
   {
@@ -3307,6 +3577,21 @@
    "score": 3
   },
   {
+   "id": "94af194a76c785",
+   "title": "הפועלים יוציא לפרישה עוד 600 עובדים, אחרי ש-850 כבר עזבו",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zSnBOa3otT1o2dHVUZHRUMldlOFNOUlF3aEJJYkx0WXlES2Fxc0Y1TmQ0eXZBR0FoN1Y4T1VBWUFoQmlYMGl0V0pzZlA2Z1VvZHBJa0R0UzZKblVQQXZNQ0M4SThneFZSTjVmUUVWc28?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2026-12-25T10:21+02:00",
+   "score": 3
+  },
+  {
    "id": "73d9f714cd1d2f",
    "title": "שבוע המסחר ננעל בירידות: ת\"א 35 איבד 0.8%; מניית הפועלים עלתה ב-1%",
    "snippet": "",
@@ -3319,6 +3604,36 @@
    ],
    "time": "2026-12-25T09:08+02:00",
    "score": 3
+  },
+  {
+   "id": "9db6ceabfc4847",
+   "title": "סוגרים שבוע: הפועלים עלתה 1.1%, ת\"א 35 ירד 0.8%",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iSHV5RVBjX1RpVlUzQWZ4LXozWGdtZXhYOU0ybkMzcWJTQ093cjlrMlhiY1lGLTJhZGI0V1NoaGRxeXRTT2VlSEU2OVQwcWFJaWsxbU5oWWNtOHh4eWlWRWhWamZuWEZXdlJVWHNVYTY?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2026-12-25T07:18+02:00",
+   "score": 3
+  },
+  {
+   "id": "8ca699e7a25a0a",
+   "title": "הכלכלן שלמה מעוז: דירה להשקעה לא משתלמת, עדיף מדד ולישון בשקט",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vY3ZCQjh0LV9fTUtKM3lmV1lNWmdPQ21TZDJJdzhGWkJ6UkdlYVZQYnE0SG9VRFdqaGJGcVVqS2FFdFAzcEItdl9fVVdERE5QWEloUmtqeEQxMkNWSWpWbTVrZTc2X1VCV202WkU5bFpsOEp2TFJYOHF3?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2026-12-25T07:15+02:00",
+   "score": 0
   },
   {
    "id": "b7d39d5106f323",
@@ -3462,20 +3777,6 @@
    "score": 0
   },
   {
-   "id": "22801329c30f77",
-   "title": "Diesel Prices Dip Below $5 for First Time in Months",
-   "snippet": "Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.",
-   "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
-   "source": "New York Times",
-   "feed": "nyt-business",
-   "lang": "en",
-   "cats": [
-    "us"
-   ],
-   "time": "2026-12-24T21:15+02:00",
-   "score": 5
-  },
-  {
    "id": "da40d4ac288458",
    "title": "בנק הפועלים יפטר כ–700 עובדים במסגרת תוכנית התייעלות",
    "snippet": "חלק מהעובדים יפוטרו וחלקם יעזבו במסגרת פרישה מרצון במסגרת תוכנית התייעלות שאמורה להוביל לחיסכון של כ–300 מיליון שקל בשנה ■ הפועלים: \"הבנק הודיע בדצמבר 2024 על תוכנית התייעלות המבוססת על פרישה מרצון ש…",
@@ -3490,6 +3791,21 @@
    "score": 3
   },
   {
+   "id": "bcc1255cc4c977",
+   "title": "מכה למטא באירופה: מכירת המשקפיים החכמים נאסרה בהולנד",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9maHc4NXZKd0twZnoyX1JrMmxoLWNlWkJDaGtobDRnZUhkVFNELTNvNDVLZ2xkZTAyQ3NhR1ZNbmx4TE1SUTRabzJ0NXBaTXlnNEdSRkdSY3RYTS0walNOMWtXV2x5UkNLcmwtaUFhbEs?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2026-12-24T20:50+02:00",
+   "score": 0
+  },
+  {
    "id": "41c4727415fcb8",
    "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
    "snippet": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
@@ -3501,6 +3817,21 @@
     "crypto"
    ],
    "time": "2026-12-24T20:00+02:00",
+   "score": 0
+  },
+  {
+   "id": "f3fbecf7239514",
+   "title": "טסלה מסרה לראשונה סייברקאב ללקוח פרטי",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fOWlFQnZ2ZXBKYjVjUnotUXBjRmkteHFzbzlNNDBTaWNBZGs3VFVjLXViWVNTWkVTWTQ1d1FhVjBUQkJRbmVCTEZYTjNDWFRGcjNIWEZzVmZOUkxKaVJzRkZBOU1hcFJlRm05MTRZcDI?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2026-12-24T19:52+02:00",
    "score": 0
   },
   {
@@ -3561,17 +3892,18 @@
    "score": 0
   },
   {
-   "id": "3bf210372c2c05",
-   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-   "snippet": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-   "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "feed": "cointelegraph",
-   "lang": "en",
+   "id": "349fe4702a3dba",
+   "title": "מכל שבע חברות הייטק ישראליות, אחת עוסקת בסייבר",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16UGo1WVBOR0ZxRzEtZHBOWE1yTV8xejFLR1pLaUtrUkZkTV9yY0hZa0c3d01PZFdkWnVFZmpBNFRlX1Y4cEhnT0xaSFplQWxHQlAtd2lmOTFZOHRleEF1VkxONTVVMEhV?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
    "cats": [
-    "crypto"
+    "il",
+    "stocks"
    ],
-   "time": "2026-12-24T18:26+02:00",
+   "time": "2026-12-24T17:29+02:00",
    "score": 0
   },
   {
@@ -3673,20 +4005,6 @@
    "score": 0
   },
   {
-   "id": "d56990167ae44d",
-   "title": "Embattled asset managers notch up record dealmaking streak",
-   "snippet": "Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits",
-   "url": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "feed": "ft-markets",
-   "lang": "en",
-   "cats": [
-    "stocks"
-   ],
-   "time": "2026-12-24T15:00+02:00",
-   "score": 5
-  },
-  {
    "id": "48241dacc8bc26",
    "title": "מניית נופר מזנקת בעקבות עסקה גדולה באירופה; ינאי: \"מחירי החשמל ביבשת יעלו\"",
    "snippet": "נופר אנרגיה רוכשת פורטפוליו של 5.9 ג'יגה־ואט באירופה ב-182 מיליון יורו ■ עופר ינאי, המנכ\"ל ובעל השליטה: החולשה שאיפיינה את מחירי החשמל באירופה בחמש השנים האחרונות צפויה להשתנות",
@@ -3746,21 +4064,6 @@
    "score": 0
   },
   {
-   "id": "9cce19cdb8b801",
-   "title": "A Year of Historic IPOs Masks a Shrinking Pool of Public Companies",
-   "snippet": "The number of public companies continues to shrink as the biggest crowd out everyone else.",
-   "url": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main",
-   "source": "WSJ",
-   "feed": "wsj-markets",
-   "lang": "en",
-   "cats": [
-    "us",
-    "stocks"
-   ],
-   "time": "2026-12-24T12:30+02:00",
-   "score": 0
-  },
-  {
    "id": "34073e473ffb2a",
    "title": "רשות ני\"ע: שימו לב להודעות דוא\"ל זדוניות המתחזות אלינו",
    "snippet": "האזהרה שמפרסמת היום הרשות מגיעה בעקבות התחזות יחסית מתוחכמת ■ הודעת הדוא\"ל שהגיעה למועמדת לקבלת רישיון ייעוץ השקעות נשלחה מכתובת עם סיומת gov.il, וכללה טופס מזויף שכלל את פרטיה האישיים, כולל כתובת ומ…",
@@ -3802,6 +4105,36 @@
     "il"
    ],
    "time": "2026-12-24T10:07+02:00",
+   "score": 0
+  },
+  {
+   "id": "5038d33e5e6f3a",
+   "title": "חצי חינם? יובלים קונה קרקע בחצי מהמחיר של השמאי",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WVDh6bHhJblFlemxyNnJNMGZJYlVkQW9xWkx1cHBsQVBjb2NRRDl4a1g0WlpnTnp1azEzUkZ1cGNUU3N2b0JGYmJWUEZLYmNJc0FCdW5IRXh2WGN3VXB3Z2VmYjRGb2dpLURuZnRR?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2026-12-24T09:39+02:00",
+   "score": 0
+  },
+  {
+   "id": "b187fa76b6671f",
+   "title": "ברנמילר עדיין פועלת, המניה נמחקה לגמרי",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PZzF2VjQ4SlNFek82a1drSC1iRldWdzBLREJDVEtTSjd2Qm5JdzRJeVA0SjIxdEszWmhUQkZ5NXY1Q2tyVXVjRlhEQ2JyX2FhalljbThDQTBuUTFlY3REeWhlY1E0dE5NbTlkUw?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2026-12-24T09:26+02:00",
    "score": 0
   },
   {
@@ -3861,18 +4194,19 @@
    "score": 0
   },
   {
-   "id": "b39ae2076afda6",
-   "title": "\"כדי לטפל בפרעות צריך הרבה מעצרים והרבה כתבי אישום\"",
+   "id": "76749a3418ed1b",
+   "title": "ההשקעה של אנבידיה לא עזרה. הכישלון המפואר של ננוקס - ממיליארדים לאפס",
    "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZeFVFTElrdGZSTjJ4bzBnSUt5UWs5b2gwMlM0dWxWSFVSak9zdS1vRlZHUnl2OGJVSVhHbEs3SEtaZDhRZWlDSG42aU5oMGhwV1k0YzFaM3doTW05eHZMX1h2bkU?oc=5",
-   "source": "כלכליסט",
-   "feed": "calcalist",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42TkZNMFU0eDBfN0VaanhmNzdtc0RSZVplNk5UZ2FYRWlRbWJMeFBSNHYyMnRmXzFWbmstc2k5bXljdGtIdWtma1lXWkwzQ0ZRQXhqUy1MWW1ZTmpsczc3eVp4OWRYdDRYRnZQRw?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
    "lang": "he",
    "cats": [
-    "il"
+    "il",
+    "stocks"
    ],
-   "time": "2026-12-24T09:00+02:00",
-   "score": 0
+   "time": "2026-12-24T08:56+02:00",
+   "score": 6
   },
   {
    "id": "f419e73629c5b1",
