@@ -1,0 +1,285 @@
+{
+ "id": "2026-12-28-evening",
+ "slot": "evening",
+ "kind": "daily",
+ "edition": "מבזק ערב",
+ "time": "2026-12-28T19:42+02:00",
+ "date": "28.12.2026",
+ "day": "שני",
+ "title": "S&P 500 יורד 0.36%, נאסד״ק −0.72%; ת״א 35 ננעל בירידה של 0.31%",
+ "summary": "ת״א 35 ננעל בירידה של 0.31% ב־4,219.33 ות״א 125 ננעל בירידה של 0.56% ב־4,115.33 (בנעילה, 17:24). בת״א 35 בולטות בעליות איי.סי.אל (+1.96%), אלביט מערכות (+1.92%), נובה (+1.71%) ובירידות ניו-מד אנרג'י (−3.68%), נקסט ויז'ן (−3.52%), הפניקס (−2.54%). דולר/שקל ננעל בעלייה של 0.28% ב־3.317 שקלים. S&P 500 יורד 0.36% ל־7,404.37, נאסד״ק יורד 0.72% ל־25,005.67 ודאו ג׳ונס יורד 0.08% ל־50,496.67 (במסחר). ראסל 2000 יורד 0.27%…",
+ "stories": [
+  {
+   "title": "תל אביב",
+   "text": "ת״א 35 ננעל בירידה של 0.31% ב־4,219.33 ות״א 125 ננעל בירידה של 0.56% ב־4,115.33 (בנעילה, 17:24). בת״א 35 בולטות בעליות איי.סי.אל (+1.96%), אלביט מערכות (+1.92%), נובה (+1.71%) ובירידות ניו-מד אנרג'י (−3.68%), נקסט ויז'ן (−3.52%), הפניקס (−2.54%). דולר/שקל ננעל בעלייה של 0.28% ב־3.317 שקלים."
+  },
+  {
+   "title": "וול סטריט",
+   "text": "S&P 500 יורד 0.36% ל־7,404.37, נאסד״ק יורד 0.72% ל־25,005.67 ודאו ג׳ונס יורד 0.08% ל־50,496.67 (במסחר). ראסל 2000 יורד 0.27% ל־2,694.18 ומדד הפחד VIX מזנק 7.22% ל־15.89. ב־S&P 100 בולטות בעליות Gilead (+1.58%), UnitedHealth (+1.29%), Chevron (+1.19%) ובירידות Dell (−4.77%), Oracle (−3.01%), Tesla (−2.78%)."
+  },
+  {
+   "title": "אירופה",
+   "text": "סטוקס 600 ננעל בעלייה של 0.68% ב־661.52 ודאקס ננעל בעלייה של 0.57% ב־26,454.58."
+  },
+  {
+   "title": "אג״ח ומטבעות",
+   "text": "תשואת 10 שנים בארה״ב עולה ב־1 נקודות בסיס ל־5.04% ואירו/שקל ננעל בעלייה של 0.36% ב־3.542 שקלים."
+  },
+  {
+   "title": "סחורות וקריפטו",
+   "text": "נפט WTI יורד 1.63% ל־79.61 דולר לחבית, זהב יורד 1.20% ל־3,602.9 דולר לאונקיה וביטקוין יורד 1.37% ל־48,561 דולר."
+  }
+ ],
+ "indices": [
+  {
+   "group": "ישראל",
+   "name": "ת״א 35",
+   "display": "4,219.33",
+   "change_text": "−0.31%",
+   "dir": "down",
+   "note": "17:24",
+   "live": false
+  },
+  {
+   "group": "ישראל",
+   "name": "ת״א 125",
+   "display": "4,115.33",
+   "change_text": "−0.56%",
+   "dir": "down",
+   "note": "17:24",
+   "live": false
+  },
+  {
+   "group": "ישראל",
+   "name": "דולר/שקל",
+   "display": "3.317",
+   "change_text": "+0.28%",
+   "dir": "up",
+   "note": "18:00",
+   "live": false
+  },
+  {
+   "group": "ישראל",
+   "name": "אירו/שקל",
+   "display": "3.542",
+   "change_text": "+0.36%",
+   "dir": "up",
+   "note": "18:25",
+   "live": false
+  },
+  {
+   "group": "ארה״ב",
+   "name": "S&P 500",
+   "display": "7,404.37",
+   "change_text": "−0.36%",
+   "dir": "down",
+   "note": "19:42",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "נאסד״ק",
+   "display": "25,005.67",
+   "change_text": "−0.72%",
+   "dir": "down",
+   "note": "19:42",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "דאו ג׳ונס",
+   "display": "50,496.67",
+   "change_text": "−0.08%",
+   "dir": "down",
+   "note": "19:42",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "ראסל 2000",
+   "display": "2,694.18",
+   "change_text": "−0.27%",
+   "dir": "down",
+   "note": "19:27",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "מדד הפחד VIX",
+   "display": "15.89",
+   "change_text": "+7.22%",
+   "dir": "up",
+   "note": "19:27",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "חוזה S&P 500",
+   "display": "7,466.50",
+   "change_text": "−0.37%",
+   "dir": "down",
+   "note": "19:32",
+   "live": true
+  },
+  {
+   "group": "אירופה ואסיה",
+   "name": "סטוקס 600",
+   "display": "661.52",
+   "change_text": "+0.68%",
+   "dir": "up",
+   "note": "19:00",
+   "live": false
+  },
+  {
+   "group": "אג״ח",
+   "name": "תשואת 10 שנים בארה״ב",
+   "display": "5.04%",
+   "change_text": "+1 נ״ב",
+   "dir": "up",
+   "note": "19:27",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "נפט WTI",
+   "display": "79.61",
+   "change_text": "−1.63%",
+   "dir": "down",
+   "note": "19:32",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "זהב",
+   "display": "3,602.9",
+   "change_text": "−1.20%",
+   "dir": "down",
+   "note": "19:32",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "ביטקוין",
+   "display": "48,561",
+   "change_text": "−1.37%",
+   "dir": "down",
+   "note": "19:42",
+   "live": true
+  }
+ ],
+ "movers": {
+  "il": {
+   "up": [
+    {
+     "sym": "ICL",
+     "name": "איי.סי.אל",
+     "chg": 1.96
+    },
+    {
+     "sym": "ESLT",
+     "name": "אלביט מערכות",
+     "chg": 1.92
+    },
+    {
+     "sym": "NVMI",
+     "name": "נובה",
+     "chg": 1.71
+    }
+   ],
+   "down": [
+    {
+     "sym": "NWMD",
+     "name": "ניו-מד אנרג'י",
+     "chg": -3.68
+    },
+    {
+     "sym": "NXSN",
+     "name": "נקסט ויז'ן",
+     "chg": -3.52
+    },
+    {
+     "sym": "PHOE",
+     "name": "הפניקס",
+     "chg": -2.54
+    }
+   ]
+  },
+  "us": {
+   "up": [
+    {
+     "sym": "GILD",
+     "name": "Gilead",
+     "chg": 1.58
+    },
+    {
+     "sym": "UNH",
+     "name": "UnitedHealth",
+     "chg": 1.29
+    },
+    {
+     "sym": "CVX",
+     "name": "Chevron",
+     "chg": 1.19
+    }
+   ],
+   "down": [
+    {
+     "sym": "DELL",
+     "name": "Dell",
+     "chg": -4.77
+    },
+    {
+     "sym": "ORCL",
+     "name": "Oracle",
+     "chg": -3.01
+    },
+    {
+     "sym": "TSLA",
+     "name": "Tesla",
+     "chg": -2.78
+    }
+   ]
+  }
+ },
+ "calendar": [],
+ "headlines": [
+  {
+   "title": "ירידות בוול סטריט; המסחר באירופה ננעל בעליות שערים",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569057#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "עד לאישור התקציב: הסכום שמערכת הביטחון תצטרך להסתדר איתו",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569287#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "לפי שווי של עד 1.5 מיליארד שקל: קבוצת התשתיות רמט־תען נערכת להנפקה בבורסה",
+   "source": "TheMarker",
+   "url": "https://www.themarker.com/markets/2026-12-28/ty-article/.premium/000001a2-bcb8-d02c-affb-bfbe5f3d0000",
+   "lang": "he"
+  },
+  {
+   "title": "US attack on Cuba pressures world stocks, lifts dollar",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+   "lang": "en"
+  },
+  {
+   "title": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
+   "lang": "en"
+  },
+  {
+   "title": "Gauging the Threat of Cuba’s Military Capabilities",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-28/gauging-the-threat-of-cuba-s-military-capabilities-video",
+   "lang": "en"
+  }
+ ],
+ "source_note": "נתוני שוק ציבוריים (עשויים להתעכב עד 20 דקות), כותרות מאתרי החדשות ולוח אירועים ציבורי.",
+ "disclaimer": "מידע כללי בלבד, לא ייעוץ. אין כאן המלצה לקנות, למכור או להחזיק נייר ערך כלשהו."
+}
