@@ -1,0 +1,300 @@
+{
+ "id": "2026-12-30-us_open",
+ "slot": "us_open",
+ "kind": "daily",
+ "edition": "פתיחת וול סטריט",
+ "time": "2026-12-30T17:03+02:00",
+ "date": "30.12.2026",
+ "day": "רביעי",
+ "title": "S&P 500 יורד 0.05%, נאסד״ק +0.10%; ת״א 35 ללא שינוי",
+ "summary": "ת״א 35 נסחר כמעט ללא שינוי ל־4,222.92 ות״א 125 יורד 0.16% ל־4,112.67 (במסחר, 16:47). בת״א 35 בולטות בעליות פאלו אלטו (+6.04%), נייס (+1.53%), טאואר (+1.44%) ובירידות קמטק (−2.79%), דלק קבוצה (−1.92%), נאוויטס פטרוליום (−1.89%). דולר/שקל עולה 0.40% ל־3.330 שקלים. S&P 500 יורד 0.05% ל־7,389.51, נאסד״ק עולה 0.10% ל־24,962.33 ודאו ג׳ונס יורד 0.22% ל־50,345.34 (במסחר). ראסל 2000 יורד 0.22% ל־2,680.47 ומדד הפחד VIX…",
+ "stories": [
+  {
+   "title": "תל אביב",
+   "text": "ת״א 35 נסחר כמעט ללא שינוי ל־4,222.92 ות״א 125 יורד 0.16% ל־4,112.67 (במסחר, 16:47). בת״א 35 בולטות בעליות פאלו אלטו (+6.04%), נייס (+1.53%), טאואר (+1.44%) ובירידות קמטק (−2.79%), דלק קבוצה (−1.92%), נאוויטס פטרוליום (−1.89%). דולר/שקל עולה 0.40% ל־3.330 שקלים."
+  },
+  {
+   "title": "וול סטריט",
+   "text": "S&P 500 יורד 0.05% ל־7,389.51, נאסד״ק עולה 0.10% ל־24,962.33 ודאו ג׳ונס יורד 0.22% ל־50,345.34 (במסחר). ראסל 2000 יורד 0.22% ל־2,680.47 ומדד הפחד VIX יורד 0.26% ל־15.51. ב־S&P 100 בולטות בעליות Palo Alto Networks (+4.63%), Abbott (+3.97%), Palantir (+2.99%) ובירידות Lam Research (−1.64%), Meta (−1.38%), Applied Materials (−1.08%)."
+  },
+  {
+   "title": "אירופה",
+   "text": "סטוקס 600 עולה 0.21% ל־663.42 ודאקס עולה 0.35% ל־26,585.06."
+  },
+  {
+   "title": "אג״ח ומטבעות",
+   "text": "תשואת 10 שנים בארה״ב נסחרת סביב 5.07% ואירו/שקל יורד 0.08% ל־3.538 שקלים."
+  },
+  {
+   "title": "סחורות וקריפטו",
+   "text": "נפט WTI צונח 2.67% ל־76.82 דולר לחבית, זהב נסחר כמעט ללא שינוי ל־3,562.6 דולר לאונקיה וביטקוין מזנק 2.04% ל־49,012 דולר."
+  },
+  {
+   "title": "היום ביומן",
+   "text": "21:00: פרוטוקול הפד (ארה״ב)."
+  }
+ ],
+ "indices": [
+  {
+   "group": "ישראל",
+   "name": "ת״א 35",
+   "display": "4,222.92",
+   "change_text": "−0.05%",
+   "dir": "level",
+   "note": "16:47",
+   "live": true
+  },
+  {
+   "group": "ישראל",
+   "name": "ת״א 125",
+   "display": "4,112.67",
+   "change_text": "−0.16%",
+   "dir": "down",
+   "note": "16:47",
+   "live": true
+  },
+  {
+   "group": "ישראל",
+   "name": "דולר/שקל",
+   "display": "3.330",
+   "change_text": "+0.40%",
+   "dir": "up",
+   "note": "17:03",
+   "live": true
+  },
+  {
+   "group": "ישראל",
+   "name": "אירו/שקל",
+   "display": "3.538",
+   "change_text": "−0.08%",
+   "dir": "down",
+   "note": "17:00",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "S&P 500",
+   "display": "7,389.51",
+   "change_text": "−0.05%",
+   "dir": "down",
+   "note": "17:03",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "נאסד״ק",
+   "display": "24,962.33",
+   "change_text": "+0.10%",
+   "dir": "up",
+   "note": "17:02",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "דאו ג׳ונס",
+   "display": "50,345.34",
+   "change_text": "−0.22%",
+   "dir": "down",
+   "note": "17:03",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "ראסל 2000",
+   "display": "2,680.47",
+   "change_text": "−0.22%",
+   "dir": "down",
+   "note": "16:48",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "מדד הפחד VIX",
+   "display": "15.51",
+   "change_text": "−0.26%",
+   "dir": "down",
+   "note": "16:47",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "חוזה S&P 500",
+   "display": "7,450.50",
+   "change_text": "−0.06%",
+   "dir": "down",
+   "note": "16:53",
+   "live": true
+  },
+  {
+   "group": "אירופה ואסיה",
+   "name": "סטוקס 600",
+   "display": "663.42",
+   "change_text": "+0.21%",
+   "dir": "up",
+   "note": "16:48",
+   "live": true
+  },
+  {
+   "group": "אג״ח",
+   "name": "תשואת 10 שנים בארה״ב",
+   "display": "5.07%",
+   "change_text": "0 נ״ב",
+   "dir": "level",
+   "note": "16:47",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "נפט WTI",
+   "display": "76.82",
+   "change_text": "−2.67%",
+   "dir": "down",
+   "note": "16:53",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "זהב",
+   "display": "3,562.6",
+   "change_text": "−0.04%",
+   "dir": "level",
+   "note": "16:53",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "ביטקוין",
+   "display": "49,012",
+   "change_text": "+2.04%",
+   "dir": "up",
+   "note": "17:02",
+   "live": true
+  }
+ ],
+ "movers": {
+  "il": {
+   "up": [
+    {
+     "sym": "CYBR",
+     "name": "פאלו אלטו",
+     "chg": 6.04
+    },
+    {
+     "sym": "NICE",
+     "name": "נייס",
+     "chg": 1.53
+    },
+    {
+     "sym": "TSEM",
+     "name": "טאואר",
+     "chg": 1.44
+    }
+   ],
+   "down": [
+    {
+     "sym": "CAMT",
+     "name": "קמטק",
+     "chg": -2.79
+    },
+    {
+     "sym": "DLEKG",
+     "name": "דלק קבוצה",
+     "chg": -1.92
+    },
+    {
+     "sym": "NVPT",
+     "name": "נאוויטס פטרוליום",
+     "chg": -1.89
+    }
+   ]
+  },
+  "us": {
+   "up": [
+    {
+     "sym": "PANW",
+     "name": "Palo Alto Networks",
+     "chg": 4.63
+    },
+    {
+     "sym": "ABT",
+     "name": "Abbott",
+     "chg": 3.97
+    },
+    {
+     "sym": "PLTR",
+     "name": "Palantir",
+     "chg": 2.99
+    }
+   ],
+   "down": [
+    {
+     "sym": "LRCX",
+     "name": "Lam Research",
+     "chg": -1.64
+    },
+    {
+     "sym": "META",
+     "name": "Meta",
+     "chg": -1.38
+    },
+    {
+     "sym": "AMAT",
+     "name": "Applied Materials",
+     "chg": -1.08
+    }
+   ]
+  }
+ },
+ "calendar": [
+  {
+   "when": "2026-12-30T21:00+02:00",
+   "day": "רביעי",
+   "hm": "21:00",
+   "title": "פרוטוקול הפד",
+   "country": "ארה״ב",
+   "impact": "גבוהה",
+   "forecast": "",
+   "previous": ""
+  }
+ ],
+ "headlines": [
+  {
+   "title": "ירידות בתל אביב לקראת הנעילה; ישראכרט צונחת בכ-7.5%",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569480#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "באמצעות כטב\"ם: תקיפה ישראלית חריגה בצפון לבנון",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569592#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "אנבידיה הפכה ל\"מניית העם\", והצעירים המשיכו לקנות אותה גם לאחר הירידות",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569473#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+   "lang": "en"
+  },
+  {
+   "title": "This Key Market Metric Just Flipped Green",
+   "source": "Yahoo Finance",
+   "url": "https://www.fool.com/investing/2026/12/30/this-key-market-metric-just-flipped-green/?.tsrc=rss",
+   "lang": "en"
+  },
+  {
+   "title": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video",
+   "lang": "en"
+  }
+ ],
+ "source_note": "נתוני שוק ציבוריים (עשויים להתעכב עד 20 דקות), כותרות מאתרי החדשות ולוח אירועים ציבורי.",
+ "disclaimer": "מידע כללי בלבד, לא ייעוץ. אין כאן המלצה לקנות, למכור או להחזיק נייר ערך כלשהו."
+}
