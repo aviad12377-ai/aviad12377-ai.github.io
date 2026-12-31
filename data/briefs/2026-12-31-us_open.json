@@ -1,0 +1,285 @@
+{
+ "id": "2026-12-31-us_open",
+ "slot": "us_open",
+ "kind": "daily",
+ "edition": "פתיחת וול סטריט",
+ "time": "2026-12-31T17:15+02:00",
+ "date": "31.12.2026",
+ "day": "חמישי",
+ "title": "S&P 500 יורד 0.50%, נאסד״ק −0.62%; ת״א 35 יורד 1.03%; הדולר מתחזק ל־3.371 שקלים",
+ "summary": "ת״א 35 יורד 1.03% ל־4,187.64 ות״א 125 יורד 0.92% ל־4,081.73 (במסחר, 17:00). בת״א 35 בולטות בעליות נאוויטס פטרוליום (+0.97%), ביג (+0.96%), או.פי.סי אנרגיה (+0.69%) ובירידות מגדל ביטוח (−4.20%), עזריאלי (−3.20%), הפניקס (−2.98%). דולר/שקל עולה 1.98% ל־3.371 שקלים. S&P 500 יורד 0.50% ל־7,294.44, נאסד״ק יורד 0.62% ל־24,577.05 ודאו ג׳ונס יורד 0.57% ל־49,676.73 (במסחר). ראסל 2000 יורד 0.84% ל־2,622.86 ומדד הפחד VIX…",
+ "stories": [
+  {
+   "title": "תל אביב",
+   "text": "ת״א 35 יורד 1.03% ל־4,187.64 ות״א 125 יורד 0.92% ל־4,081.73 (במסחר, 17:00). בת״א 35 בולטות בעליות נאוויטס פטרוליום (+0.97%), ביג (+0.96%), או.פי.סי אנרגיה (+0.69%) ובירידות מגדל ביטוח (−4.20%), עזריאלי (−3.20%), הפניקס (−2.98%). דולר/שקל עולה 1.98% ל־3.371 שקלים."
+  },
+  {
+   "title": "וול סטריט",
+   "text": "S&P 500 יורד 0.50% ל־7,294.44, נאסד״ק יורד 0.62% ל־24,577.05 ודאו ג׳ונס יורד 0.57% ל־49,676.73 (במסחר). ראסל 2000 יורד 0.84% ל־2,622.86 ומדד הפחד VIX מזנק 4.28% ל־17.54. ב־S&P 100 בולטות בעליות Accenture (+1.09%), Chevron (+0.91%), Dell (+0.88%) ובירידות GE Aerospace (−2.14%), Home Depot (−1.83%), U.S. Bancorp (−1.63%)."
+  },
+  {
+   "title": "אירופה",
+   "text": "סטוקס 600 ננעל כמעט ללא שינוי ב־663.04 ודאקס ננעל בעלייה של 0.35% ב־26,585.06."
+  },
+  {
+   "title": "אג״ח ומטבעות",
+   "text": "תשואת 10 שנים בארה״ב עולה ב־11 נקודות בסיס ל־5.16% ואירו/שקל עולה 1.20% ל־3.566 שקלים."
+  },
+  {
+   "title": "סחורות וקריפטו",
+   "text": "נפט WTI ננעל בעלייה של 5.28% ב־80.39 דולר לחבית, זהב ננעל בעלייה של 1.41% ב־3,583.6 דולר לאונקיה וביטקוין עולה 0.97% ל־50,424 דולר."
+  }
+ ],
+ "indices": [
+  {
+   "group": "ישראל",
+   "name": "ת״א 35",
+   "display": "4,187.64",
+   "change_text": "−1.03%",
+   "dir": "down",
+   "note": "17:00",
+   "live": true
+  },
+  {
+   "group": "ישראל",
+   "name": "ת״א 125",
+   "display": "4,081.73",
+   "change_text": "−0.92%",
+   "dir": "down",
+   "note": "17:00",
+   "live": true
+  },
+  {
+   "group": "ישראל",
+   "name": "דולר/שקל",
+   "display": "3.371",
+   "change_text": "+1.98%",
+   "dir": "up",
+   "note": "17:15",
+   "live": true
+  },
+  {
+   "group": "ישראל",
+   "name": "אירו/שקל",
+   "display": "3.566",
+   "change_text": "+1.20%",
+   "dir": "up",
+   "note": "17:10",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "S&P 500",
+   "display": "7,294.44",
+   "change_text": "−0.50%",
+   "dir": "down",
+   "note": "17:15",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "נאסד״ק",
+   "display": "24,577.05",
+   "change_text": "−0.62%",
+   "dir": "down",
+   "note": "17:15",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "דאו ג׳ונס",
+   "display": "49,676.73",
+   "change_text": "−0.57%",
+   "dir": "down",
+   "note": "17:15",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "ראסל 2000",
+   "display": "2,622.86",
+   "change_text": "−0.84%",
+   "dir": "down",
+   "note": "17:00",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "מדד הפחד VIX",
+   "display": "17.54",
+   "change_text": "+4.28%",
+   "dir": "up",
+   "note": "17:00",
+   "live": true
+  },
+  {
+   "group": "ארה״ב",
+   "name": "חוזה S&P 500",
+   "display": "7,364.75",
+   "change_text": "−0.36%",
+   "dir": "down",
+   "note": "16:04",
+   "live": false
+  },
+  {
+   "group": "אירופה ואסיה",
+   "name": "סטוקס 600",
+   "display": "663.04",
+   "change_text": "+0.00%",
+   "dir": "level",
+   "note": "17:00",
+   "live": false
+  },
+  {
+   "group": "אג״ח",
+   "name": "תשואת 10 שנים בארה״ב",
+   "display": "5.16%",
+   "change_text": "+11 נ״ב",
+   "dir": "up",
+   "note": "17:00",
+   "live": true
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "נפט WTI",
+   "display": "80.39",
+   "change_text": "+5.28%",
+   "dir": "up",
+   "note": "16:04",
+   "live": false
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "זהב",
+   "display": "3,583.6",
+   "change_text": "+1.41%",
+   "dir": "up",
+   "note": "16:04",
+   "live": false
+  },
+  {
+   "group": "סחורות וקריפטו",
+   "name": "ביטקוין",
+   "display": "50,424",
+   "change_text": "+0.97%",
+   "dir": "up",
+   "note": "17:15",
+   "live": true
+  }
+ ],
+ "movers": {
+  "il": {
+   "up": [
+    {
+     "sym": "NVPT",
+     "name": "נאוויטס פטרוליום",
+     "chg": 0.97
+    },
+    {
+     "sym": "BIG",
+     "name": "ביג",
+     "chg": 0.96
+    },
+    {
+     "sym": "OPCE",
+     "name": "או.פי.סי אנרגיה",
+     "chg": 0.69
+    }
+   ],
+   "down": [
+    {
+     "sym": "MGDL",
+     "name": "מגדל ביטוח",
+     "chg": -4.2
+    },
+    {
+     "sym": "AZRG",
+     "name": "עזריאלי",
+     "chg": -3.2
+    },
+    {
+     "sym": "PHOE",
+     "name": "הפניקס",
+     "chg": -2.98
+    }
+   ]
+  },
+  "us": {
+   "up": [
+    {
+     "sym": "ACN",
+     "name": "Accenture",
+     "chg": 1.09
+    },
+    {
+     "sym": "CVX",
+     "name": "Chevron",
+     "chg": 0.91
+    },
+    {
+     "sym": "DELL",
+     "name": "Dell",
+     "chg": 0.88
+    }
+   ],
+   "down": [
+    {
+     "sym": "GE",
+     "name": "GE Aerospace",
+     "chg": -2.14
+    },
+    {
+     "sym": "HD",
+     "name": "Home Depot",
+     "chg": -1.83
+    },
+    {
+     "sym": "USB",
+     "name": "U.S. Bancorp",
+     "chg": -1.63
+    }
+   ]
+  }
+ },
+ "calendar": [],
+ "headlines": [
+  {
+   "title": "הירידות בת\"א מעמיקות לקראת הנעילה; מדד הביטוח צונח בכ-3%",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569719#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "הדולר מזנק מול השקל: שלושה גורמים מכבידים על המטבע הישראלי",
+   "source": "גלובס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569842#utm_source=RSS",
+   "lang": "he"
+  },
+  {
+   "title": "ירידה חדה בשקל - הדולר מזנק כמעט ל-3.37 שקלים, היורו ל-3.56 ש'",
+   "source": "כלכליסט",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iTHV3YWVjRW9PLVJQMkNrdUxoYXFzVjNFaGk5VUM3eUFBUEN6Y2Q3SmFLbFlRV3VxTzdsWlUweGs3eGg0N0JOWkluMFRnX2daemtyYy1PZnhYX3RkOTlIbkJ3?oc=5",
+   "lang": "he"
+  },
+  {
+   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "lang": "en"
+  },
+  {
+   "title": "US Stocks Slip as Surging Copper, Oil Reignite Inflation Fears",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+   "lang": "en"
+  },
+  {
+   "title": "Oil and copper jump as Trump imposes tariffs and Iran speculation grows",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
+   "lang": "en"
+  }
+ ],
+ "source_note": "נתוני שוק ציבוריים (עשויים להתעכב עד 20 דקות), כותרות מאתרי החדשות ולוח אירועים ציבורי.",
+ "disclaimer": "מידע כללי בלבד, לא ייעוץ. אין כאן המלצה לקנות, למכור או להחזיק נייר ערך כלשהו."
+}
