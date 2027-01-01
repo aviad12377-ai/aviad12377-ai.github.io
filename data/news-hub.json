@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:28+02:00",
+ "updated": "2027-01-01T04:05+02:00",
  "disclaimer": "כותרות ותקצירים קצרים מאתרי החדשות, עם קישור לכתבה המלאה. מידע בלבד, לא ייעוץ.",
  "sources": [
   "AP",
@@ -91,7 +91,7 @@
    "id": "bloomberg-markets",
    "source": "Bloomberg",
    "ok": true,
-   "count": 10,
+   "count": 11,
    "error": null
   },
   {
@@ -119,7 +119,7 @@
    "id": "cnbc-economy",
    "source": "CNBC",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": null
   },
   {
@@ -237,6 +237,49 @@
  ],
  "items": [
   {
+   "id": "ef026abe0aa089",
+   "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+   "snippet": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+   "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+   "source": "New York Times",
+   "feed": "nyt-business",
+   "lang": "en",
+   "cats": [
+    "us"
+   ],
+   "time": "2027-01-01T03:39+02:00",
+   "score": 3
+  },
+  {
+   "id": "2648f27c8642ca",
+   "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
+   "snippet": "A criminal court in Panama convicted former President Ricardo Martinelli of money laundering in a corruption case centered on a decade-old bribery scandal involving Brazilian construction company Ode…",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
+   "source": "Bloomberg",
+   "feed": "bloomberg-markets",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2027-01-01T03:23+02:00",
+   "score": 0
+  },
+  {
+   "id": "54f9445730efa7",
+   "title": "Cathie Wood’s ARK sells Amazon stock, buys Bullish and Coinbase",
+   "snippet": "",
+   "url": "https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "stocks"
+   ],
+   "time": "2027-01-01T03:17+02:00",
+   "score": 3
+  },
+  {
    "id": "ec2b7dcaf60959",
    "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
    "snippet": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
@@ -250,6 +293,20 @@
    ],
    "time": "2027-01-01T03:16+02:00",
    "score": 9
+  },
+  {
+   "id": "2f62b904c71f2d",
+   "title": "Glenbrook Capital buys $41,454 in SenesTech stock",
+   "snippet": "",
+   "url": "https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-41454-in-senestech-stock-93CH-5109605",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "stocks"
+   ],
+   "time": "2027-01-01T03:15+02:00",
+   "score": 0
   },
   {
    "id": "fdf539aea5eabd",
@@ -398,34 +455,6 @@
    ],
    "time": "2027-01-01T02:03+02:00",
    "score": 4
-  },
-  {
-   "id": "732c1933cc3278",
-   "title": "Aon announces executive assignment changes and compensation updates",
-   "snippet": "",
-   "url": "https://www.investing.com/news/sec-filings/aon-announces-executive-assignment-changes-and-compensation-updates-93CH-5109570",
-   "source": "Investing.com",
-   "feed": "investing-news",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2027-01-01T01:59+02:00",
-   "score": 0
-  },
-  {
-   "id": "7b5a4c2025c839",
-   "title": "Intel appoints Vishnu Venkatesh as chief accounting officer, effective February",
-   "snippet": "",
-   "url": "https://www.investing.com/news/sec-filings/intel-appoints-vishnu-venkatesh-as-chief-accounting-officer-effective-february-93CH-5109569",
-   "source": "Investing.com",
-   "feed": "investing-news",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2027-01-01T01:55+02:00",
-   "score": 0
   },
   {
    "id": "72a9c2f41d3a1e",
@@ -1690,21 +1719,6 @@
    "score": 0
   },
   {
-   "id": "527a7bc32fad34",
-   "title": "אסטרטגיית \"כלבי הדאו\" הביסה את המדד ב-2026",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tX2RaanVLSWh6TzFNZ3ZpMmVOTFdGWmNELU9pOG1CaVN2R3VrR2JLMW40UnNuYTFOcS1JYkw0ekdfODhNWGRhMEtFRXZQTzg4WWlUZ3o5TGFyM212bzV4M0JLaEdmTl9xYVdGUnhqZnM?oc=5",
-   "source": "ביזפורטל",
-   "feed": "bizportal",
-   "lang": "he",
-   "cats": [
-    "il",
-    "stocks"
-   ],
-   "time": "2026-12-31T19:06+02:00",
-   "score": 0
-  },
-  {
    "id": "7e6d53d28ad79a",
    "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
    "snippet": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
@@ -1789,6 +1803,21 @@
     "stocks"
    ],
    "time": "2026-12-31T18:58+02:00",
+   "score": 0
+  },
+  {
+   "id": "6649858d4e2700",
+   "title": "אפשר לקחת הלוואה מקרן השתלמות שעדיין לא נזילה?",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxc180LUVpSEhVdVhlek1SanNvX19Ta243a2tvaVp4VTY4QWNUX29QWTVNSVpWbS1YTC1KUGNrTUpVbEpoR2NVVXoyZS1pRjd3cDAxOXRQSlJtWGdFN3FMaHZqR1AxS1Jla1d3cVg1WkNHb3c?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2026-12-31T18:43+02:00",
    "score": 0
   },
   {
@@ -2085,6 +2114,21 @@
     "us"
    ],
    "time": "2026-12-31T17:16+02:00",
+   "score": 0
+  },
+  {
+   "id": "cf325f01b2300f",
+   "title": "איך מקבלים קצבה פטורה ממס מקופת גמל להשקעה?",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84WF9HT2RQeGRFUlVRNW9STGxLTVVsNEZfSUVlQzlzN2c2Y3JJWHplZm1ZM2hZUXd3TjhGTDZ5S1dsQ0dzUHY5dUc1MnNwNHJwWWg4bk9fUWZsaWpWUkhnVm55XzhrblcwTUVvY212NmZ5Y00?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2026-12-31T16:43+02:00",
    "score": 0
   },
   {
@@ -2918,6 +2962,21 @@
    "score": 0
   },
   {
+   "id": "63bbf72179f2c9",
+   "title": "סקר התחזיות הגדול: מה צפוי ב-2027?",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IaWZGQ0JjN0FsSXhEaVhOTGhEdkVxSUQ3azdDZVZoT2F1TnByMmo3dUQ0aklMNjk4YXN0dUZub0FDekd0QV8zUlB0b2NIWWZyMTNBajh4dE1tUFNhU1FLWGg5aE1nY09ia3VfWE9Za20?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2026-12-31T08:59+02:00",
+   "score": 0
+  },
+  {
    "id": "6ba09e7f523d83",
    "title": "סוגרים את 2026 בלי ראלי סנטה קלאוס - ועם קריאות לחרם פוליטי על עסקים",
    "snippet": "רשות ני\"ע עושה סדר בהמלצות ההשקעה ברשת, מנהלי קרנות הנאמנות מקפיצים את דמי הניהול, סוכני ה–AI מטלטלים את שוק ביטוח הסייבר העולמי - ועוד כמה דברים שידברו עליהם הבוקר בשוק ההון",
@@ -2929,21 +2988,6 @@
     "il"
    ],
    "time": "2026-12-31T08:42+02:00",
-   "score": 0
-  },
-  {
-   "id": "85af1ab2fcd742",
-   "title": "מאזן ההגירה השלילי של ישראל הצטמצם בכשני שלישים ב-2026",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TMG5mZDlfMUQ4Q1lGZHpGOFE2S00wcS1DTzE4bnBmdkN4dFJmTHk1dlNObUpURmpfaFh3QnVLZllFaFUtaXg2X2kzY0I5NDMyb1BNSENvT1gzVE1POWl3bmRtUmFJQWxuUDlUT0k1c1FYUQ?oc=5",
-   "source": "ביזפורטל",
-   "feed": "bizportal",
-   "lang": "he",
-   "cats": [
-    "il",
-    "stocks"
-   ],
-   "time": "2026-12-31T07:30+02:00",
    "score": 0
   },
   {
@@ -3408,20 +3452,6 @@
    "score": 0
   },
   {
-   "id": "94a14feae65b79",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "source": "AP",
-   "feed": "ap",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-31T00:37+02:00",
-   "score": 0
-  },
-  {
    "id": "2c2c6b6d9a2816",
    "title": "Trump signs law banning war, death bets on US prediction markets: Report",
    "snippet": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
@@ -3511,6 +3541,20 @@
    "score": 0
   },
   {
+   "id": "1dc3072b70608c",
+   "title": "Dollar holds gains after Fed meeting minutes",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+   "source": "Reuters",
+   "feed": "reuters",
+   "lang": "en",
+   "cats": [
+    "macro"
+   ],
+   "time": "2026-12-30T22:47+02:00",
+   "score": 0
+  },
+  {
    "id": "1bd7e6ce506bc0",
    "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
    "snippet": "",
@@ -3550,20 +3594,6 @@
     "macro"
    ],
    "time": "2026-12-30T22:03+02:00",
-   "score": 0
-  },
-  {
-   "id": "1dc3072b70608c",
-   "title": "Dollar holds gains after Fed meeting minutes",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
-   "source": "Reuters",
-   "feed": "reuters",
-   "lang": "en",
-   "cats": [
-    "macro"
-   ],
-   "time": "2026-12-30T22:02+02:00",
    "score": 0
   },
   {
@@ -3693,20 +3723,6 @@
    "lang": "en",
    "cats": [
     "world"
-   ],
-   "time": "2026-12-30T20:51+02:00",
-   "score": 0
-  },
-  {
-   "id": "1d4807fce90778",
-   "title": "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026",
-   "snippet": "A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.",
-   "url": "https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html",
-   "source": "New York Times",
-   "feed": "nyt-business",
-   "lang": "en",
-   "cats": [
-    "us"
    ],
    "time": "2026-12-30T20:51+02:00",
    "score": 0
@@ -4399,6 +4415,20 @@
    "score": 4
   },
   {
+   "id": "0ff36328e6bd3d",
+   "title": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUVFeDFTczJtSWNBcEt3cE9rSUV5TjhxMHJlY3dxY0dpRUFOTXB6WlpkcE1YR0UyZzE0MHhvRHdHbkZEWlRyV2NNRWRfZXV5eVU2MEx5MzZHNl81ektTa19heEVNSk5lMXBHcE1KYXJJTFBZdWRacEhMTE42LWZaU2xpWXlQOXd4SjN2MWRsZzZXWHBLVWl1QlkxT19weWZwN0QtQzFfUEdZMVZP?oc=5",
+   "source": "AP",
+   "feed": "ap",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-30T05:32+02:00",
+   "score": 0
+  },
+  {
    "id": "56e5af7b0a892b",
    "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
    "snippet": "",
@@ -4439,22 +4469,6 @@
    ],
    "time": "2026-12-30T03:03+02:00",
    "score": 0
-  },
-  {
-   "id": "fc787e64ae060d",
-   "title": "החשש שסאטושי יזיז את מטבעותיו מכביד על הביטקוין",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vb29iZzdOTV9OTGhDNWNqTUVraWloUUdKMHNYQ3RlUW04RHNaNDNKOVo0cFlnSjJQQ09oVjNuU08yd3ZYZkU1STFVNzVFdV9icmMyUEFWV0h3YkVwTFJHZHg3d0owR0o4MXJhcVl2T1JIZFg3?oc=5",
-   "source": "ביזפורטל",
-   "feed": "bizportal",
-   "lang": "he",
-   "cats": [
-    "il",
-    "stocks",
-    "crypto"
-   ],
-   "time": "2026-12-30T02:59+02:00",
-   "score": 3
   },
   {
    "id": "68960728b3225f",
@@ -4746,20 +4760,6 @@
     "macro"
    ],
    "time": "2026-12-28T05:51+02:00",
-   "score": 0
-  },
-  {
-   "id": "c731ccd6e52e26",
-   "title": "Japan’s megabanks are betting billions on India’s credit boom",
-   "snippet": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-   "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-   "source": "CNBC",
-   "feed": "cnbc-economy",
-   "lang": "en",
-   "cats": [
-    "macro"
-   ],
-   "time": "2026-12-28T04:01+02:00",
    "score": 0
   }
  ]
