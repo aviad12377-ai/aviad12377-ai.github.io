@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:51+02:00",
+ "updated": "2027-01-02T03:20+02:00",
  "disclaimer": "כותרות ותקצירים קצרים מאתרי החדשות, עם קישור לכתבה המלאה. מידע בלבד, לא ייעוץ.",
  "sources": [
   "AP",
@@ -56,7 +56,7 @@
    "id": "calcalist",
    "source": "כלכליסט",
    "ok": true,
-   "count": 18,
+   "count": 17,
    "error": null
   },
   {
@@ -91,14 +91,14 @@
    "id": "bloomberg-markets",
    "source": "Bloomberg",
    "ok": true,
-   "count": 11,
+   "count": 10,
    "error": null
   },
   {
    "id": "bloomberg-econ",
    "source": "Bloomberg",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "error": null
   },
   {
@@ -237,9 +237,25 @@
  ],
  "items": [
   {
+   "id": "7b032cff6c6548",
+   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "snippet": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "feed": "mw-top",
+   "lang": "en",
+   "cats": [
+    "us",
+    "crypto",
+    "il"
+   ],
+   "time": "2027-01-02T03:16+02:00",
+   "score": 0
+  },
+  {
    "id": "d704feaf36f88c",
    "title": "Trump says the U.S. has launched airstrikes against Iran",
-   "snippet": "",
+   "snippet": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
    "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
    "source": "CNBC",
    "feed": "cnbc-top",
@@ -247,21 +263,200 @@
    "cats": [
     "us"
    ],
-   "time": "2027-01-02T01:48+02:00",
+   "time": "2027-01-02T03:10+02:00",
    "score": 0
   },
   {
    "id": "edeabd9f6c2654",
-   "title": "ירי מאיראן לרחבי הארץ; טראמפ: \"צריך לעקור את הסרטן\"",
-   "snippet": "צה\"ל הודיע על הגברת כוננות: התרעות הופעלו בכל רחבי הארץ, נסגר המרחב האווירי בישראל • דיווחים על פיצוצים בטהראן, בבנדר עבאס ובמשהד - בעקבות ניסיון חיסול ממוקד של מנהיג איראן • באיראן איימו לפני התקיפו…",
+   "title": "ירי ללא הפסקה ברחבי הארץ בעקבות שיגורים מאיראן",
+   "snippet": "ישראל וארה\"ב תקפו בטהראן, בבנדר עבאס, במשהד ובאזורים נוספים • רה\"מ איזנקוט: \"איראן האיצה מאמצים לנשק גרעיני. הגיע הזמן לייצר מציאות חדשה במזרח התיכון\" • דיווח: בוצע ניסיון חיסול ממוקד של מנהיג איראן…",
    "url": "https://www.globes.co.il/news/article.aspx?did=1001569957#utm_source=RSS",
+   "source": "גלובס",
+   "feed": "globes-news",
+   "lang": "he",
+   "cats": [
+    "il",
+    "us"
+   ],
+   "time": "2027-01-02T03:07+02:00",
+   "score": 0
+  },
+  {
+   "id": "8ae4dfd378c699",
+   "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+   "snippet": "",
+   "url": "https://www.investing.com/news/world-news/usisrael-attacks-raise-question-over-fate-of-irans-new-supreme-leader-5109728",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "il",
+    "us"
+   ],
+   "time": "2027-01-02T03:06+02:00",
+   "score": 0
+  },
+  {
+   "id": "051e146596d10d",
+   "title": "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest.",
+   "snippet": "The market is already swinging back up after falling in October.",
+   "url": "https://www.fool.com/investing/2027/01/01/should-you-sell-your-stocks-when-the-market-is-shaky-here-s-what-100-years-of-history-suggest/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "feed": "yahoo-spx",
+   "lang": "en",
+   "cats": [
+    "us",
+    "stocks"
+   ],
+   "time": "2027-01-02T02:50+02:00",
+   "score": 0
+  },
+  {
+   "id": "397d17d0617bdd",
+   "title": "יש סיכוי לישון הלילה? כמה אזעקות נשמעו ביום הפתיחה של שתי המלחמות הקודמות מול איראן",
+   "snippet": "ביום הראשון של מבצע \"שאגת הארי\" הופעלה ברחבי ישראל בממוצע ארצי אזעקה מקומית מדי 6.6 שניות, לעומת אחת ל־47 שניות ביום הפתיחה של מבצע \"עם כלביא\" • אלא שמספר הטילים ששוגרו בפועל מגלה מציאות אחרת, מה מסב…",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569991#utm_source=RSS",
    "source": "גלובס",
    "feed": "globes-news",
    "lang": "he",
    "cats": [
     "il"
    ],
-   "time": "2027-01-02T01:42+02:00",
+   "time": "2027-01-02T02:36+02:00",
+   "score": 5
+  },
+  {
+   "id": "888e73d31ec5e2",
+   "title": "Ex-WilmerHale lawyer denies spying for China",
+   "snippet": "",
+   "url": "https://www.investing.com/news/world-news/exwilmerhale-lawyer-denies-spying-for-china-5109727",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2027-01-02T02:36+02:00",
+   "score": 0
+  },
+  {
+   "id": "e3b6a8f1e431f7",
+   "title": "איזנקוט: ישראל וארה״ב יצאו למבצע משותף נגד איראן",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12ZEEwdHhiZzJjdDlSWlNJcDh5Ml83NkFCcUpnTS1ELUhFa2R3cWRzTTBnRnhTU0g4M0dUVzluV0FsTmlEWGVuYmp0ZHIwZXNmOEZ6T1YwUFJCV0Y0bEZCaXpDTmJGbDFW?oc=5",
+   "source": "כלכליסט",
+   "feed": "calcalist",
+   "lang": "he",
+   "cats": [
+    "il"
+   ],
+   "time": "2027-01-02T02:31+02:00",
+   "score": 0
+  },
+  {
+   "id": "4abf7948a2df19",
+   "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+   "snippet": "",
+   "url": "https://www.investing.com/news/world-news/iran-renews-threats-to-hit-global-economy-if-us-strikes-again-5109720",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "il",
+    "us"
+   ],
+   "time": "2027-01-02T02:30+02:00",
+   "score": 1,
+   "also": [
+    "Reuters"
+   ]
+  },
+  {
+   "id": "a67fdf02f5a444",
+   "title": "המבחן של המבצע: הגשמת יעדים רלבנטיים לישראל",
+   "snippet": "טראמפ בנקודה בקדנציה שהוא חושב על היום שאחרי, המורשת. ו\"לגאסי\" זו סוגיה מהותית בתרבות האמריקאית • בהיעדר הקרסת משטר האייתוללות, לטראמפ יהיה קשה להצדיק את הפעולות באיראן",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569990#utm_source=RSS",
+   "source": "גלובס",
+   "feed": "globes-news",
+   "lang": "he",
+   "cats": [
+    "il"
+   ],
+   "time": "2027-01-02T02:13+02:00",
+   "score": 0
+  },
+  {
+   "id": "87581af66db837",
+   "title": "המרחב האווירי של ישראל נסגר; ארקיע ביטלה טיסות עד מחר בערב",
+   "snippet": "בשלב זה לא יתאפשרו המראות ונחיתות של טיסות נוסעים מישראל ואליה, וטרם נקבע מועד לחידוש הפעילות • ארקיע ביטלה את כל הטיסות עד מחר ב-21:00",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569988#utm_source=RSS",
+   "source": "גלובס",
+   "feed": "globes-news",
+   "lang": "he",
+   "cats": [
+    "il"
+   ],
+   "time": "2027-01-02T01:54+02:00",
+   "score": 0
+  },
+  {
+   "id": "ff5839c5d022e0",
+   "title": "JetBlue flight lands in Florida with nose gear up",
+   "snippet": "",
+   "url": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2027-01-02T01:54+02:00",
+   "score": 0,
+   "also": []
+  },
+  {
+   "id": "4d92c591dcb5b6",
+   "title": "U.S., Israel launch joint strikes on Iran",
+   "snippet": "",
+   "url": "https://seekingalpha.com/news/4687971-us-israel-launch-joint-strikes-on-iran?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "source": "Seeking Alpha",
+   "feed": "seekingalpha",
+   "lang": "en",
+   "cats": [
+    "stocks",
+    "il",
+    "us"
+   ],
+   "time": "2027-01-02T01:52+02:00",
+   "score": 0
+  },
+  {
+   "id": "6706195f788e9f",
+   "title": "המהמר המסתורי שחזה את התקיפות באיראן חזר לפעילות בפולימרקט - שעות לפני המתקפה",
+   "snippet": "אחרי כמעט שנה שלא פעל, חשבון אנונימי בפולימרקט רכש יותר מ-50 אלף מניות שעות לפני המתקפה, והימר שהפסקת האש תקרוס בסוף השבוע • בעבר הוא הוכיח דיוק בתקיפות דומות נגד משטר האיתוללות",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569989#utm_source=RSS",
+   "source": "גלובס",
+   "feed": "globes-news",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2027-01-02T01:50+02:00",
+   "score": 0
+  },
+  {
+   "id": "ce8f0712529720",
+   "title": "הנחיות פיקוד העורף: בלי פעילות חינוכית או התקהלויות",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XNUZOcl9hQm9DVWg1cWpjZ1VsMDJLUzdXOGFNRGJlMzVCLWRTV2pjcmU2UjdqWnEzSE1reTVpZ2FTOHhTd2hVc2FVTHMyRHAtd2JKR0JSSkh0bUh1X0xhaEQydnVyOHVP?oc=5",
+   "source": "כלכליסט",
+   "feed": "calcalist",
+   "lang": "he",
+   "cats": [
+    "il"
+   ],
+   "time": "2027-01-02T01:45+02:00",
    "score": 0
   },
   {
@@ -276,7 +471,25 @@
     "il"
    ],
    "time": "2027-01-02T01:39+02:00",
-   "score": 0
+   "score": 0,
+   "also": []
+  },
+  {
+   "id": "d907f41752b19b",
+   "title": "Trump says US struck Iran in missile, aerial and drone attack",
+   "snippet": "",
+   "url": "https://www.investing.com/news/world-news/trump-says-us-struck-iran-in-missile-aerial-and-drone-attack-5109724",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "us"
+   ],
+   "time": "2027-01-02T01:36+02:00",
+   "score": 7,
+   "also": [
+    "Reuters"
+   ]
   },
   {
    "id": "538d05b3bb9f0f",
@@ -293,17 +506,32 @@
    "score": 0
   },
   {
-   "id": "e360cd0eb9c691",
-   "title": "Blasts hit across Iran in apparent resumption of US strikes",
+   "id": "9923fd23bd419c",
+   "title": "US, Israel launch major strikes on Iran; Israel targets Supreme Leader Khamenei",
    "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-   "source": "Reuters",
-   "feed": "reuters",
+   "url": "https://www.investing.com/news/general-news/us-and-israel-said-to-launch-iran-strikes-as-major-combat-operations-resume-5109722",
+   "source": "Investing.com",
+   "feed": "investing-news",
    "lang": "en",
    "cats": [
+    "il",
     "us"
    ],
-   "time": "2027-01-02T01:26+02:00",
+   "time": "2027-01-02T01:33+02:00",
+   "score": 0
+  },
+  {
+   "id": "38ef331da2fec5",
+   "title": "At least 31 members of Colombian armed group killed in bombing, president says",
+   "snippet": "",
+   "url": "https://www.investing.com/news/world-news/at-least-29-members-of-colombia-armed-group-killed-in-bombing-president-says-5109716",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2027-01-02T01:18+02:00",
    "score": 0
   },
   {
@@ -322,19 +550,47 @@
    "score": 0
   },
   {
-   "id": "10ca44b2711309",
-   "title": "US Launches Missile and Drone Strikes in Iran, Trump Says",
-   "snippet": "The US launched missile and drone strikes against multiple targets in Iran in an attack “the likes of which has rarely been seen in the Modern Day Military Era,” President Donald Trump said Friday. I…",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
-   "source": "Bloomberg",
-   "feed": "bloomberg-markets",
+   "id": "1955a58535cf3b",
+   "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktGYUM1bVZ4R21jZFRqSUVtUG5oeXVUei1lNUZLbVBKRTJYYmpvWVZ0Mk12eGNoWDYzbVBKQWwtNktrRnVNSURQQTlTX0RjOWxzODJxV3JEQ1gyMkExTjlTZ012NHNRMUY3d1FyN3NVVVR4M2k3MTFYLTU2aGlvNElTMi1RN1o3dFBRdw?oc=5",
+   "source": "AP",
+   "feed": "ap",
    "lang": "en",
    "cats": [
-    "us",
-    "stocks"
+    "world"
    ],
-   "time": "2027-01-02T00:49+02:00",
-   "score": 6
+   "time": "2027-01-02T01:06+02:00",
+   "score": 5
+  },
+  {
+   "id": "9ea3bb7bcf6c09",
+   "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+   "snippet": "",
+   "url": "https://www.investing.com/news/world-news/us-israel-launch-fresh-strikes-on-iran-axios-reporter-says-5109721",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "il",
+    "us"
+   ],
+   "time": "2027-01-02T00:54+02:00",
+   "score": 0
+  },
+  {
+   "id": "ded35580b40f57",
+   "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
+   "snippet": "",
+   "url": "https://www.investing.com/news/world-news/russia-kills-six-in-violation-of-ceasefire-ukraine-says-5109639",
+   "source": "Investing.com",
+   "feed": "investing-news",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2027-01-02T00:48+02:00",
+   "score": 0
   },
   {
    "id": "252bb8efaf5c25",
@@ -366,20 +622,6 @@
    "score": 0
   },
   {
-   "id": "fba1329dbeca31",
-   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
-   "snippet": "",
-   "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
-   "source": "Investing.com",
-   "feed": "investing-news",
-   "lang": "en",
-   "cats": [
-    "us"
-   ],
-   "time": "2027-01-02T00:36+02:00",
-   "score": 0
-  },
-  {
    "id": "f94fb4fe1d3310",
    "title": "Associated Press News: Breaking News | Latest News Today",
    "snippet": "",
@@ -392,36 +634,6 @@
    ],
    "time": "2027-01-02T00:07+02:00",
    "score": 3
-  },
-  {
-   "id": "55d9a191a82181",
-   "title": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
-   "snippet": "Crocs turned a mocked foam clog into one of the market's great comeback stories, yet a closer look at the timeline reveals a stretch where investors barely gained. Where did the momentum go, and is t…",
-   "url": "https://247wallst.com/investing/2027/01/01/laugh-at-the-shoes-all-you-want-1000-in-crocs-a-decade-ago-is-now-worth-more-than-17000/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "feed": "yahoo-spx",
-   "lang": "en",
-   "cats": [
-    "us",
-    "stocks"
-   ],
-   "time": "2027-01-01T23:55+02:00",
-   "score": 0
-  },
-  {
-   "id": "490fc48d29bbad",
-   "title": "Citi’s top U.S. multi-industry and engineering and construction stock picks",
-   "snippet": "",
-   "url": "https://www.investing.com/news/analyst-ratings/citis-top-us-multiindustry-and-engineering-and-construction-stock-picks-5109719",
-   "source": "Investing.com",
-   "feed": "investing-news",
-   "lang": "en",
-   "cats": [
-    "us",
-    "stocks"
-   ],
-   "time": "2027-01-01T23:54+02:00",
-   "score": 0
   },
   {
    "id": "d641cab3df7d1f",
@@ -450,21 +662,6 @@
     "us"
    ],
    "time": "2027-01-01T23:45+02:00",
-   "score": 0
-  },
-  {
-   "id": "db6aa2849e8ee8",
-   "title": "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way",
-   "snippet": "Key TakeawaysModerna (MRNA) closed at $255. 01 on December 31 after gaining approximately 765% in 2026.",
-   "url": "https://www.tikr.com/blog/moderna-is-going-to-be-the-most-valuable-drug-company-in-the-world-per-steve-weiss-eli-lilly-stands-in-the-way?ref=yahoofinance&tlnk=yf-270101-j26829xc&.tsrc=rss",
-   "source": "Yahoo Finance",
-   "feed": "yahoo-spx",
-   "lang": "en",
-   "cats": [
-    "us",
-    "stocks"
-   ],
-   "time": "2027-01-01T23:35+02:00",
    "score": 0
   },
   {
@@ -541,20 +738,6 @@
    "score": 0
   },
   {
-   "id": "94a14feae65b79",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "source": "AP",
-   "feed": "ap",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2027-01-01T21:50+02:00",
-   "score": 0
-  },
-  {
    "id": "7dc23264d7ae57",
    "title": "מיג במלכודת, פאנטום במסכה: כך כבשה ארה\"ב את שמי וייטנאם",
    "snippet": "",
@@ -570,62 +753,33 @@
    "score": 0
   },
   {
-   "id": "e4f8ae63f98ae4",
-   "title": "שינוי הרגולציה ושחיטה כשרה בחו\"ל: הרפורמה של האוצר להוזלת מחירי הבשר",
-   "snippet": "משרד האוצר מקדם בטיוטת חוק ההסדרים שינוי ברגולציה על יבוא בשר מחו\"ל בהתאם לתקנים האירופאיים ואמריקאיים • בנוסף תקודם שחיטה כשרה בחו\"ל במטרה להוזיל את עלויות המחיה • לפי הנתונים שפרסם האוצר, מחירי הבש…",
-   "url": "https://www.globes.co.il/news/article.aspx?did=1001569985#utm_source=RSS",
-   "source": "גלובס",
-   "feed": "globes-news",
-   "lang": "he",
-   "cats": [
-    "il"
-   ],
-   "time": "2027-01-01T21:16+02:00",
-   "score": 0
-  },
-  {
-   "id": "4b44252def16b8",
-   "title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
-   "snippet": "",
-   "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
-   "source": "Investing.com",
-   "feed": "investing-news",
-   "lang": "en",
-   "cats": [
-    "macro",
-    "us",
-    "stocks"
-   ],
-   "time": "2027-01-01T21:11+02:00",
-   "score": 4
-  },
-  {
-   "id": "e61500a6ba8c9f",
+   "id": "9b985fcf6207c0",
    "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
    "snippet": "",
    "url": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
    "source": "Investing.com",
-   "feed": "investing-news",
+   "feed": "investing-stocks",
    "lang": "en",
    "cats": [
+    "stocks",
     "macro"
    ],
    "time": "2027-01-01T21:00+02:00",
-   "score": 0,
-   "also": []
+   "score": 0
   },
   {
-   "id": "737427472b1a02",
-   "title": "מקומי, מיינסטרים והרבה זמרות: מה שמעו הישראלים ב-2026",
-   "snippet": "המוזיקה שצרכנו השנה נעה בין AI לאנושיות, ובין ישראל לעולם שמנגד: \"כבר אין בשורה אחת גדולה לכולם, כל אחד חווה איזה אלגוריתם פרטי\"",
-   "url": "https://www.globes.co.il/news/article.aspx?did=1001569918#utm_source=RSS",
-   "source": "גלובס",
-   "feed": "globes-news",
-   "lang": "he",
+   "id": "821b5a8d201f15",
+   "title": "5 Consumer Stocks With Standout Options Setups for Early 2027",
+   "snippet": "Consumer discretionary and staples stocks offer early 2027 options setups—risk reversals, put-LEAPS combos, long calls, diagonal spreads, and calendar spreads—across TBBB, RH, HRB, DAR, and VSNT, tar…",
+   "url": "https://www.barchart.com/story/news/9506946/5-consumer-stocks-with-standout-options-setups-for-early-2027?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "feed": "yahoo-spx",
+   "lang": "en",
    "cats": [
-    "il"
+    "us",
+    "stocks"
    ],
-   "time": "2027-01-01T20:35+02:00",
+   "time": "2027-01-01T20:30+02:00",
    "score": 0
   },
   {
@@ -668,20 +822,6 @@
    "cats": [
     "us",
     "stocks"
-   ],
-   "time": "2027-01-01T20:04+02:00",
-   "score": 0
-  },
-  {
-   "id": "6067f842295977",
-   "title": "TechCreate Group names Susan Lim as financial controller",
-   "snippet": "",
-   "url": "https://www.investing.com/news/company-news/techcreate-group-names-susan-lim-as-financial-controller-93CH-5109710",
-   "source": "Investing.com",
-   "feed": "investing-news",
-   "lang": "en",
-   "cats": [
-    "world"
    ],
    "time": "2027-01-01T20:04+02:00",
    "score": 0
@@ -746,20 +886,19 @@
    "score": 0
   },
   {
-   "id": "e9efc3037f0ca6",
+   "id": "b27b66c1791456",
    "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
    "snippet": "",
    "url": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
    "source": "Investing.com",
-   "feed": "investing-news",
+   "feed": "investing-stocks",
    "lang": "en",
    "cats": [
-    "us",
-    "stocks"
+    "stocks",
+    "us"
    ],
    "time": "2027-01-01T19:54+02:00",
-   "score": 0,
-   "also": []
+   "score": 0
   },
   {
    "id": "0680bbf4d21183",
@@ -774,20 +913,6 @@
    ],
    "time": "2027-01-01T19:45+02:00",
    "score": 0
-  },
-  {
-   "id": "d34118c8c6e54f",
-   "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
-   "source": "AP",
-   "feed": "ap",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2027-01-01T19:41+02:00",
-   "score": 6
   },
   {
    "id": "34cdd2fc3642bd",
@@ -858,7 +983,7 @@
     "stocks"
    ],
    "time": "2027-01-01T19:06+02:00",
-   "score": 2,
+   "score": 1,
    "also": [
     "Investing.com"
    ]
@@ -879,20 +1004,19 @@
    "score": 0
   },
   {
-   "id": "c92d66b42619a9",
+   "id": "615580bf636c58",
    "title": "כבר לא מד\"ב: השנה שבה שלוש מדינות יפעילו מוניות מעופפות",
    "snippet": "אחרי שנים של ניסויים, באביב הקרוב יושק בדובאי לראשונה בעולם שירות מוניות אוויריות מסחרי • גם בארה\"ב מתכוננים להטסת נוסעים בקרוב, ובסין עובדים במרץ על כלי אווירי אוטונומי • האם מדובר בפיצ'ר לעשירים בל…",
    "url": "https://www.globes.co.il/news/article.aspx?did=1001569572#utm_source=RSS",
    "source": "גלובס",
-   "feed": "globes-news",
+   "feed": "globes-wallst",
    "lang": "he",
    "cats": [
-    "il",
-    "us"
+    "us",
+    "stocks"
    ],
    "time": "2027-01-01T19:00+02:00",
-   "score": 0,
-   "also": []
+   "score": 0
   },
   {
    "id": "808c60a611d292",
@@ -924,19 +1048,18 @@
    "score": 5
   },
   {
-   "id": "60e25aed0f40a4",
+   "id": "d1425864a23558",
    "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
    "snippet": "",
    "url": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
    "source": "Investing.com",
-   "feed": "investing-news",
+   "feed": "investing-stocks",
    "lang": "en",
    "cats": [
-    "world"
+    "stocks"
    ],
    "time": "2027-01-01T18:42+02:00",
-   "score": 0,
-   "also": []
+   "score": 0
   },
   {
    "id": "4995566e7620ad",
@@ -1039,33 +1162,18 @@
    "score": 0
   },
   {
-   "id": "d4b04c3ea3d6c9",
+   "id": "1cb7f6b782d30e",
    "title": "Israel stocks lower at close of trade; TA 35 down 0.09%",
    "snippet": "",
    "url": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
    "source": "Investing.com",
-   "feed": "investing-news",
+   "feed": "investing-stocks",
    "lang": "en",
    "cats": [
-    "il",
-    "stocks"
+    "stocks",
+    "il"
    ],
    "time": "2027-01-01T17:55+02:00",
-   "score": 0,
-   "also": []
-  },
-  {
-   "id": "1d59066ae1b4bb",
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "snippet": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "feed": "mw-top",
-   "lang": "en",
-   "cats": [
-    "us"
-   ],
-   "time": "2027-01-01T17:45+02:00",
    "score": 0
   },
   {
@@ -1196,20 +1304,19 @@
    "score": 0
   },
   {
-   "id": "b9e4a55932a15e",
+   "id": "beff2809f444a5",
    "title": "19 במרץ 2027: יום הדין האמיתי של טראמפ. תרשמו",
    "snippet": "אחרי שנתיים שבהן נהנה מרוב רפובליקני בקונגרס, נשיא ארה\"ב ייאלץ להתמודד עם שליטה דמוקרטית בשני הבתים • כדי למנוע השבתות ממשל, להעלות את תקרת החוב ולקדם הפחתות מס הוא יזדקק לתמיכת יריביו הפוליטיים • 20…",
    "url": "https://www.globes.co.il/news/article.aspx?did=1001569546#utm_source=RSS",
    "source": "גלובס",
-   "feed": "globes-news",
+   "feed": "globes-wallst",
    "lang": "he",
    "cats": [
-    "il",
-    "us"
+    "us",
+    "stocks"
    ],
    "time": "2027-01-01T16:00+02:00",
-   "score": 0,
-   "also": []
+   "score": 0
   },
   {
    "id": "9cf999b4dcfda4",
@@ -1455,20 +1562,6 @@
    "score": 0
   },
   {
-   "id": "56e3ea7fff41e9",
-   "title": "AI safety law takes effect in New York",
-   "snippet": "",
-   "url": "https://seekingalpha.com/news/4687947-ai-safety-law-takes-effect-in-new-york?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "source": "Seeking Alpha",
-   "feed": "seekingalpha",
-   "lang": "en",
-   "cats": [
-    "stocks"
-   ],
-   "time": "2027-01-01T14:13+02:00",
-   "score": 0
-  },
-  {
    "id": "6fb98b04eed717",
    "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
    "snippet": "Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borrowings, helping fuel a record…",
@@ -1614,20 +1707,6 @@
     "il"
    ],
    "time": "2027-01-01T13:25+02:00",
-   "score": 0
-  },
-  {
-   "id": "7be51e55a8b767",
-   "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
-   "snippet": "",
-   "url": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
-   "source": "Investing.com",
-   "feed": "investing-stocks",
-   "lang": "en",
-   "cats": [
-    "stocks"
-   ],
-   "time": "2027-01-01T13:00+02:00",
    "score": 0
   },
   {
@@ -1892,6 +1971,20 @@
     "us"
    ],
    "time": "2027-01-01T10:18+02:00",
+   "score": 0
+  },
+  {
+   "id": "3d1ab241614eb3",
+   "title": "Global markets are closed, set to reopen next week for the new year",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnl2WVBpSmNpTlBqRVhjRl9pZDdGZ25wWjJ4cWR1Rnc1Y0U3UjV2WjVobWNOQ3lqTHE3bnc4SGpjZjNpRGhHTWQxanBRU0pRcW9TeGxsdzlQYWlsWHp5Y2NReUtja2c2aWVlVWpCWWJQaGU4dWNTWW9janFzTXBqTTBiSlYzVng2R296NGZibkdSMWpQYzNFU3dwdVVpM1QtV003QzlGRQ?oc=5",
+   "source": "AP",
+   "feed": "ap",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2027-01-01T10:11+02:00",
    "score": 0
   },
   {
@@ -2397,20 +2490,6 @@
    ]
   },
   {
-   "id": "366d66618d43d7",
-   "title": "South Korea Exports Rise for 19th Month as Chip Boom Endures",
-   "snippet": "South Korea’s exports extended their robust growth in December, driven by global demand for semiconductors as momentum from the artificial intelligence investment boom showed little sign of abating.",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/south-korea-exports-rise-for-19th-month-on-historic-chip-boom",
-   "source": "Bloomberg",
-   "feed": "bloomberg-econ",
-   "lang": "en",
-   "cats": [
-    "macro"
-   ],
-   "time": "2027-01-01T02:30+02:00",
-   "score": 0
-  },
-  {
    "id": "fad06b2e32aa05",
    "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
    "snippet": "",
@@ -2757,20 +2836,6 @@
    "score": 0
   },
   {
-   "id": "745d76dade4b52",
-   "title": "Trump hits refined copper imports with 15% tariff",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-   "source": "Reuters",
-   "feed": "reuters",
-   "lang": "en",
-   "cats": [
-    "macro"
-   ],
-   "time": "2026-12-31T20:51+02:00",
-   "score": 5
-  },
-  {
    "id": "088b4a972a8ee6",
    "title": "מכרזי הדיור להשכרה קורסים: קרקעות לכ-1,430 דירות נשארו בידי המדינה, ויזם אחד בלבד זכה השנה",
    "snippet": "",
@@ -2799,20 +2864,6 @@
     "stocks"
    ],
    "time": "2026-12-31T20:27+02:00",
-   "score": 0
-  },
-  {
-   "id": "c01c9a4eb4f9ec",
-   "title": "שנת 2027 נפתחת: 5 דברים שיקבעו לאן הולכת הכלכלה",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vVzBTYXZNUGl6bEU2N0tpMVZqbVBaMERfOG9XeG5TUHpjZk0xTU5HMWFwUUNIYlhTRmQwYzlxZ21MUFl6bm1PVWVnS0t2a1dTRlM1OWxkenFaQlJaeVJoemN3?oc=5",
-   "source": "כלכליסט",
-   "feed": "calcalist",
-   "lang": "he",
-   "cats": [
-    "il"
-   ],
-   "time": "2026-12-31T20:00+02:00",
    "score": 0
   },
   {
@@ -2947,6 +2998,20 @@
    "score": 0
   },
   {
+   "id": "745d76dade4b52",
+   "title": "Trump hits refined copper imports with 15% tariff",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "source": "Reuters",
+   "feed": "reuters",
+   "lang": "en",
+   "cats": [
+    "macro"
+   ],
+   "time": "2026-12-31T18:52+02:00",
+   "score": 5
+  },
+  {
    "id": "e9f0eb4f7aae39",
    "title": "Dollar may wrong-foot bears again in 2027, investors say",
    "snippet": "",
@@ -3039,20 +3104,6 @@
    "score": 0
   },
   {
-   "id": "ac84a6baa91307",
-   "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
-   "source": "Reuters",
-   "feed": "reuters",
-   "lang": "en",
-   "cats": [
-    "macro"
-   ],
-   "time": "2026-12-31T17:52+02:00",
-   "score": 5
-  },
-  {
    "id": "bec24048938e2e",
    "title": "המסורת שמאכזבת את וול סטריט: ראלי סנטה קלאוס בדרך לכישלון רביעי ברציפות",
    "snippet": "במהלך המסחר היום, מדד S&P 500 כבר איבד כ־1.3% מתחילת תקופת העליות המסורתית של סוף השנה • אם דצמבר יסתיים בירידות, תהיה זו הפעם הראשונה מאז 1941 שבה המדד ירד בכל ארבעת החודשים מספטמבר עד דצמבר • ומה נ…",
@@ -3094,20 +3145,6 @@
     "stocks"
    ],
    "time": "2026-12-31T17:41+02:00",
-   "score": 0
-  },
-  {
-   "id": "3a87425788de3f",
-   "title": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbl9IRWtudU9LQk9zeWVlT2d6VkU3YllqNkdYMWFwYWdJQ19wZFhrOVprb3ozZWFZMVB1bU9odU9uTEJlWlFtNXBXMHBMN3VSb3VIMnBzc3ZiQVpJWVl4ak92Tk1tN3NRTXI1VnBUZ3BrLWdMdmJkb3dUaXJjR1g2SUdYbzNwMWl1d1R5a05jcW5RdEVyYm9RTXY2V0Zndw?oc=5",
-   "source": "AP",
-   "feed": "ap",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-31T17:35+02:00",
    "score": 0
   },
   {
@@ -3251,21 +3288,6 @@
    "score": 0
   },
   {
-   "id": "a57fb826463dfc",
-   "title": "רשות החדשנות מאשרת: מידע דלף במתקפת הסייבר - חברות ההייטק הוזהרו מפני חשיפת מסמכים רגישים",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KSGJOaEpFV2RGbTVLUjRTeHZfQlY3WENpb0IxNWxPTE9yWFZleUJHSlg2bmdKV1daSDctVHJ0NDRMazhLVFI1d3I2UGR6cmtxTW5DRUl0Z2Vnb09tb3h2WkYyU0NYWjFp?oc=5",
-   "source": "ביזפורטל",
-   "feed": "bizportal",
-   "lang": "he",
-   "cats": [
-    "il",
-    "stocks"
-   ],
-   "time": "2026-12-31T14:41+02:00",
-   "score": 0
-  },
-  {
    "id": "c6d534dbc0d961",
    "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
    "snippet": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
@@ -3335,6 +3357,20 @@
    ],
    "time": "2026-12-31T14:00+02:00",
    "score": 4
+  },
+  {
+   "id": "f0c181701c6a06",
+   "title": "'Dune: Part Three' premieres in China after advance screenings canceled over Dalai Lama inspiration",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWRtajRyT3l0Tmg4X1VPWDE2ZmttSGFRdUxQV01hMldVaEFVMkU3N09xeVl4TjhnTmtMcFUzUVJuMElyU1dFcGMzamVibjRJUVBmY3BFeklON3BfdThtYTNlZ2loZnF5V29lZmk0Rm1KVXl5Yi1nY2NTRVktLUozelczekc?oc=5",
+   "source": "AP",
+   "feed": "ap",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-31T13:28+02:00",
+   "score": 0
   },
   {
    "id": "a17e594a4730c8",
@@ -3425,22 +3461,6 @@
    "score": 0
   },
   {
-   "id": "2039097c14a752",
-   "title": "פרדוקס הכוח האיראני: חלשה יותר, אבל תוקפנית ומסוכנת פי כמה",
-   "snippet": "כותרות העיתונים בעולם: מדוע המלחמה הפכה את איראן למסוכנת יותר, מה הקשר בין הפלת סדאם לחיסול חמינאי - והעיירה האיטלקית שמסמלת את אתגר התדמית של ישראל • גלובס מגיש מדי יום סקירה קצרה של ידיעות מעניינות…",
-   "url": "https://www.globes.co.il/news/article.aspx?did=1001569794#utm_source=RSS",
-   "source": "גלובס",
-   "feed": "globes-wallst",
-   "lang": "he",
-   "cats": [
-    "us",
-    "stocks",
-    "il"
-   ],
-   "time": "2026-12-31T12:28+02:00",
-   "score": 5
-  },
-  {
    "id": "0d6cf8e7cb1581",
    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
    "snippet": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
@@ -3507,6 +3527,20 @@
    "cats": [
     "il",
     "stocks"
+   ],
+   "time": "2026-12-31T11:59+02:00",
+   "score": 0
+  },
+  {
+   "id": "d38010ae059d11",
+   "title": "China to raise euro weighting above US dollar in 2027 yuan basket adjustment",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHpjTVk2d0kwX2Y1TzM3Tk81T3NvdjN6bTlJZUlCTndOaTFfandubkdKeV9KOEN2MHE0b0pxZ3ZLWUJJVFZkR1lIYUpVZDJfeXNVcjRMcHZMdjUyODI3dC1Ddi1oakYzLTZzbk15ZGU2LW5ieFRLZThaUzU4NGhUbldOYk1FeEd2UXNIUUNlN2o0cUJ6MVVwaW9UdGZIWGUwSThzUl8xVk44RU82VmNJdUh3?oc=5",
+   "source": "Reuters",
+   "feed": "reuters",
+   "lang": "en",
+   "cats": [
+    "us"
    ],
    "time": "2026-12-31T11:59+02:00",
    "score": 0
@@ -3613,20 +3647,6 @@
     "stocks"
    ],
    "time": "2026-12-31T09:53+02:00",
-   "score": 0
-  },
-  {
-   "id": "30868461c39128",
-   "title": "דו\"ח טאוב: בתוך שלוש שנים צנחו הישגי תלמידי ישראל בפיזה לשפל היסטורי",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TdHQxUkIyYVdXXzVjUmo3U245cTJ4anoyQThrVWVfbGhLUDlXaGRKdFpQblVMOXp4V2h4X0FzWVZ4U20tU3N5Z1dCUnY2TFJiTmthb29ITGZxT1E4cHR1cmdpNk9aZWlr?oc=5",
-   "source": "כלכליסט",
-   "feed": "calcalist",
-   "lang": "he",
-   "cats": [
-    "il"
-   ],
-   "time": "2026-12-31T09:42+02:00",
    "score": 0
   },
   {
@@ -3758,6 +3778,21 @@
    "score": 0
   },
   {
+   "id": "768d9b2a2bddc3",
+   "title": "מידרוג שינתה לשלילי את אופק הדירוג של אפריקה מגורים",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85Wjdab0duUDEtMXFYY1JkM21KT0N6WlBvUWZaRnkxVzliSzNFcU54V1BOZUVmYnhNcHdHdEw4dEczd1dkM2Z1bkhXVmJCWEZERUtva3ZfY1dJQklEQzRhbDBWTGJZUFBWTllzem5MT2k?oc=5",
+   "source": "ביזפורטל",
+   "feed": "bizportal",
+   "lang": "he",
+   "cats": [
+    "il",
+    "stocks"
+   ],
+   "time": "2026-12-31T07:44+02:00",
+   "score": 0
+  },
+  {
    "id": "688d92ae1b9c38",
    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
    "snippet": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
@@ -3870,34 +3905,6 @@
    "score": 0
   },
   {
-   "id": "d7d6ac8fb6680b",
-   "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ?oc=5",
-   "source": "AP",
-   "feed": "ap",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-31T06:35+02:00",
-   "score": 0
-  },
-  {
-   "id": "d21d4c2b6559ca",
-   "title": "China's yuan poised for best year since 2020 as exports, FX inflows fuel gains",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcXd1VWJlOE8taDV4YlVJMTZ3ZzVOMy1uMDZFYkhFSUU2Nldza2VXNFprckQ2QnhxWkJNT1MyWDBOTlFOVVFCUFczX0t6aGUxVHZMOG1UWmlJX3NiRG1Ea1RqWGt1N0Q0VXFwUVc2dHI1WUs2R2dsWldXc3ZHbm8tY2hDN1AzVEw3WXBWVGdhTEN0QU15TWZBc1FIRnhjSlNGVURPNmJWNzdMZkRiam5Ta2FQeUFTT1o3anc?oc=5",
-   "source": "Reuters",
-   "feed": "reuters",
-   "lang": "en",
-   "cats": [
-    "world"
-   ],
-   "time": "2026-12-31T06:12+02:00",
-   "score": 0
-  },
-  {
    "id": "fb95cbbdf480ef",
    "title": "מתקפות אוטונומיות וחוות שרתים: סוכני ה–AI מטלטלים את שוק ביטוח הסייבר העולמי",
    "snippet": "לפי דו\"ח חדש של חברת הדירוג S&P, סך הפרמיות העולמיות בביטוח סייבר הגיע ב–2026 לכ–15.6 מיליארד דולר ■ ואולם ירידת שולי הרווח והעמימות המשפטית סביב נזקי AI מאלצות את חברות הביטוח להקשיח תנאים",
@@ -3911,6 +3918,20 @@
    ],
    "time": "2026-12-31T06:05+02:00",
    "score": 3
+  },
+  {
+   "id": "5266032ebd2788",
+   "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+   "snippet": "",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0JvaE44UWlwVl8wLTNNVlphbXRMdVVlRDUwak01UmdHX2VFZHdlSDI1OERNNFBDbjRKYW9HRTZiWDhCdnNVdUFqdWF5QzFKazFGNk1uZDRFWG9mQmpYOWRIQy1DM0liUzZpaDVPdmFQc2FsNzliUjZpMV9TSTU0OVF2OXBWdFpXZ055S0V6LVRfcld5VWRZ?oc=5",
+   "source": "AP",
+   "feed": "ap",
+   "lang": "en",
+   "cats": [
+    "world"
+   ],
+   "time": "2026-12-31T05:38+02:00",
+   "score": 0
   },
   {
    "id": "5edbf79302b36b",
@@ -4231,20 +4252,6 @@
    ],
    "time": "2026-12-30T17:32+02:00",
    "score": 3
-  },
-  {
-   "id": "9864d27550cbe9",
-   "title": "סמוטריץ' לוקח אחריות על הבור בתקציב הביטחון: \"זה היה ניהול סיכונים שלנו\"",
-   "snippet": "",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52anp6Z29LYy1FajIwMWt1bG5RUHl0azFBb29FZmZ5TFFJMWJINzBPSE5DdVRQZlMzbWFNcVlnM21xZVJ4ejNIc3lEWmtMUklqUlBjLWNreVFpUEYySzJUenByWTBhMTAy?oc=5",
-   "source": "כלכליסט",
-   "feed": "calcalist",
-   "lang": "he",
-   "cats": [
-    "il"
-   ],
-   "time": "2026-12-30T16:21+02:00",
-   "score": 0
   },
   {
    "id": "cdc3627b271386",
